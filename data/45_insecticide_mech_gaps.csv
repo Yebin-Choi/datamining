@@ -1,0 +1,11 @@
+﻿ingredient,step,reason,detail,retrieved_date,limitation
+Lambda-cyhalothrin,PubChem,assay records exist but none names a target gene,CID 6440557,2026-12-19,A gap row means this source returned nothing for this ingredient; it is not evidence that no interaction exists.
+Metofluthrin,PubChem,assay records exist but none names a target gene,CID 5282227,2026-12-19,A gap row means this source returned nothing for this ingredient; it is not evidence that no interaction exists.
+Zeta-Cypermethrin,PubChem,assay records exist but none names a target gene,CID 12617362,2026-12-19,A gap row means this source returned nothing for this ingredient; it is not evidence that no interaction exists.
+α-Cypermethrin,PubChem,assay records exist but none names a target gene,CID 93357,2026-12-19,A gap row means this source returned nothing for this ingredient; it is not evidence that no interaction exists.
+Cyphenothrin,ChEMBL,molecule found but no mechanism or activity record,,2026-12-19,A gap row means this source returned nothing for this ingredient; it is not evidence that no interaction exists.
+Imiprothrin,ChEMBL,no ChEMBL molecule matched this InChIKey or name,,2026-12-19,A gap row means this source returned nothing for this ingredient; it is not evidence that no interaction exists.
+Metofluthrin,ChEMBL,no ChEMBL molecule matched this InChIKey or name,,2026-12-19,A gap row means this source returned nothing for this ingredient; it is not evidence that no interaction exists.
+Transfluthrin,ChEMBL,molecule found but no mechanism or activity record,,2026-12-19,A gap row means this source returned nothing for this ingredient; it is not evidence that no interaction exists.
+Cyphenothrin,CTD,no curated chemical-gene interaction under this name or CAS in the bulk file,,2026-12-19,A gap row means this source returned nothing for this ingredient; it is not evidence that no interaction exists.
+Metofluthrin,CTD,no curated chemical-gene interaction under this name or CAS in the bulk file,,2026-12-19,A gap row means this source returned nothing for this ingredient; it is not evidence that no interaction exists.

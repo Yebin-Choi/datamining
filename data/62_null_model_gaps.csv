@@ -1,0 +1,2 @@
+﻿stage,gap_type,detail,source_db,source_url,retrieved_date,limitation
+bliss,field_does_not_exist,"ICE 는 용량반응 곡선의 기울기(Hill slope)를 주지 않는다. AC50, ACC, BMD, BMR, 곡선 최고값만 있다. 따라서 Bliss 독립은 자료에서 계산할 수 없고, 가정한 기울기에서만 계산된다. 여기 나오는 Bliss 수치는 측정이 아니라 민감도다.",derived from 58_mea_concentration_addition.csv (ICE CCTE Shafer MEA),https://ice.ntp.niehs.nih.gov/,2026-12-19,없는 양을 가정했다는 사실이 이 행의 내용이다.

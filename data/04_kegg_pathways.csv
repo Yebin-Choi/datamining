@@ -1,0 +1,667 @@
+﻿gene_id,pathway_id,pathway_name,source_db,retrieved_date
+10280,hsa05014,Amyotrophic lateral sclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+10280,hsa05022,Pathways of neurodegeneration - multiple diseases - Homo sapiens (human),KEGG REST,2026-12-13
+1128,hsa04020,Calcium signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+1128,hsa04024,cAMP signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+1128,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+1128,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+1128,hsa04151,PI3K-Akt signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+1128,hsa04725,Cholinergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+1128,hsa04810,Regulation of actin cytoskeleton - Homo sapiens (human),KEGG REST,2026-12-13
+1128,hsa05010,Alzheimer disease - Homo sapiens (human),KEGG REST,2026-12-13
+1128,hsa05022,Pathways of neurodegeneration - multiple diseases - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa04020,Calcium signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa04725,Cholinergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa04742,Taste transduction - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa04810,Regulation of actin cytoskeleton - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa04911,Insulin secretion - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa04970,Salivary secretion - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa04971,Gastric acid secretion - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa04972,Pancreatic secretion - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa05010,Alzheimer disease - Homo sapiens (human),KEGG REST,2026-12-13
+1131,hsa05022,Pathways of neurodegeneration - multiple diseases - Homo sapiens (human),KEGG REST,2026-12-13
+1268,hsa04015,Rap1 signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+1268,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+1268,hsa04714,Thermogenesis - Homo sapiens (human),KEGG REST,2026-12-13
+1268,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+140,hsa04022,cGMP-PKG signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+140,hsa04071,Sphingolipid signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+140,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+140,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+148,hsa04020,Calcium signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+148,hsa04022,cGMP-PKG signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+148,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+148,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+148,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+148,hsa04152,AMPK signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+148,hsa04261,Adrenergic signaling in cardiomyocytes - Homo sapiens (human),KEGG REST,2026-12-13
+148,hsa04270,Vascular smooth muscle contraction - Homo sapiens (human),KEGG REST,2026-12-13
+148,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+148,hsa04970,Salivary secretion - Homo sapiens (human),KEGG REST,2026-12-13
+150,hsa04022,cGMP-PKG signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+150,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+150,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+150,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+151,hsa04022,cGMP-PKG signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+151,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+151,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+151,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04020,Calcium signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04022,cGMP-PKG signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04024,cAMP signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04261,Adrenergic signaling in cardiomyocytes - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04540,Gap junction - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04923,Regulation of lipolysis in adipocytes - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04924,Renin secretion - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa04970,Salivary secretion - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa05207,Chemical carcinogenesis - receptor activation - Homo sapiens (human),KEGG REST,2026-12-13
+153,hsa05414,Dilated cardiomyopathy - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa04020,Calcium signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa04022,cGMP-PKG signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa04024,cAMP signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa04261,Adrenergic signaling in cardiomyocytes - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa04923,Regulation of lipolysis in adipocytes - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa04924,Renin secretion - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa04970,Salivary secretion - Homo sapiens (human),KEGG REST,2026-12-13
+154,hsa05207,Chemical carcinogenesis - receptor activation - Homo sapiens (human),KEGG REST,2026-12-13
+1544,hsa00140,Steroid hormone biosynthesis - Homo sapiens (human),KEGG REST,2026-12-13
+1544,hsa00232,Caffeine metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1544,hsa00380,Tryptophan metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1544,hsa00591,Linoleic acid metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1544,hsa00830,Retinol metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1544,hsa00980,Metabolism of xenobiotics by cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1544,hsa00982,Drug metabolism - cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1544,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+1544,hsa05204,Chemical carcinogenesis - DNA adducts - Homo sapiens (human),KEGG REST,2026-12-13
+1544,hsa05207,Chemical carcinogenesis - receptor activation - Homo sapiens (human),KEGG REST,2026-12-13
+1544,hsa05208,Chemical carcinogenesis - reactive oxygen species - Homo sapiens (human),KEGG REST,2026-12-13
+1551,hsa00140,Steroid hormone biosynthesis - Homo sapiens (human),KEGG REST,2026-12-13
+1551,hsa00830,Retinol metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1551,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+1551,hsa05204,Chemical carcinogenesis - DNA adducts - Homo sapiens (human),KEGG REST,2026-12-13
+1555,hsa00590,Arachidonic acid metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1555,hsa00830,Retinol metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1555,hsa00980,Metabolism of xenobiotics by cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1555,hsa00982,Drug metabolism - cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1555,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+1555,hsa05207,Chemical carcinogenesis - receptor activation - Homo sapiens (human),KEGG REST,2026-12-13
+1555,hsa05417,Lipid and atherosclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+1557,hsa00590,Arachidonic acid metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1557,hsa00591,Linoleic acid metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1557,hsa00982,Drug metabolism - cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1557,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+1557,hsa04726,Serotonergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+1557,hsa05204,Chemical carcinogenesis - DNA adducts - Homo sapiens (human),KEGG REST,2026-12-13
+1559,hsa00590,Arachidonic acid metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1559,hsa00591,Linoleic acid metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1559,hsa00830,Retinol metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1559,hsa00980,Metabolism of xenobiotics by cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1559,hsa00982,Drug metabolism - cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1559,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+1559,hsa04726,Serotonergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+1559,hsa05204,Chemical carcinogenesis - DNA adducts - Homo sapiens (human),KEGG REST,2026-12-13
+1559,hsa05417,Lipid and atherosclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+1565,hsa00980,Metabolism of xenobiotics by cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1565,hsa00982,Drug metabolism - cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1565,hsa01522,Endocrine resistance - Homo sapiens (human),KEGG REST,2026-12-13
+1565,hsa04726,Serotonergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+1576,hsa00140,Steroid hormone biosynthesis - Homo sapiens (human),KEGG REST,2026-12-13
+1576,hsa00591,Linoleic acid metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1576,hsa00830,Retinol metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+1576,hsa00980,Metabolism of xenobiotics by cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1576,hsa00982,Drug metabolism - cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1576,hsa00983,Drug metabolism - other enzymes - Homo sapiens (human),KEGG REST,2026-12-13
+1576,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+1576,hsa04976,Bile secretion - Homo sapiens (human),KEGG REST,2026-12-13
+1576,hsa05204,Chemical carcinogenesis - DNA adducts - Homo sapiens (human),KEGG REST,2026-12-13
+1576,hsa05207,Chemical carcinogenesis - receptor activation - Homo sapiens (human),KEGG REST,2026-12-13
+1645,hsa00140,Steroid hormone biosynthesis - Homo sapiens (human),KEGG REST,2026-12-13
+1645,hsa00980,Metabolism of xenobiotics by cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+1645,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+1645,hsa05208,Chemical carcinogenesis - reactive oxygen species - Homo sapiens (human),KEGG REST,2026-12-13
+1646,hsa00140,Steroid hormone biosynthesis - Homo sapiens (human),KEGG REST,2026-12-13
+1646,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+1646,hsa05204,Chemical carcinogenesis - DNA adducts - Homo sapiens (human),KEGG REST,2026-12-13
+1646,hsa05208,Chemical carcinogenesis - reactive oxygen species - Homo sapiens (human),KEGG REST,2026-12-13
+1814,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+1814,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+1814,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+1814,hsa04728,Dopaminergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+1815,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+1815,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+1815,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+1815,hsa04728,Dopaminergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2099,hsa01522,Endocrine resistance - Homo sapiens (human),KEGG REST,2026-12-13
+2099,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2099,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2099,hsa04915,Estrogen signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+2099,hsa04917,Prolactin signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+2099,hsa04919,Thyroid hormone signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+2099,hsa04961,Endocrine and other factor-regulated calcium reabsorption - Homo sapiens (human),KEGG REST,2026-12-13
+2099,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+2099,hsa05205,Proteoglycans in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+2099,hsa05207,Chemical carcinogenesis - receptor activation - Homo sapiens (human),KEGG REST,2026-12-13
+2099,hsa05224,Breast cancer - Homo sapiens (human),KEGG REST,2026-12-13
+2100,hsa01522,Endocrine resistance - Homo sapiens (human),KEGG REST,2026-12-13
+2100,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2100,hsa04915,Estrogen signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+2100,hsa04917,Prolactin signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+2100,hsa04929,GnRH secretion - Homo sapiens (human),KEGG REST,2026-12-13
+2100,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+2100,hsa05207,Chemical carcinogenesis - receptor activation - Homo sapiens (human),KEGG REST,2026-12-13
+2100,hsa05224,Breast cancer - Homo sapiens (human),KEGG REST,2026-12-13
+213,hsa04145,Phagocytosis - Homo sapiens (human),KEGG REST,2026-12-13
+213,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+213,hsa04918,Thyroid hormone synthesis - Homo sapiens (human),KEGG REST,2026-12-13
+2554,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2554,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2554,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2554,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2554,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2554,hsa04742,Taste transduction - Homo sapiens (human),KEGG REST,2026-12-13
+2554,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2554,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2554,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2555,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2555,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2555,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2555,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2555,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2555,hsa04742,Taste transduction - Homo sapiens (human),KEGG REST,2026-12-13
+2555,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2555,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2555,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2556,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2556,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2556,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2556,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2556,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2556,hsa04742,Taste transduction - Homo sapiens (human),KEGG REST,2026-12-13
+2556,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2556,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2556,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2557,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2557,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2557,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2557,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2557,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2557,hsa04742,Taste transduction - Homo sapiens (human),KEGG REST,2026-12-13
+2557,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2557,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2557,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2558,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2558,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2558,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2558,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2558,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2558,hsa04742,Taste transduction - Homo sapiens (human),KEGG REST,2026-12-13
+2558,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2558,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2558,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2559,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2559,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2559,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2559,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2559,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2559,hsa04742,Taste transduction - Homo sapiens (human),KEGG REST,2026-12-13
+2559,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2559,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2559,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2560,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2560,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2560,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2560,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2560,hsa04726,Serotonergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2560,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2560,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2560,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2560,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2561,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2561,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2561,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2561,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2561,hsa04726,Serotonergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2561,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2561,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2561,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2561,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2562,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2562,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2562,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2562,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2562,hsa04726,Serotonergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2562,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2562,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2562,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2562,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2563,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2563,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2563,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2563,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2563,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2563,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2563,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2563,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2564,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2564,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2564,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2564,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2564,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2564,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2564,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2564,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2565,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2565,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2565,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2565,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2565,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2565,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2565,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2565,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2566,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2566,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2566,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2566,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2566,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2566,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2566,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2566,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2567,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2567,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2567,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2567,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2567,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2567,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2567,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2567,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2568,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2568,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2568,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2568,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2568,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+2568,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2568,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2568,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+2693,hsa04024,cAMP signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+2693,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2693,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+2693,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+2693,hsa04935,"Growth hormone synthesis, secretion and action - Homo sapiens (human)",KEGG REST,2026-12-13
+2737,hsa04024,cAMP signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+2737,hsa04340,Hedgehog signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+2737,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+2737,hsa05217,Basal cell carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+2908,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+2908,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+3248,hsa00590,Arachidonic acid metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+3248,hsa05202,Transcriptional misregulation in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+3269,hsa04020,Calcium signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+3269,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+3269,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+3269,hsa04750,Inflammatory mediator regulation of TRP channels - Homo sapiens (human),KEGG REST,2026-12-13
+3356,hsa04020,Calcium signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+3356,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+3356,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+3356,hsa04540,Gap junction - Homo sapiens (human),KEGG REST,2026-12-13
+3356,hsa04726,Serotonergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+3356,hsa04750,Inflammatory mediator regulation of TRP channels - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa01523,Antifolate resistance - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04010,MAPK signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04060,Cytokine-cytokine receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04064,NF-kappa B signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04217,Necroptosis - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04380,Osteoclast differentiation - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04620,Toll-like receptor signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04621,NOD-like receptor signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04623,Cytosolic DNA-sensing pathway - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04625,C-type lectin receptor signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04640,Hematopoietic cell lineage - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04657,IL-17 signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04659,Th17 cell differentiation - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04668,TNF signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04750,Inflammatory mediator regulation of TRP channels - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04932,Non-alcoholic fatty liver disease - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04933,AGE-RAGE signaling pathway in diabetic complications - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04936,Alcoholic liver disease - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa04940,Type I diabetes mellitus - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05010,Alzheimer disease - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05020,Prion disease - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05022,Pathways of neurodegeneration - multiple diseases - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05130,Pathogenic Escherichia coli infection - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05131,Shigellosis - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05132,Salmonella infection - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05133,Pertussis - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05134,Legionellosis - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05135,Yersinia infection - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05140,Leishmaniasis - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05142,Chagas disease - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05143,African trypanosomiasis - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05144,Malaria - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05146,Amoebiasis - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05152,Tuberculosis - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05162,Measles - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05163,Human cytomegalovirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05164,Influenza A - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05168,Herpes simplex virus 1 infection - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05171,Coronavirus disease - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05321,Inflammatory bowel disease - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05323,Rheumatoid arthritis - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05332,Graft-versus-host disease - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05417,Lipid and atherosclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+3553,hsa05418,Fluid shear stress and atherosclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+367,hsa04114,Oocyte meiosis - Homo sapiens (human),KEGG REST,2026-12-13
+367,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+367,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+367,hsa05207,Chemical carcinogenesis - receptor activation - Homo sapiens (human),KEGG REST,2026-12-13
+367,hsa05215,Prostate cancer - Homo sapiens (human),KEGG REST,2026-12-13
+3779,hsa04022,cGMP-PKG signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+3779,hsa04270,Vascular smooth muscle contraction - Homo sapiens (human),KEGG REST,2026-12-13
+3779,hsa04911,Insulin secretion - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa00260,"Glycine, serine and threonine metabolism - Homo sapiens (human)",KEGG REST,2026-12-13
+4128,hsa00330,Arginine and proline metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa00340,Histidine metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa00350,Tyrosine metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa00360,Phenylalanine metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa00380,Tryptophan metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa00982,Drug metabolism - cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa04726,Serotonergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa04728,Dopaminergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa05012,Parkinson disease - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa05030,Cocaine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa05031,Amphetamine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+4128,hsa05034,Alcoholism - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa00260,"Glycine, serine and threonine metabolism - Homo sapiens (human)",KEGG REST,2026-12-13
+4129,hsa00330,Arginine and proline metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa00340,Histidine metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa00350,Tyrosine metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa00360,Phenylalanine metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa00380,Tryptophan metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa00982,Drug metabolism - cytochrome P450 - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa04726,Serotonergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa04728,Dopaminergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa05012,Parkinson disease - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa05030,Cocaine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa05031,Amphetamine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+4129,hsa05034,Alcoholism - Homo sapiens (human),KEGG REST,2026-12-13
+4780,hsa04141,Protein processing in endoplasmic reticulum - Homo sapiens (human),KEGG REST,2026-12-13
+4780,hsa05012,Parkinson disease - Homo sapiens (human),KEGG REST,2026-12-13
+4780,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+4780,hsa05208,Chemical carcinogenesis - reactive oxygen species - Homo sapiens (human),KEGG REST,2026-12-13
+4780,hsa05225,Hepatocellular carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+4780,hsa05417,Lipid and atherosclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+4780,hsa05418,Fluid shear stress and atherosclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+4985,hsa04022,cGMP-PKG signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+4985,hsa04071,Sphingolipid signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+4985,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+4985,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+4985,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+4986,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+4986,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+4986,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+4986,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+4988,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+4988,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+4988,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+4988,hsa04915,Estrogen signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+4988,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa04310,Wnt signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa04390,Hippo signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa04520,Adherens junction - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa04916,Melanogenesis - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa04934,Cushing syndrome - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa04936,Alcoholic liver disease - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05132,Salmonella infection - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05167,Kaposi sarcoma-associated herpesvirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05210,Colorectal cancer - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05213,Endometrial cancer - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05215,Prostate cancer - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05216,Thyroid cancer - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05217,Basal cell carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05221,Acute myeloid leukemia - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05224,Breast cancer - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05225,Hepatocellular carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05226,Gastric cancer - Homo sapiens (human),KEGG REST,2026-12-13
+51176,hsa05412,Arrhythmogenic right ventricular cardiomyopathy - Homo sapiens (human),KEGG REST,2026-12-13
+5139,hsa00230,Purine metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+5139,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+5139,hsa04022,cGMP-PKG signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+5139,hsa04024,cAMP signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+5139,hsa04924,Renin secretion - Homo sapiens (human),KEGG REST,2026-12-13
+5139,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+5144,hsa00230,Purine metabolism - Homo sapiens (human),KEGG REST,2026-12-13
+5144,hsa01100,Metabolic pathways - Homo sapiens (human),KEGG REST,2026-12-13
+5144,hsa04024,cAMP signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+5144,hsa04928,"Parathyroid hormone synthesis, secretion and action - Homo sapiens (human)",KEGG REST,2026-12-13
+5144,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+5241,hsa04114,Oocyte meiosis - Homo sapiens (human),KEGG REST,2026-12-13
+5241,hsa04914,Progesterone-mediated oocyte maturation - Homo sapiens (human),KEGG REST,2026-12-13
+5241,hsa04915,Estrogen signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+5241,hsa05207,Chemical carcinogenesis - receptor activation - Homo sapiens (human),KEGG REST,2026-12-13
+5241,hsa05224,Breast cancer - Homo sapiens (human),KEGG REST,2026-12-13
+5243,hsa02010,ABC transporters - Homo sapiens (human),KEGG REST,2026-12-13
+5243,hsa04976,Bile secretion - Homo sapiens (human),KEGG REST,2026-12-13
+5243,hsa05206,MicroRNAs in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+5243,hsa05226,Gastric cancer - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa03320,PPAR signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa04148,Efferocytosis - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa04152,AMPK signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa04211,Longevity regulating pathway - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa04380,Osteoclast differentiation - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa04714,Thermogenesis - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa04932,Non-alcoholic fatty liver disease - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa05016,Huntington disease - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa05202,Transcriptional misregulation in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa05216,Thyroid cancer - Homo sapiens (human),KEGG REST,2026-12-13
+5468,hsa05417,Lipid and atherosclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+55879,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+55879,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+55879,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+55879,hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),KEGG REST,2026-12-13
+55879,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+55879,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+55879,hsa05032,Morphine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+55879,hsa05033,Nicotine addiction - Homo sapiens (human),KEGG REST,2026-12-13
+5914,hsa04659,Th17 cell differentiation - Homo sapiens (human),KEGG REST,2026-12-13
+5914,hsa04915,Estrogen signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+5914,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+5914,hsa05202,Transcriptional misregulation in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+5914,hsa05221,Acute myeloid leukemia - Homo sapiens (human),KEGG REST,2026-12-13
+5980,hsa01524,Platinum drug resistance - Homo sapiens (human),KEGG REST,2026-12-13
+5980,hsa03460,Fanconi anemia pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6469,hsa04340,Hedgehog signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6469,hsa04360,Axon guidance - Homo sapiens (human),KEGG REST,2026-12-13
+6469,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6469,hsa05205,Proteoglycans in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6469,hsa05217,Basal cell carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+6469,hsa05226,Gastric cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6532,hsa04082,Neuroactive ligand signaling - Homo sapiens (human),KEGG REST,2026-12-13
+6532,hsa04721,Synaptic vesicle cycle - Homo sapiens (human),KEGG REST,2026-12-13
+6532,hsa04726,Serotonergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa01521,EGFR tyrosine kinase inhibitor resistance - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa01522,Endocrine resistance - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04012,ErbB signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04015,Rap1 signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04062,Chemokine signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04137,Mitophagy - animal - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04144,Endocytosis - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04360,Axon guidance - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04370,VEGF signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04510,Focal adhesion - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04517,IgSF CAM signaling - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04518,Integrin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04520,Adherens junction - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04530,Tight junction - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04540,Gap junction - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04611,Platelet activation - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04613,Neutrophil extracellular trap formation - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04625,C-type lectin receptor signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04727,GABAergic synapse - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04750,Inflammatory mediator regulation of TRP channels - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04810,Regulation of actin cytoskeleton - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04912,GnRH signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04915,Estrogen signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04917,Prolactin signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04919,Thyroid hormone signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04921,Oxytocin signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa04926,Relaxin signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05100,Bacterial invasion of epithelial cells - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05120,Epithelial cell signaling in Helicobacter pylori infection - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05130,Pathogenic Escherichia coli infection - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05131,Shigellosis - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05135,Yersinia infection - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05152,Tuberculosis - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05161,Hepatitis B - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05163,Human cytomegalovirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05167,Kaposi sarcoma-associated herpesvirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05168,Herpes simplex virus 1 infection - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05203,Viral carcinogenesis - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05205,Proteoglycans in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05207,Chemical carcinogenesis - receptor activation - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05208,Chemical carcinogenesis - reactive oxygen species - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05219,Bladder cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05417,Lipid and atherosclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+6714,hsa05418,Fluid shear stress and atherosclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+6906,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+6906,hsa04918,Thyroid hormone synthesis - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa04310,Wnt signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa04390,Hippo signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa04520,Adherens junction - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa04550,Signaling pathways regulating pluripotency of stem cells - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa04916,Melanogenesis - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa04934,Cushing syndrome - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa04936,Alcoholic liver disease - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05132,Salmonella infection - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05165,Human papillomavirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05167,Kaposi sarcoma-associated herpesvirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05210,Colorectal cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05213,Endometrial cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05215,Prostate cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05216,Thyroid cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05217,Basal cell carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05221,Acute myeloid leukemia - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05224,Breast cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05225,Hepatocellular carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05226,Gastric cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6932,hsa05412,Arrhythmogenic right ventricular cardiomyopathy - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa04310,Wnt signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa04390,Hippo signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa04520,Adherens junction - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa04916,Melanogenesis - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa04934,Cushing syndrome - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa04936,Alcoholic liver disease - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05132,Salmonella infection - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05165,Human papillomavirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05167,Kaposi sarcoma-associated herpesvirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05210,Colorectal cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05213,Endometrial cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05215,Prostate cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05216,Thyroid cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05217,Basal cell carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05221,Acute myeloid leukemia - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05224,Breast cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05225,Hepatocellular carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05226,Gastric cancer - Homo sapiens (human),KEGG REST,2026-12-13
+6934,hsa05412,Arrhythmogenic right ventricular cardiomyopathy - Homo sapiens (human),KEGG REST,2026-12-13
+7067,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+7067,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+7067,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+7067,hsa04919,Thyroid hormone signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+7068,hsa04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),KEGG REST,2026-12-13
+7068,hsa04081,Hormone signaling - Homo sapiens (human),KEGG REST,2026-12-13
+7068,hsa04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),KEGG REST,2026-12-13
+7068,hsa04919,Thyroid hormone signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa01522,Endocrine resistance - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa01524,Platinum drug resistance - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa03440,Homologous recombination - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04010,MAPK signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04071,Sphingolipid signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04110,Cell cycle - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04115,p53 signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04137,Mitophagy - animal - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04151,PI3K-Akt signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04210,Apoptosis - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04211,Longevity regulating pathway - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04216,Ferroptosis - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04218,Cellular senescence - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04310,Wnt signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04722,Neurotrophin signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa04919,Thyroid hormone signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05012,Parkinson disease - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05014,Amyotrophic lateral sclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05016,Huntington disease - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05131,Shigellosis - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05160,Hepatitis C - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05161,Hepatitis B - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05162,Measles - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05163,Human cytomegalovirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05165,Human papillomavirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05166,Human T-cell leukemia virus 1 infection - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05167,Kaposi sarcoma-associated herpesvirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05168,Herpes simplex virus 1 infection - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05169,Epstein-Barr virus infection - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05202,Transcriptional misregulation in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05203,Viral carcinogenesis - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05205,Proteoglycans in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05206,MicroRNAs in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05210,Colorectal cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05212,Pancreatic cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05213,Endometrial cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05214,Glioma - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05215,Prostate cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05216,Thyroid cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05217,Basal cell carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05218,Melanoma - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05219,Bladder cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05220,Chronic myeloid leukemia - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05222,Small cell lung cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05223,Non-small cell lung cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05224,Breast cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05225,Hepatocellular carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05226,Gastric cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05230,Central carbon metabolism in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05417,Lipid and atherosclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+7157,hsa05418,Fluid shear stress and atherosclerosis - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa04310,Wnt signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa04390,Hippo signaling pathway - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa04519,Cadherin signaling - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa04520,Adherens junction - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa04916,Melanogenesis - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa04934,Cushing syndrome - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa04936,Alcoholic liver disease - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05132,Salmonella infection - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05165,Human papillomavirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05167,Kaposi sarcoma-associated herpesvirus infection - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05200,Pathways in cancer - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05210,Colorectal cancer - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05213,Endometrial cancer - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05215,Prostate cancer - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05216,Thyroid cancer - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05217,Basal cell carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05221,Acute myeloid leukemia - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05224,Breast cancer - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05225,Hepatocellular carcinoma - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05226,Gastric cancer - Homo sapiens (human),KEGG REST,2026-12-13
+83439,hsa05412,Arrhythmogenic right ventricular cardiomyopathy - Homo sapiens (human),KEGG REST,2026-12-13
+8438,hsa03440,Homologous recombination - Homo sapiens (human),KEGG REST,2026-12-13

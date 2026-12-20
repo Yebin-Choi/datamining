@@ -1,0 +1,50 @@
+﻿source,step,reason,detail,retrieved_date
+BindingDB,target_list,no_uniprot_accession_for_gene,"752 of our 885 genes have no human reviewed UniProt accession in 07_uniprot_proteins.csv and are not shared by both arms, so BindingDB was never asked about them. That file was built from the drug arm's gene-species table; the genes added here are the ones both arms share. Examples: A2ML1, AADACL4, ABCA15P, ABCC1, ABCC3, ABCC4, ABCC9, ABCG1, ABCG2, ABHD16B, ABL1, ACACA, ACBD5, ACTL7B, ADAM30",2026-12-19
+Expression Atlas,filter_genes,gene_absent_from_all_experiments,"24 of 885 genes have no row in any of E-MTAB-513/E-MTAB-2836/E-GTEX-8. Usually the symbol is a pseudogene, a withdrawn symbol or an identifier the Atlas matrices do not carry. Examples: ABCA15P, ANKRD20A12P, ARB2BP, BALR6, CATSPERT, CDK11, CFAP95-DT, CYP2A4, CYP3A, FHL1P1, HSD52, IGH, L1CAM-AS1, LINC00473, LINC00696, LINC03040, PBX3-DT, REDIC1, RPL26L1-AS1, SACK1C",2026-12-19
+BindingDB,by_compound,no_record_returned,OXYCODONE (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,HYDROCODONE (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,HYDROMORPHONE (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,OXYMORPHONE (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,PETHIDINE (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,DIHYDROCODEINE (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,TILIDINE (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,LORAZEPAM (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,MIDAZOLAM (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,TEMAZEPAM (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,NITRAZEPAM (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,OXAZEPAM (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,FLUNITRAZEPAM (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,CHLORDIAZEPOXIDE (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,BROMAZEPAM (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,ESTAZOLAM (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,CLOBAZAM (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Bifenthrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Cyphenothrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Deltamethrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Etofenprox (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Imiprothrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Lambda-cyhalothrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Metofluthrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Permethrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Piperonyl butoxide (PBO) (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Prallethrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Pyrethrins (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Transfluthrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,Zeta-Cypermethrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,d-Phenothrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_compound,no_record_returned,α-Cypermethrin (structure search at 0.95 similarity returned 0 hits),2026-12-19
+BindingDB,by_target,no_record_returned,ALB (Q8TES7): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,FGF22 (Q9HCT0): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,GABRE (P78334): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,GABRG3 (Q99928): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,GABRP (O00591): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,GABRQ (Q9UN88): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,GLI3 (P10071): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,GMNN (O75496): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,GPT2 (Q8TD30): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,LEF1 (Q9UJU2): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,PMP22 (Q01453): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,RAD54L (Q92698): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,REV3L (O60673): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,TCF7 (P36402): BindingDB holds no affinity at or below 10000 nM,2026-12-19
+BindingDB,by_target,no_record_returned,TCF7L1 (Q9HCS4): BindingDB holds no affinity at or below 10000 nM,2026-12-19

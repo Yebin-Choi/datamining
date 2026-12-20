@@ -1,0 +1,77 @@
+﻿origin,claim_kind,verdict_status,n
+49_crossdomain_summary.csv,derived,unreviewed,9
+_input_validation.csv,negative,unreviewed,5
+04_clinpgx_annotations.csv,measurement,unreviewed,3
+39d_dedup_screen.csv,negative,unreviewed,3
+69_docking_cyp3a4.csv,derived,unreviewed,2
+65_framework_statements.csv,design,unreviewed,2
+67_mechanism_family_overlap.csv,derived,unreviewed,2
+68_pk_query_coverage.csv,design,unreviewed,2
+53_measured_synergy.csv,measurement,unreviewed,2
+01d_identity_all32.csv,design,unreviewed,2
+30_individual_distributions.csv,derived,unreviewed,2
+31_psych_faers_signals.csv,derived,unreviewed,2
+35_null_sensitivity.csv,negative,unreviewed,1
+30_individual_missingness.csv,derived,unreviewed,1
+05_ddinter_pairs.csv + 06_twosides_coverage.csv + 20_sider_coverage.csv + 22_lincs_coverage.csv + 19_geo_coverage.csv + 16_clinicaltrials.csv + 16_clinicaltrials_combination.csv + 17_atc_classes.csv + 07_uniprot_proteins.csv + 08_hpa_tissue.csv + 18_pdbe_structures.csv,negative,unreviewed,1
+23_ice_neuro_endpoints.csv + 46_insecticide_ice_neuro.csv,negative,unreviewed,1
+03_faers_reports.parquet,derived,unreviewed,1
+01d_identity_all32.csv + 66a_insecticide_smiles.csv,design,unreviewed,1
+02_fda_pgx_associations.csv,negative,unreviewed,1
+02_fda_table_guards.csv,derived,unreviewed,1
+49_cyp_bridge.csv,inferred,current,1
+50_bindingdb_affinity.csv,measurement,unreviewed,1
+50_bindingdb_affinity.csv + 02_label_cyp_summary.csv,inferred,unreviewed,1
+39b_synergy_negative_control.csv,negative,unreviewed,1
+39d_dedup_screen.csv,derived,unreviewed,1
+49_crossdomain_gaps.csv,negative,unreviewed,1
+49_crossdomain_shared_genes.csv,inferred,current,1
+39_synergy_candidates.csv,derived,unreviewed,1
+57_vet_adverse_events.csv,measurement,unreviewed,1
+57_vet_adverse_events.csv,negative,unreviewed,1
+58_mea_arm_potency.csv,negative,unreviewed,1
+58_mea_concentration_addition.csv,derived,unreviewed,1
+58_mea_concentration_addition.csv,measurement,unreviewed,1
+58_mea_concentration_addition.csv,negative,unreviewed,1
+59_vet_pbo_controlled.csv,negative,unreviewed,1
+59_vet_severity_by_count.csv,derived,unreviewed,1
+60_cyp_interaction_magnitude.csv,negative,unreviewed,1
+60_cyp_interaction_magnitude.csv + 60b_auc_row_audit.csv,measurement,unreviewed,1
+60_cyp_threshold_definitions.csv + 60_cyp_gaps.csv,negative,unreviewed,1
+53_synergy_pair_rejected.csv,negative,unreviewed,1
+53b_audit_scope.csv,design,unreviewed,1
+53b_interpretation_audit.csv,negative,unreviewed,1
+54_combination_coverage.csv,negative,unreviewed,1
+54_combination_screens.csv,negative,unreviewed,1
+61_silence_vs_absence.csv,negative,unreviewed,1
+61_leave_one_out.csv,derived,unreviewed,1
+60_pbo_vs_clinical_inhibitors.csv,negative,unreviewed,1
+60_pbo_vs_clinical_inhibitors.csv,derived,unreviewed,1
+60_fda_inhibitor_classification.csv,measurement,unreviewed,1
+62_null_model_sensitivity.csv,negative,unreviewed,1
+63_pbo_enzyme_concentration_verdict.csv,negative,unreviewed,1
+63_nhanes_biomonitoring.csv,derived,unreviewed,1
+64_schedule_association.csv,derived,unreviewed,1
+65_cns_drug_absence_scan.csv,negative,unreviewed,1
+65_framework_statements.csv,measurement,unreviewed,1
+65_framework_statements.csv,negative,unreviewed,1
+64_drug_arm_potency_extended.csv,negative,unreviewed,1
+64_drug_screening_inventory.csv,measurement,unreviewed,1
+64_drug_screening_inventory.csv,negative,unreviewed,1
+64_candidate_addition_pairs.csv,negative,unreviewed,1
+66_pairwise_similarity.csv,negative,unreviewed,1
+66_pairwise_similarity.csv,design,unreviewed,1
+66_motif_arm_summary.csv,derived,unreviewed,1
+65_framework_statements.csv + 65_substance_in_framework.csv,design,unreviewed,1
+67_shared_gene_provenance.csv,negative,unreviewed,1
+67_mechanism_family_overlap.csv,negative,unreviewed,1
+68_pbo_drug_pk_interaction.csv,negative,unreviewed,1
+67_convergence_verdict.csv,design,unreviewed,1
+68_pbo_drug_pk_interaction.csv,measurement,unreviewed,1
+69_docking_cyp3a4.csv,negative,unreviewed,1
+_manifest.csv + evidence_table.csv,derived,unreviewed,1
+evidence_table.csv,design,unreviewed,1
+evidence_table.csv,negative,unreviewed,1
+evidence_table.csv + T1_data_sources.csv,derived,unreviewed,1
+methods_agreement.csv,derived,unreviewed,1
+methods_m1_sensitivity.csv,derived,unreviewed,1

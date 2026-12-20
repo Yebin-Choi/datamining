@@ -1,0 +1,33 @@
+﻿substance,grid_class,found_in_twosides,names_tried,source_db,retrieved_date
+alprazolam,benzodiazepine,True,alprazolam,TWOSIDES,2026-12-18
+bromazepam,benzodiazepine,True,bromazepam,TWOSIDES,2026-12-18
+buprenorphine,opioid,True,buprenorphine,TWOSIDES,2026-12-18
+carisoprodol,sedative,True,carisoprodol; soma,TWOSIDES,2026-12-18
+chlordiazepoxide,benzodiazepine,True,chlordiazepoxide,TWOSIDES,2026-12-18
+clobazam,benzodiazepine,True,clobazam,TWOSIDES,2026-12-18
+clonazepam,benzodiazepine,True,clonazepam,TWOSIDES,2026-12-18
+codeine,opioid,True,codeine,TWOSIDES,2026-12-18
+diazepam,benzodiazepine,True,diazepam,TWOSIDES,2026-12-18
+dihydrocodeine,opioid,True,dihydrocodeine; dhc,TWOSIDES,2026-12-18
+estazolam,benzodiazepine,True,estazolam,TWOSIDES,2026-12-18
+fentanyl,opioid,True,fentanyl,TWOSIDES,2026-12-18
+flunitrazepam,benzodiazepine,True,flunitrazepam,TWOSIDES,2026-12-18
+gamma-hydroxybutiric acid,sedative,True,gamma-hydroxybutiric acid; sodium oxybate; xyrem; ghb; gamma-hydroxybutyric acid,TWOSIDES,2026-12-18
+hydrocodone,opioid,True,hydrocodone,TWOSIDES,2026-12-18
+hydromorphone,opioid,True,hydromorphone,TWOSIDES,2026-12-18
+lorazepam,benzodiazepine,True,lorazepam,TWOSIDES,2026-12-18
+meprobamate,sedative,True,meprobamate; miltown; equanil,TWOSIDES,2026-12-18
+methadone,opioid,True,methadone,TWOSIDES,2026-12-18
+midazolam,benzodiazepine,True,midazolam,TWOSIDES,2026-12-18
+morphine,opioid,True,morphine,TWOSIDES,2026-12-18
+nitrazepam,benzodiazepine,True,nitrazepam,TWOSIDES,2026-12-18
+oxazepam,benzodiazepine,True,oxazepam,TWOSIDES,2026-12-18
+oxycodone,opioid,True,oxycodone,TWOSIDES,2026-12-18
+oxymorphone,opioid,True,oxymorphone,TWOSIDES,2026-12-18
+pentobarbital,sedative,True,pentobarbital; nembutal; pentobarbitone,TWOSIDES,2026-12-18
+pethidine,opioid,True,pethidine; meperidine; demerol,TWOSIDES,2026-12-18
+phenobarbital,sedative,True,phenobarbital; luminal; phenobarbitone,TWOSIDES,2026-12-18
+temazepam,benzodiazepine,True,temazepam,TWOSIDES,2026-12-18
+tilidine,opioid,True,tilidine,TWOSIDES,2026-12-18
+triazolam,benzodiazepine,True,triazolam,TWOSIDES,2026-12-18
+zolpidem,benzodiazepine,True,zolpidem,TWOSIDES,2026-12-18

@@ -1,0 +1,13 @@
+﻿feature,gain,gain_share,feature_group,model
+n_reactions,1371.056640625,0.1701,report metadata,M_both
+seriousnesslifethreatening,941.837646484375,0.1169,report metadata,M_both
+n_drugs,907.8442993164062,0.1126,report metadata,M_both
+is_serious,821.0383911132812,0.1019,report metadata,M_both
+country_code,772.484130859375,0.0959,patient covariate,M_both
+seriousnessdeath,753.0848999023438,0.0934,report metadata,M_both
+patientsex,623.9100952148438,0.0774,patient covariate,M_both
+age_years,513.1981201171875,0.0637,patient covariate,M_both
+seriousnessother,357.8604736328125,0.0444,report metadata,M_both
+seriousnesshospitalization,339.0390625,0.0421,report metadata,M_both
+patientweight,329.44873046875,0.0409,patient covariate,M_both
+seriousnessdisabling,328.2196960449219,0.0407,report metadata,M_both

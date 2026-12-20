@@ -1,0 +1,20 @@
+﻿drug,grid_role,isoform,role,n_sentences,n_sections,rules,source_db,retrieved_date
+ALPRAZOLAM,benzodiazepine_or_zdrug,CYP3A,substrate,3,1,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+ALPRAZOLAM,benzodiazepine_or_zdrug,CYP3A4,substrate,1,1,R1_direct_substrate,openFDA /drug/label.json (section free text),2026-12-13
+BUPRENORPHINE,opioid,CYP3A4,substrate,2,1,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+FENTANYL,opioid,CYP3A4,substrate,3,2,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+HYDROCODONE,opioid,CYP2D6,substrate,1,1,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+HYDROCODONE,opioid,CYP3A4,substrate,3,2,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+METHADONE,opioid,CYP2B6,substrate,3,2,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+METHADONE,opioid,CYP2C19,substrate,3,2,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+METHADONE,opioid,CYP2C9,substrate,3,2,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+METHADONE,opioid,CYP2D6,substrate,2,2,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+METHADONE,opioid,CYP3A4,substrate,3,2,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+OXYCODONE,opioid,CYP2D6,substrate,1,1,R1_direct_substrate,openFDA /drug/label.json (section free text),2026-12-13
+OXYCODONE,opioid,CYP3A,substrate,1,1,R1_direct_substrate,openFDA /drug/label.json (section free text),2026-12-13
+OXYCODONE,opioid,CYP3A4,substrate,1,1,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+PETHIDINE,opioid,CYP2B6,substrate,3,2,R1_direct_substrate;R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+PETHIDINE,opioid,CYP3A4,substrate,4,3,R1_direct_substrate;R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+TRIAZOLAM,benzodiazepine_or_zdrug,CYP3A,substrate,3,1,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+TRIAZOLAM,benzodiazepine_or_zdrug,CYP3A4,substrate,1,1,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13
+ZOLPIDEM,benzodiazepine_or_zdrug,CYP3A4,substrate,5,2,R2_perpetrator_effect,openFDA /drug/label.json (section free text),2026-12-13

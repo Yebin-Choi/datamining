@@ -1,0 +1,10 @@
+﻿class_pair,applicable_null_model,n_cells,median_ratio,exceeds_1
+benzodiazepine-benzodiazepine,concentration_addition,105,1.3588839848008551,True
+benzodiazepine-benzodiazepine,independent_action,400,0.5524671679092057,False
+benzodiazepine-opioid,independent_action,805,0.5855204876609558,False
+benzodiazepine-sedative,concentration_addition,25,0.6688334140100961,False
+benzodiazepine-sedative,independent_action,275,0.2400002920896486,False
+opioid-opioid,concentration_addition,140,0.6660823159803468,False
+opioid-opioid,independent_action,180,0.12860462236185943,False
+opioid-sedative,independent_action,260,0.3284101432502188,False
+sedative-sedative,independent_action,30,0.24343823948512022,False

@@ -1,0 +1,33 @@
+﻿substance,grid_class,n_reports,source_db,retrieved_date
+alprazolam,benzodiazepine,213391,openFDA FAERS,2026-12-18
+bromazepam,benzodiazepine,12992,openFDA FAERS,2026-12-18
+buprenorphine,opioid,135544,openFDA FAERS,2026-12-18
+carisoprodol,sedative,20512,openFDA FAERS,2026-12-18
+chlordiazepoxide,benzodiazepine,5375,openFDA FAERS,2026-12-18
+clobazam,benzodiazepine,25499,openFDA FAERS,2026-12-18
+clonazepam,benzodiazepine,165916,openFDA FAERS,2026-12-18
+codeine,opioid,101993,openFDA FAERS,2026-12-18
+diazepam,benzodiazepine,126202,openFDA FAERS,2026-12-18
+dihydrocodeine,opioid,7331,openFDA FAERS,2026-12-18
+estazolam,benzodiazepine,2153,openFDA FAERS,2026-12-18
+fentanyl,opioid,141933,openFDA FAERS,2026-12-18
+flunitrazepam,benzodiazepine,3901,openFDA FAERS,2026-12-18
+gamma-hydroxybutiric acid,sedative,75894,openFDA FAERS,2026-12-18
+hydrocodone,opioid,227268,openFDA FAERS,2026-12-18
+hydromorphone,opioid,131290,openFDA FAERS,2026-12-18
+lorazepam,benzodiazepine,189407,openFDA FAERS,2026-12-18
+meprobamate,sedative,2202,openFDA FAERS,2026-12-18
+methadone,opioid,56396,openFDA FAERS,2026-12-18
+midazolam,benzodiazepine,34572,openFDA FAERS,2026-12-18
+morphine,opioid,215201,openFDA FAERS,2026-12-18
+nitrazepam,benzodiazepine,4320,openFDA FAERS,2026-12-18
+oxazepam,benzodiazepine,22832,openFDA FAERS,2026-12-18
+oxycodone,opioid,443075,openFDA FAERS,2026-12-18
+oxymorphone,opioid,31931,openFDA FAERS,2026-12-18
+pentobarbital,sedative,958,openFDA FAERS,2026-12-18
+pethidine,opioid,13466,openFDA FAERS,2026-12-18
+phenobarbital,sedative,20911,openFDA FAERS,2026-12-18
+temazepam,benzodiazepine,39064,openFDA FAERS,2026-12-18
+tilidine,opioid,3718,openFDA FAERS,2026-12-18
+triazolam,benzodiazepine,4190,openFDA FAERS,2026-12-18
+zolpidem,benzodiazepine,141009,openFDA FAERS,2026-12-18

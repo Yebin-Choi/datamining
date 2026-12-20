@@ -1,0 +1,2 @@
+﻿rows_in_53,rows_with_a_direction,rows_flagged_by_heuristic,rows_hand_audited,rows_refuted_or_unsupported,rows_not_audited,selection_rule,limitation
+140,109,10,10,4,99,근거 문장에 가설 동사가 있고 결과 동사가 없는 행,"감사하지 않은 99 행은 근거 문장에 결과 동사가 적어도 하나 있다는 것뿐이고, 방향이 옳다는 확인은 받지 않았다. 이 감사는 전수가 아니다."

@@ -1,0 +1,16 @@
+﻿ingredient,step,reason,detail
+Bifenthrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Cyphenothrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Deltamethrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Etofenprox,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Imiprothrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Lambda-cyhalothrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Metofluthrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Permethrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Piperonyl butoxide (PBO),ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Prallethrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Pyrethrins,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Transfluthrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+Zeta-Cypermethrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+d-Phenothrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음
+α-Cypermethrin,ice,access_blocked_timeout,ice.ntp.niehs.nih.gov API 무응답 (2026-12-19 확인). 우회하지 않음

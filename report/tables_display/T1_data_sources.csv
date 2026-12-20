@@ -1,0 +1,21 @@
+﻿Data type,Database,Routes,Records,What it answered
+Adverse events,openFDA (FDA CVM animal ADE),1,"15,963",Veterinary reports naming both arms
+Adverse events,openFDA (FAERS),1,"1,549",Depressant pairs and outcomes per report
+Assays,PubChem BioAssay,1,"9,389","Which assays were run, and outcome"
+Assays,NICEATM ICE,2,26,In-vitro neurotoxicity endpoints
+Bioactivity,ChEMBL,3,"1,862",Measured activity against each target
+Bioactivity,BindingDB,3,983,Measured binding affinities
+Chemical-gene,CTD,5,"19,754","Curated chemical-gene, disease links"
+Genes,Open Targets Platform,1,"7,500","Genes tied to neurological, psychiatric disease"
+Literature,Europe PMC,3,633,Papers reporting measured interactions
+Literature,PubMed,3,428,Papers describing these substances together
+Pathways,KEGG,2,"4,112",Pathways containing the shared genes
+Pathways,AOP-Wiki,2,973,Shared adverse-outcome key events
+Pathways,Reactome,1,124,Reactions containing the shared genes
+Pharmacogenetics,ClinPGx,1,"1,699",Variants that change drug response
+Proteins,STRING,1,"1,839",Protein interactions among shared genes
+Regulatory,FDA guidance tables,3,404,"CYP inhibitors, substrates, pharmacogenetic pairs"
+Regulatory,openFDA (drug labels),4,53,"Label text on interactions, CYP role"
+Structure,PubChem PUG-REST,1,15,Structure for each named substance
+Structure,RCSB PDB,1,Structure,CYP3A4 crystal structure with bound drug
+Substance list,INCB Yellow/Green List,1,27,Which substances are internationally scheduled

@@ -1,0 +1,117 @@
+{
+ "n": 14,
+ "figures": [
+  {
+   "number": "F1",
+   "section": "1.1",
+   "file": "report/figures/F1_study_overview.png",
+   "title": "Study overview: two substance groups, the gene layer and the outcome",
+   "width_in_at_2000dpi": 0.82,
+   "placement": "Place F1 inside section 1.1. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F2",
+   "section": "2.1",
+   "file": "report/figures/F2_coverage_by_database.png",
+   "title": "Records per substance and source database, grouped by substance class",
+   "width_in_at_2000dpi": 1.06,
+   "placement": "Place F2 inside section 2.1. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F3",
+   "section": "2.2",
+   "file": "report/figures/F3_identifier_link_map.png",
+   "title": "Identifiers used for each join between data types",
+   "width_in_at_2000dpi": 0.98,
+   "placement": "Place F3 inside section 2.2. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F4",
+   "section": "2.3",
+   "file": "report/figures/F4_db_relation_histogram.png",
+   "title": "Record counts per source database by relation type, and by evidence grade",
+   "width_in_at_2000dpi": 1.06,
+   "placement": "Place F4 inside section 2.3. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F5",
+   "section": "3.1",
+   "file": "report/figures/F5_cross_grid.png",
+   "title": "Shared genes per cross pair across the grid, counting genes of any kind; the neurotoxicity reference subset is counted separately in section 4.2",
+   "width_in_at_2000dpi": 1.01,
+   "placement": "Place F5 inside section 3.1. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F6",
+   "section": "4.2",
+   "file": "report/figures/F6_convergence_level.png",
+   "title": "Structural similarity by pair type, and gene-family membership by side",
+   "width_in_at_2000dpi": 0.98,
+   "placement": "Place F6 inside section 4.2. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F7",
+   "section": "4.2",
+   "file": "report/figures/F7_neuro_targets.png",
+   "title": "Target-set overlap between depressant classes, and records per target",
+   "width_in_at_2000dpi": 1.03,
+   "placement": "Place F7 inside section 4.2. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F8",
+   "section": "4.3",
+   "file": "report/figures/F8_cyp_bridge.png",
+   "title": "Records per cytochrome isoform, and per drug by species",
+   "width_in_at_2000dpi": 1.03,
+   "placement": "Place F8 inside section 4.3. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F9",
+   "section": "4.4",
+   "file": "report/figures/F9_aop_links.png",
+   "title": "Substance-pathway links per side, and nervous-system share of shared key events",
+   "width_in_at_2000dpi": 0.96,
+   "placement": "Place F9 inside section 4.4. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F10",
+   "section": "4.5",
+   "file": "report/figures/F10_concentration_addition.png",
+   "title": "Activity threshold concentrations per insecticide against the depressant range, and potency ratios",
+   "width_in_at_2000dpi": 1.0,
+   "placement": "Place F10 inside section 4.5. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F11",
+   "section": "4.6",
+   "file": "report/figures/F11_assay_bias.png",
+   "title": "Assay results and active share, all targets against shared targets",
+   "width_in_at_2000dpi": 0.96,
+   "placement": "Place F11 inside section 4.6. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F12",
+   "section": "4.7",
+   "file": "report/figures/F12_psych_individual.png",
+   "title": "Reporting odds ratios by reaction, and outcome mention by patient covariate",
+   "width_in_at_2000dpi": 1.06,
+   "placement": "Place F12 inside section 4.7. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F13",
+   "section": "2.1",
+   "file": "report/figures/F13_database_scale.png",
+   "title": "Database scale: usable records per database, evidence-carrying against queried-only",
+   "width_in_at_2000dpi": 1.03,
+   "placement": "Place F13 inside section 2.1. The sentence that explains it goes immediately below it, never after a run of other figures."
+  },
+  {
+   "number": "F14",
+   "section": "5",
+   "file": "report/figures/F14_claim_requirements.png",
+   "title": "What a synergy claim requires, and what these data reach",
+   "width_in_at_2000dpi": 0.82,
+   "placement": "Place F14 inside section 5. The sentence that explains it goes immediately below it, never after a run of other figures."
+  }
+ ]
+}

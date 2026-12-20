@@ -1,0 +1,220 @@
+﻿kind,endpoint,substance,arm,field,detail,retrieved_date
+substance_absent,animalandveterinary/event,pethidine,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,dihydrocodeine,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,tilidine,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,nitrazepam,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,triazolam,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,flunitrazepam,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,chlordiazepoxide,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,bromazepam,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,estazolam,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,clobazam,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,gamma-hydroxybutiric acid,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,meprobamate,cns_depressant,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,Imiprothrin,insecticide,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,Metofluthrin,insecticide,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,Prallethrin,insecticide,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,animalandveterinary/event,Transfluthrin,insecticide,drug.active_ingredients.name,총 적중 0. 동물용 의약품 성분이 아니다.,2026-12-19
+substance_absent,drug/event,Bifenthrin,insecticide,patient.drug.activesubstance.activesubstancename|patient.drug.medicinalproduct,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/event,Cyphenothrin,insecticide,patient.drug.activesubstance.activesubstancename|patient.drug.medicinalproduct,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/event,Etofenprox,insecticide,patient.drug.activesubstance.activesubstancename|patient.drug.medicinalproduct,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/event,Imiprothrin,insecticide,patient.drug.activesubstance.activesubstancename|patient.drug.medicinalproduct,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/event,Lambda-cyhalothrin,insecticide,patient.drug.activesubstance.activesubstancename|patient.drug.medicinalproduct,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/event,Metofluthrin,insecticide,patient.drug.activesubstance.activesubstancename|patient.drug.medicinalproduct,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/event,Prallethrin,insecticide,patient.drug.activesubstance.activesubstancename|patient.drug.medicinalproduct,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/event,Transfluthrin,insecticide,patient.drug.activesubstance.activesubstancename|patient.drug.medicinalproduct,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/label,Cyphenothrin,insecticide,openfda.substance_name|active_ingredient,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/label,Deltamethrin,insecticide,openfda.substance_name|active_ingredient,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/label,Etofenprox,insecticide,openfda.substance_name|active_ingredient,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/label,Imiprothrin,insecticide,openfda.substance_name|active_ingredient,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/label,Lambda-cyhalothrin,insecticide,openfda.substance_name|active_ingredient,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/label,Metofluthrin,insecticide,openfda.substance_name|active_ingredient,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/label,Prallethrin,insecticide,openfda.substance_name|active_ingredient,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/label,Transfluthrin,insecticide,openfda.substance_name|active_ingredient,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/label,Zeta-Cypermethrin,insecticide,openfda.substance_name|active_ingredient,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/label,d-Phenothrin,insecticide,openfda.substance_name|active_ingredient,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/label,α-Cypermethrin,insecticide,openfda.substance_name|active_ingredient,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/ndc,Cyphenothrin,insecticide,active_ingredients.name|generic_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/ndc,Deltamethrin,insecticide,active_ingredients.name|generic_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/ndc,Etofenprox,insecticide,active_ingredients.name|generic_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/ndc,Imiprothrin,insecticide,active_ingredients.name|generic_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/ndc,Lambda-cyhalothrin,insecticide,active_ingredients.name|generic_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/ndc,Metofluthrin,insecticide,active_ingredients.name|generic_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/ndc,Prallethrin,insecticide,active_ingredients.name|generic_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/ndc,Transfluthrin,insecticide,active_ingredients.name|generic_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/ndc,Zeta-Cypermethrin,insecticide,active_ingredients.name|generic_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/ndc,d-Phenothrin,insecticide,active_ingredients.name|generic_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/ndc,α-Cypermethrin,insecticide,active_ingredients.name|generic_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,Bifenthrin,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,Cyphenothrin,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,Deltamethrin,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,Etofenprox,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,Imiprothrin,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,Lambda-cyhalothrin,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,Metofluthrin,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,Prallethrin,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,Transfluthrin,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,Zeta-Cypermethrin,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,d-Phenothrin,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/drugsfda,α-Cypermethrin,insecticide,openfda.substance_name|products.active_ingredients.name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,oxymorphone,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,pethidine,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,dihydrocodeine,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,tilidine,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,nitrazepam,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,oxazepam,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,triazolam,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,flunitrazepam,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,bromazepam,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,estazolam,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,gamma-hydroxybutiric acid,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,pentobarbital,cns_depressant,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Bifenthrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Cyphenothrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Deltamethrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Etofenprox,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Imiprothrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Lambda-cyhalothrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Metofluthrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Permethrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Piperonyl butoxide (PBO),insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Prallethrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Pyrethrins,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Transfluthrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,Zeta-Cypermethrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,d-Phenothrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/enforcement,α-Cypermethrin,insecticide,openfda.substance_name|product_description,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,codeine,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,oxycodone,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,methadone,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,hydrocodone,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,oxymorphone,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,buprenorphine,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,pethidine,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,dihydrocodeine,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,tilidine,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,diazepam,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,alprazolam,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,temazepam,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,nitrazepam,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,oxazepam,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,triazolam,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,flunitrazepam,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,chlordiazepoxide,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,bromazepam,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,estazolam,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,clobazam,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,zolpidem,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,gamma-hydroxybutiric acid,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,pentobarbital,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,carisoprodol,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,meprobamate,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,phenobarbital,cns_depressant,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Bifenthrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Cyphenothrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Deltamethrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Etofenprox,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Imiprothrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Lambda-cyhalothrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Metofluthrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Permethrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Piperonyl butoxide (PBO),insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Prallethrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Pyrethrins,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Transfluthrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,Zeta-Cypermethrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,d-Phenothrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,drug/shortages,α-Cypermethrin,insecticide,generic_name|openfda.substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,other/substance,gamma-hydroxybutiric acid,cns_depressant,names.stdName,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,other/unii,pethidine,cns_depressant,substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,other/unii,gamma-hydroxybutiric acid,cns_depressant,substance_name,모든 이름 변형에서 적중 0.,2026-12-19
+no_substance_hits,other/nsde,(probe only — permethrin),both,proprietary_name,엔드포인트도 'proprietary_name' 필드도 살아 있다(총 675821). 대표 물질(permethrin)로 적중 0건. 레코드 단위가 물질이 아니라 기기/문서/제품이라 이 과제에 쓸 것이 없다.,2026-12-19
+no_substance_hits,other/historicaldocument,(probe only — permethrin),both,text,엔드포인트도 'text' 필드도 살아 있다(총 8858). 대표 물질(permethrin)로 적중 2건. 레코드 단위가 물질이 아니라 기기/문서/제품이라 이 과제에 쓸 것이 없다.,2026-12-19
+substance_absent,food/event,codeine,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,oxycodone,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,morphine,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,methadone,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,hydrocodone,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,hydromorphone,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,oxymorphone,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,buprenorphine,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,pethidine,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,dihydrocodeine,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,tilidine,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,diazepam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,alprazolam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,lorazepam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,midazolam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,temazepam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,nitrazepam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,oxazepam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,triazolam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,flunitrazepam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,chlordiazepoxide,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,bromazepam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,estazolam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,clobazam,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,gamma-hydroxybutiric acid,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,pentobarbital,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,carisoprodol,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,meprobamate,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,phenobarbital,cns_depressant,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Bifenthrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Cyphenothrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Deltamethrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Etofenprox,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Imiprothrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Lambda-cyhalothrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Metofluthrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Permethrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Piperonyl butoxide (PBO),insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Prallethrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Pyrethrins,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Transfluthrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,Zeta-Cypermethrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,d-Phenothrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/event,α-Cypermethrin,insecticide,products.name_brand,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,oxycodone,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,fentanyl,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,methadone,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,hydrocodone,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,hydromorphone,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,oxymorphone,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,buprenorphine,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,pethidine,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,dihydrocodeine,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,tilidine,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,diazepam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,alprazolam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,lorazepam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,clonazepam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,midazolam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,temazepam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,nitrazepam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,oxazepam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,triazolam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,flunitrazepam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,chlordiazepoxide,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,bromazepam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,estazolam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,clobazam,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,zolpidem,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,gamma-hydroxybutiric acid,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,pentobarbital,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,carisoprodol,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,meprobamate,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,phenobarbital,cns_depressant,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,Bifenthrin,insecticide,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,Cyphenothrin,insecticide,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,Deltamethrin,insecticide,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,Etofenprox,insecticide,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,Imiprothrin,insecticide,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,Metofluthrin,insecticide,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,Piperonyl butoxide (PBO),insecticide,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,Prallethrin,insecticide,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,Pyrethrins,insecticide,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,Transfluthrin,insecticide,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+substance_absent,food/enforcement,d-Phenothrin,insecticide,product_description|reason_for_recall,모든 이름 변형에서 적중 0.,2026-12-19
+no_substance_hits,device/event,(probe only — permethrin),both,device.generic_name,엔드포인트도 'device.generic_name' 필드도 살아 있다(총 27115485). 대표 물질(permethrin)로 적중 0건. 레코드 단위가 물질이 아니라 기기/문서/제품이라 이 과제에 쓸 것이 없다.,2026-12-19
+no_substance_hits,device/recall,(probe only — permethrin),both,product_description,엔드포인트도 'product_description' 필드도 살아 있다(총 60043). 대표 물질(permethrin)로 적중 0건. 레코드 단위가 물질이 아니라 기기/문서/제품이라 이 과제에 쓸 것이 없다.,2026-12-19
+no_substance_hits,tobacco/problem,(probe only — permethrin),both,report_id,엔드포인트도 'report_id' 필드도 살아 있다(총 1383). 대표 물질(permethrin)로 적중 0건. 레코드 단위가 물질이 아니라 기기/문서/제품이라 이 과제에 쓸 것이 없다.,2026-12-19

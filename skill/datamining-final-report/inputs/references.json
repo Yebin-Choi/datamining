@@ -1,0 +1,108 @@
+{
+  "n": 20,
+  "n_cited_in_body": 11,
+  "how_to_use": "Copy every entry below into the report's References section, in this order, each written as `- **(label)** entry`. Do not rewrite an entry, do not add one, and never compose a citation, DOI or PMID yourself. Cite in the body by putting a label in parentheses; a label that is not in this list is left unnumbered in the finished document with nothing to announce the failure. The entries marked cited_in_body are the ones the confirmed report cites at a sentence; the rest are sources the report discusses rather than draws a value from.",
+  "lead_paragraph": "Eight of the entries below carry a numbered marker at the sentence they support. The rest are sources consulted while the analysis was built, among them the literature row whose claim the audit overturned, that no single sentence of this report draws a value from. `refs/bibliography.md` holds the full list of sources collected.",
+  "entries": [
+    {
+      "label": "Benchaoui, 1996",
+      "entry": "Benchaoui HA. (1996). Interaction between fenbendazole and piperonyl butoxide: pharmacokinetic and pharmacodynamic implications. *The Journal of pharmacy and pharmacology*. PMID 8866343, DOI 10.1111/j.2042-7158.1996.tb03965.x.",
+      "cited_in_body": false
+    },
+    {
+      "label": "BindingDB",
+      "entry": "BindingDB. What binding affinities are measured for each target. *3 access routes*.",
+      "cited_in_body": true
+    },
+    {
+      "label": "BindingDB, DOI 10.7270/Q2GF0S8J",
+      "entry": "BindingDB (Gilson Lab, UC San Diego). BindingDB deposition. *BindingDB REST (getLigandsByUniprots, cutoff 10000 nM)*. DOI 10.7270/Q2GF0S8J.",
+      "cited_in_body": false
+    },
+    {
+      "label": "ChEMBL",
+      "entry": "ChEMBL. What bioactivity has been measured against each target. *3 access routes*.",
+      "cited_in_body": true
+    },
+    {
+      "label": "ClinPGx",
+      "entry": "ClinPGx. Which variants change the response to these drugs. *1 access route*.",
+      "cited_in_body": true
+    },
+    {
+      "label": "Crofton et al., 1987",
+      "entry": "Crofton KM, Reiter LW. (1987). Pyrethroid insecticides and the gamma-aminobutyric acidA receptor complex: motor activity and the acoustic startle response in the rat. *The Journal of pharmacology and experimental therapeutics*. PMID 2826762, DOI 10.1016/s0022-3565(25)39315-8.",
+      "cited_in_body": true
+    },
+    {
+      "label": "CTD",
+      "entry": "Comparative Toxicogenomics Database. Which chemical-gene and chemical-disease interactions are curated. *5 access routes*.",
+      "cited_in_body": false
+    },
+    {
+      "label": "EFSA, PMID 32626259",
+      "entry": "EFSA Scientific Committee, More SJ, Bampidis V, Benford D, Bennekou SH, Bragard C, Halldorsson TI, Halldorsson TI, Hernández-Jerez AF, Koutsoumanis K, Naegeli H, Schlatter JR, Silano V, Nielsen SS, Sc. (2019). Guidance on harmonised methodologies for human health, animal health and ecological risk assessment of combined exposure to multiple chemicals. *EFSA journal. European Food Safety Authority*. PMID 32626259, DOI 10.2903/j.efsa.2019.5634.",
+      "cited_in_body": true
+    },
+    {
+      "label": "EFSA, PMID 32626428",
+      "entry": "European Food Safety Authority (EFSA), Crivellente F, Hart A, Hernandez-Jerez AF, Hougaard Bennekou S, Pedersen R, Terron A, Wolterink G, Mohimont L. (2019). Establishment of cumulative assessment groups of pesticides for their effects on the nervous system. *EFSA journal. European Food Safety Authority*. PMID 32626428, DOI 10.2903/j.efsa.2019.5800.",
+      "cited_in_body": true
+    },
+    {
+      "label": "EPA, EPA 738-R-06-004",
+      "entry": "US EPA (Special Review and Reregistration Division). (2006). Reregistration Eligibility Decision for Pyrethrins. *EPA pesticide chemical search (www3.epa.gov)*. EPA 738-R-06-004, List B, Case No. 2580. https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/red_PC-069001_7-Jun-06.pdf.",
+      "cited_in_body": true
+    },
+    {
+      "label": "EPA, guidance_on_common_mechanism",
+      "entry": "US EPA (Office of Pesticide Programs). (2002). Guidance on Cumulative Risk Assessment of Pesticide Chemicals That Have a Common Mechanism of Toxicity. *EPA website (www.epa.gov)*. OPP cumulative risk guidance, January 14, 2002. https://www.epa.gov/sites/default/files/2015-07/documents/guidance_on_common_mechanism.pdf.",
+      "cited_in_body": true
+    },
+    {
+      "label": "Europe PMC",
+      "entry": "Europe PMC. Which papers report a measured interaction between the two sides. *3 access routes*.",
+      "cited_in_body": false
+    },
+    {
+      "label": "FDA guidance tables",
+      "entry": "FDA guidance tables. Which CYP inhibitors, inducers and substrates the FDA lists, and which drug-gene pairs it recognises as pharmacogenetic associations. *3 access routes*.",
+      "cited_in_body": true
+    },
+    {
+      "label": "Kumbhakar, 2016",
+      "entry": "Kumbhakar NK. (2016). Efficacy of pharmacokinetic interactions between piperonyl butoxide and albendazole against gastrointestinal nematodiasis in goats. *Journal of helminthology*. PMID 26566193, DOI 10.1017/S0022149X15000930.",
+      "cited_in_body": false
+    },
+    {
+      "label": "openFDA drug labels",
+      "entry": "openFDA (drug labels). What the approved label says about interactions, CYP role and clinical pharmacology. *4 access routes*.",
+      "cited_in_body": false
+    },
+    {
+      "label": "openFDA FAERS",
+      "entry": "openFDA (FAERS). How often a depressant pair and an adverse outcome appear in the same spontaneous report. *1 access route*.",
+      "cited_in_body": true
+    },
+    {
+      "label": "PubMed",
+      "entry": "PubMed. Which papers describe these substances together. *3 access routes*.",
+      "cited_in_body": false
+    },
+    {
+      "label": "Sánchez, 2002",
+      "entry": "Sánchez S. (2002). Plasma achiral and chiral pharmacokinetic behaviour of intravenous oxfendazole co-administered with piperonyl butoxide in sheep. *Journal of veterinary pharmacology and therapeutics*. PMID 11874521, DOI 10.1046/j.1365-2885.2002.00365.x.",
+      "cited_in_body": false
+    },
+    {
+      "label": "Töpfer, 2014",
+      "entry": "Töpfer M. (2014). Consequences of inhibition of bumetanide metabolism in rodents on brain penetration and effects of bumetanide in chronic models of epilepsy. *The European journal of neuroscience*. PMID 24251546, DOI 10.1111/ejn.12424.",
+      "cited_in_body": false
+    },
+    {
+      "label": "WHO, IPCS Harmonization Project Document No. 7",
+      "entry": "WHO/IPCS (with ILO and UNEP). (2009). Assessment of Combined Exposures to Multiple Chemicals: Report of a WHO/IPCS International Workshop on Aggregate/Cumulative Risk Assessment. *IPCS INCHEM (inchem.org)*. IPCS Harmonization Project Document No. 7. https://inchem.org/documents/harmproj/harmproj/harmproj7.pdf.",
+      "cited_in_body": true
+    }
+  ]
+}

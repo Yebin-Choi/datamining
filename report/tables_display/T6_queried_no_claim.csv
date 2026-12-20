@@ -1,0 +1,12 @@
+﻿Database,Queried for,Scale retrieved
+DDInter,Curated drug-drug interaction pairs among the grid drugs,334 interaction pairs
+TWOSIDES,Whether each depressant appears in post-marketing interaction signals,32 depressants matched
+SIDER 4.1,Side effects printed on the drugs' own labels,640 label side-effect rows
+SigCom LINCS,Transcriptional signatures recorded for each depressant,32 depressants with signatures
+NCBI GEO,Expression series mentioning each depressant,32 depressants covered
+ClinicalTrials.gov,Registered trials naming a depressant,"5,397 registrations"
+ClinicalTrials.gov (multi-substance),Trials registering more than one grid substance,570 multi-substance trials
+WHO ATC via RxNav,Anatomical-therapeutic-chemical class of each depressant,38 class assignments
+UniProt,Reviewed human protein entries for the shared genes,103 reviewed proteins
+Human Protein Atlas,Consensus tissue RNA for the shared genes,44 genes with tissue RNA
+PDBe,Experimentally solved structures for the shared proteins,464 structures

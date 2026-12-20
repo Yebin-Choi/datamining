@@ -1,0 +1,13 @@
+﻿Check family,Check,Verdict
+FDA transcription guard,G1_pgx_rowcount,ok
+FDA transcription guard,G1_ddi_rowcount,ok
+FDA transcription guard,G2_pgx_row_anchor,ok
+FDA transcription guard,G2_ddi_row_anchor,ok
+FDA transcription guard,G3_ddi_text_fidelity,ok
+FDA transcription guard,G4_unverified_rows,ok
+input validation,V1a_all_count_columns_zero,FAIL (file excluded)
+input validation,V1b_counts_zero_but_ror_present,FAIL (file excluded)
+input validation,V3_ror_out_of_range,FAIL (file excluded)
+input validation,V8_gene_column_shape,FAIL (file excluded)
+input validation,V5_empty,FAIL (file excluded)
+input validation,all other checks,ok

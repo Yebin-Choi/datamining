@@ -1,0 +1,5 @@
+﻿Null model,Assumes,Computable here?,Reason
+Concentration addition,One substance dilutes the other,Yes,Thresholds exist for both arms (regulatory default)
+Bliss independence,Effects multiply as probabilities,No,"ICE reports thresholds, no dose-response slope"
+Highest single agent,Mixture no stronger than best component,Partly,Two sides share no effect scale
+Multiplicative reporting odds ratio,Pair rate = product of single rates,No,Insecticides have no drug reports to count

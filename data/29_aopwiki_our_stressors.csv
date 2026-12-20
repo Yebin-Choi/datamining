@@ -1,0 +1,2 @@
+﻿casrn,our_substance,aopwiki_chemical_names,n_stressor_records,n_aops_using_it_as_stressor,aop_ids,source_db,source_url,retrieved_date,limitation
+50-06-6,phenobarbital,Phenobarbital,1,2,cb5a76d0-bd19-47dc-b3d3-4277b0d49d20; d0c969ac-10c7-4e2a-b6af-1f5dd41c6d56,AOP-Wiki XML distribution (2026-10-01),https://aopwiki.org/,2026-12-19,AOP 는 개발 단계가 제각각이라 상태(status)를 같이 읽어야 한다. 스트레서 등록은 그 물질이 그 경로를 일으킨다는 확정이 아니라 제안자가 근거로 든 물질이라는 뜻이다. 경로는 가설의 정리이지 측정이 아니다. OECD 승인 단계는 이 XML 배포본에 스칼라로 들어 있지 않아 추출하지 못했다 (status 요소는 라이선스 컨테이너다). 따라서 승인 여부로 가를 수 없다.

@@ -1,0 +1,2 @@
+﻿source_db,retrieved_date,total_reports_in_database,note
+openFDA /drug/event.json (FAERS),2026-12-01,21054159,"No exposure denominator exists in FAERS. Counts support disproportionality only, never incidence."

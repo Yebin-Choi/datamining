@@ -1,0 +1,16 @@
+﻿,Link,Statement,Strength
+For,Structure,PBO carries the methylenedioxyphenyl group of CYP inhibitors,Structural fact
+For,Mechanism,That group binds heme iron and inactivates P450,Reported by others
+For,Potency,"PBO inhibits human CYP3A4, IC50 3,000 nM",Measured by others
+For,Shared target,Midazolam and PBO both bind CYP3A4 (BindingDB),"Measured, different labs"
+For,Partners,9 grid drugs are labelled CYP3A substrates,Regulator's classification
+For,Mammals,PBO raises co-dosed drug exposure in mice and sheep,"Measured by others, not human"
+For,Docking,Benzodioxole nearest heme in 8 of 9 poses; 6 of 10 contacts shared,"Prediction, orientation only"
+For,Outcome,"434 of 1,150 shared key events are nervous-system events","Curated, not measured"
+Against,No mixture data,No record measures PBO with any grid depressant,Decisive limitation
+Against,Not independent,The four PBO IC50 records are one measurement deposited four times,Weakens potency
+Against,Regulator,EPA declined to quantify a human PBO interaction,Exposure grounds
+Against,Gene records,No curated bridge row records blocking; 3 of 20 record induction,No support for blocking
+Against,No exposure,No human PBO concentration or unbound fraction,Blocks plausible to predicted
+Against,Docking,Redocking midazolam failed: 3.54 Å against 2.0 Å,No pose geometry usable
+Against,One pair only,"Only midazolam has CYP3A4 affinity, 62 to 8,100 nM",Covers 1 pair of 9

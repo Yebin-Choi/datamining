@@ -1,0 +1,10 @@
+﻿substance,endpoint,queried_name,reason,detail
+bromazepam,ndc,bromazepam,no_marketed_product,
+bromazepam,drugsfda,bromazepam,no_us_approval_record,
+dihydrocodeine,drugsfda,dihydrocodeine|dhc,no_us_approval_record,
+flunitrazepam,ndc,flunitrazepam,no_marketed_product,
+flunitrazepam,drugsfda,flunitrazepam,no_us_approval_record,
+nitrazepam,ndc,nitrazepam,no_marketed_product,
+nitrazepam,drugsfda,nitrazepam,no_us_approval_record,
+tilidine,ndc,tilidine,no_marketed_product,
+tilidine,drugsfda,tilidine,no_us_approval_record,

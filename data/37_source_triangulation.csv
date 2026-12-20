@@ -1,0 +1,7 @@
+﻿class_pair,n_pairs_faers,faers_hsa_median,faers_bliss_median,faers_exceeds_independence,ddinter_n_graded,ddinter_pct_major,twosides_n_pairs,twosides_ror_median,sider_members,sider_members_with_respiratory_label,label_pairs_checked,label_pct_reciprocal_warning,trials_with_both_registered,ca_predicted_mixture_ld50_mgkg_catmos,n_pairs_with_ld50,note
+benzodiazepine-opioid,161,1.414,0.586,False,120,92.5,141,4.29,27,19,127,91.3,171,365.5,151,단위가 다른 여섯 자료다. 한 칸에 섞어 평균내지 않는다. 빈 칸은 안전이 아니라 기록 없음이다.
+benzodiazepine-benzodiazepine,101,1.343,0.566,False,45,0.0,95,4.3,15,8,64,100.0,41,1366.8,101,단위가 다른 여섯 자료다. 한 칸에 섞어 평균내지 않는다. 빈 칸은 안전이 아니라 기록 없음이다.
+opioid-sedative,52,1.257,0.328,False,40,100.0,43,4.29,17,13,42,26.2,2,242.6,42,단위가 다른 여섯 자료다. 한 칸에 섞어 평균내지 않는다. 빈 칸은 안전이 아니라 기록 없음이다.
+sedative-sedative,6,1.134,0.243,False,6,0.0,7,5.6,5,2,4,100.0,1,357.9,4,단위가 다른 여섯 자료다. 한 칸에 섞어 평균내지 않는다. 빈 칸은 안전이 아니라 기록 없음이다.
+benzodiazepine-sedative,60,1.115,0.24,False,39,0.0,56,4.32,20,10,41,26.8,11,390.1,47,단위가 다른 여섯 자료다. 한 칸에 섞어 평균내지 않는다. 빈 칸은 안전이 아니라 기록 없음이다.
+opioid-opioid,64,0.535,0.24,False,45,100.0,54,4.25,12,11,55,100.0,365,219.1,55,단위가 다른 여섯 자료다. 한 칸에 섞어 평균내지 않는다. 빈 칸은 안전이 아니라 기록 없음이다.

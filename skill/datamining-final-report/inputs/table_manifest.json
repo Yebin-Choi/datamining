@@ -1,0 +1,92 @@
+{
+ "n": 5,
+ "tables": [
+  {
+   "number": "T1",
+   "section": "2.1",
+   "file": "report/tables/T1_data_sources.csv",
+   "title": "Source databases, the question each answered and the records each gave",
+   "n_rows": 22,
+   "columns": [
+    "database",
+    "access routes",
+    "question it answered",
+    "records",
+    "usable records",
+    "relation types",
+    "sides it covers",
+    "what it contributes"
+   ],
+   "placement": "Place T1 inside section 2.1, with its explanation immediately below it."
+  },
+  {
+   "number": "T3",
+   "section": "3.2",
+   "file": "report/tables/T3_null_models.csv",
+   "title": "Null models, their requirements and their computability here",
+   "n_rows": 4,
+   "columns": [
+    "null model",
+    "what it assumes",
+    "what it needs",
+    "computable here",
+    "where",
+    "why or why not"
+   ],
+   "placement": "Place T3 inside section 3.2, with its explanation immediately below it."
+  },
+  {
+   "number": "T4",
+   "section": "4.4",
+   "file": "report/tables/T4_combination_evidence.csv",
+   "title": "Evidence for and against the named combination",
+   "n_rows": 15,
+   "columns": [
+    "direction",
+    "link",
+    "statement",
+    "rests on",
+    "claim",
+    "how strong"
+   ],
+   "placement": "Place T4 inside section 4.4, with its explanation immediately below it."
+  },
+  {
+   "number": "T5",
+   "section": "4.7",
+   "file": "report/tables/T5_prediction_models.csv",
+   "title": "Prediction model performance by feature set",
+   "n_rows": 3,
+   "columns": [
+    "model",
+    "n_features",
+    "features",
+    "roc_auc",
+    "average_precision",
+    "ap_over_base_rate",
+    "test_base_rate",
+    "best_iteration",
+    "n_train",
+    "n_test",
+    "device",
+    "verdict",
+    "key_limitation"
+   ],
+   "placement": "Place T5 inside section 4.7, with its explanation immediately below it."
+  },
+  {
+   "number": "T6",
+   "section": "2.1",
+   "file": "report/tables/T6_queried_no_claim.csv",
+   "title": "Databases queried that returned rows the report rests no claim on",
+   "n_rows": 11,
+   "columns": [
+    "database",
+    "what it was queried for",
+    "scale retrieved",
+    "collected file"
+   ],
+   "placement": "Place T6 inside section 2.1, with its explanation immediately below it."
+  }
+ ]
+}

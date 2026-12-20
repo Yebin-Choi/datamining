@@ -1,0 +1,31 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "upstage/solar-pro-4",
+  "skills": {
+    "paths": [
+      "./skill"
+    ]
+  },
+  "providers": {
+    "upstage": {
+      "name": "Upstage",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://api.upstage.ai/v1",
+        "apiKey": "{env:UPSTAGE_API_KEY}"
+      },
+      "models": {
+        "solar-pro-4": {
+          "name": "Solar Pro 4",
+          "settings": {
+            "reasoningEffort": "max"
+          },
+          "limit": {
+            "context": 524288,
+            "output": 120000
+          }
+        }
+      }
+    }
+  }
+}

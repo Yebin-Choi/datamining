@@ -1,0 +1,4 @@
+﻿grade_filter,min_grade,pairs_with_shared_node,pairs_total,mean_genes_per_drug,drugs_with_any_gene
+A_only,3,0,180,1.0,5
+A_plus_B,2,114,180,49.03703703703704,27
+all_grades,1,171,180,78.22222222222223,27

@@ -1,0 +1,4 @@
+﻿neuro_tier,n_reference_genes,n_pairs_sharing_any,max_shared,top_pair,source_db,retrieved_date,limitation
+strict,2136,233,44,TEMAZEPAM + Permethrin,derived,2026-12-19,The top pair is reported per reference tier precisely because it can change with the tier. A result that holds at one tier only is a result about the inclusion rule.
+medium,3305,247,48,TEMAZEPAM + Permethrin,derived,2026-12-19,The top pair is reported per reference tier precisely because it can change with the tier. A result that holds at one tier only is a result about the inclusion rule.
+broad,4110,258,56,TEMAZEPAM + Permethrin,derived,2026-12-19,The top pair is reported per reference tier precisely because it can change with the tier. A result that holds at one tier only is a result about the inclusion rule.

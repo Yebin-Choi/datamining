@@ -1,0 +1,6 @@
+﻿drug,isoform,role,recovered_from_label,known_from
+MIDAZOLAM,CYP3A,substrate,False,FDA DDI table: sensitive CYP3A substrate
+TRIAZOLAM,CYP3A,substrate,True,FDA DDI table: sensitive CYP3A substrate
+CODEINE,CYP2D6,substrate,False,FDA PGx table section 1
+DIAZEPAM,CYP2C19,substrate,False,FDA PGx table section 3
+CLOBAZAM,CYP2C19,substrate,False,FDA PGx table section 1

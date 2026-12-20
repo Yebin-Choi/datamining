@@ -1,0 +1,10 @@
+﻿metric,value,source_db,retrieved_date
+n_drug_substances_with_genes,26,derived,2026-12-19
+n_insecticide_substances_with_genes,13,derived,2026-12-19
+n_gene_symbols_total,885,derived,2026-12-19
+n_neuro_reference_genes,3305,derived,2026-12-19
+n_cross_pairs,338,derived,2026-12-19
+n_cross_pairs_sharing_neuro_gene,247,derived,2026-12-19
+n_cyp_bridge_rows,437,derived,2026-12-19
+n_inhibitor_x_substrate,102,derived,2026-12-19
+n_pathways_both_arms,225,derived,2026-12-19

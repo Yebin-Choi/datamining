@@ -1,0 +1,201 @@
+﻿pathway_id,pathway_name,n_found,n_total,p_value,fdr,source_db,retrieved_date
+R-HSA-383280,Nuclear Receptor transcription pathway,28,86,1.1102230246251565e-16,1.454392162258955e-14,Reactome AnalysisService,2026-12-13
+R-HSA-375280,Amine ligand-binding receptors,25,52,1.1102230246251565e-16,1.454392162258955e-14,Reactome AnalysisService,2026-12-13
+R-HSA-373076,Class A/1 (Rhodopsin-like receptors),64,415,1.1102230246251565e-16,1.454392162258955e-14,Reactome AnalysisService,2026-12-13
+R-HSA-500792,GPCR ligand binding,72,610,1.1102230246251565e-16,1.454392162258955e-14,Reactome AnalysisService,2026-12-13
+R-HSA-372790,Signaling by GPCR,82,877,1.1102230246251565e-16,1.454392162258955e-14,Reactome AnalysisService,2026-12-13
+R-HSA-388396,GPCR downstream signalling,76,794,1.1102230246251565e-16,1.454392162258955e-14,Reactome AnalysisService,2026-12-13
+R-HSA-416476,G alpha (q) signalling events,33,283,1.1102230246251565e-16,1.454392162258955e-14,Reactome AnalysisService,2026-12-13
+R-HSA-162582,Signal Transduction,118,3054,1.1102230246251565e-16,1.454392162258955e-14,Reactome AnalysisService,2026-12-13
+R-HSA-375276,Peptide ligand-binding receptors,28,205,2.220446049250313e-16,2.5757174171303632e-14,Reactome AnalysisService,2026-12-13
+R-HSA-9749641,Aspirin ADME,18,79,1.1546319456101628e-14,1.212363542890671e-12,Reactome AnalysisService,2026-12-13
+R-HSA-9748784,Drug ADME,26,236,2.94320123828129e-13,2.7960411763672255e-11,Reactome AnalysisService,2026-12-13
+R-HSA-418555,G alpha (s) signalling events,22,190,8.201883616720806e-12,7.135638746547102e-10,Reactome AnalysisService,2026-12-13
+R-HSA-390696,Adrenoceptors,8,11,4.0265013545592865e-11,3.221201083647429e-09,Reactome AnalysisService,2026-12-13
+R-HSA-418594,G alpha (i) signalling events,29,427,1.1183666215330845e-09,8.387749661498134e-08,Reactome AnalysisService,2026-12-13
+R-HSA-977443,GABA receptor activation,12,67,4.6563241040686876e-09,3.2594268728480813e-07,Reactome AnalysisService,2026-12-13
+R-HSA-212436,Generic Transcription Pathway,59,1575,3.197470888061105e-08,2.078356077239718e-06,Reactome AnalysisService,2026-12-13
+R-HSA-1236394,Signaling by ERBB4,12,82,4.158200594961414e-08,2.5365023629264627e-06,Reactome AnalysisService,2026-12-13
+R-HSA-4090294,SUMOylation of intracellular receptors,9,40,6.027251842066761e-08,3.4958060683987213e-06,Reactome AnalysisService,2026-12-13
+R-HSA-112315,Transmission across Chemical Synapses,23,342,7.552982406178188e-08,4.1541403233980034e-06,Reactome AnalysisService,2026-12-13
+R-HSA-211981,Xenobiotics,11,72,1.0009358775153743e-07,5.204866563079946e-06,Reactome AnalysisService,2026-12-13
+R-HSA-390648,Muscarinic acetylcholine receptors,5,7,2.1574262032419966e-07,1.0787131016209983e-05,Reactome AnalysisService,2026-12-13
+R-HSA-112314,Neurotransmitter receptors and postsynaptic signal transmission,18,231,2.562424575858202e-07,1.204339550653355e-05,Reactome AnalysisService,2026-12-13
+R-HSA-73857,RNA Polymerase II Transcription,59,1679,2.8565353027421025e-07,1.2854408862339461e-05,Reactome AnalysisService,2026-12-13
+R-HSA-6785807,Interleukin-4 and Interleukin-13 signaling,17,211,3.515033641932064e-07,1.5114644660307874e-05,Reactome AnalysisService,2026-12-13
+R-HSA-6783783,Interleukin-10 signaling,11,86,5.682074295521033e-07,2.386471204118834e-05,Reactome AnalysisService,2026-12-13
+R-HSA-449147,Signaling by Interleukins,31,646,6.959293419317447e-07,2.783717367726979e-05,Reactome AnalysisService,2026-12-13
+R-HSA-4411364,Binding of TCF/LEF:CTNNB1 to target gene promoters,5,11,1.9508841039295177e-06,7.269525877906524e-05,Reactome AnalysisService,2026-12-13
+R-HSA-9754706,Atorvastatin ADME,6,20,1.96473672375852e-06,7.269525877906524e-05,Reactome AnalysisService,2026-12-13
+R-HSA-8866910,TFAP2 (AP-2) family regulates transcription of growth factors and their receptors,6,21,2.5941947204843885e-06,9.339100993743799e-05,Reactome AnalysisService,2026-12-13
+R-HSA-112316,Neuronal System,25,488,2.8832061328420977e-06,0.00010091221464947342,Reactome AnalysisService,2026-12-13
+R-HSA-390666,Serotonin receptors,5,13,4.369283496896692e-06,0.00014418635539759084,Reactome AnalysisService,2026-12-13
+R-HSA-390651,Dopamine receptors,4,6,4.8350616279613234e-06,0.00015472197209476235,Reactome AnalysisService,2026-12-13
+R-HSA-74160,Gene expression (Transcription),61,1924,5.104005304623627e-06,0.00015822416444333243,Reactome AnalysisService,2026-12-13
+R-HSA-189483,Heme degradation,7,38,6.616268290904337e-06,0.0001984880487271301,Reactome AnalysisService,2026-12-13
+R-HSA-76002,"Platelet activation, signaling and aggregation",18,292,6.641625866943279e-06,0.00019924877600829838,Reactome AnalysisService,2026-12-13
+R-HSA-6811558,"PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",12,137,8.327843843525251e-06,0.00024150747146223228,Reactome AnalysisService,2026-12-13
+R-HSA-199418,Negative regulation of the PI3K/AKT network,12,145,1.4525240419116514e-05,0.0004067067317352624,Reactome AnalysisService,2026-12-13
+R-HSA-156588,Glucuronidation,8,62,1.882909201156302e-05,0.000501800285247489,Reactome AnalysisService,2026-12-13
+R-HSA-211999,CYP2E1 reactions,6,30,1.930001097105727e-05,0.000501800285247489,Reactome AnalysisService,2026-12-13
+R-HSA-9753281,Paracetamol ADME,8,63,2.1077499540056444e-05,0.0005480149880414675,Reactome AnalysisService,2026-12-13
+R-HSA-8878159,Transcriptional regulation by RUNX3,10,108,2.9667712315606387e-05,0.0007416928078901597,Reactome AnalysisService,2026-12-13
+R-HSA-8951430,RUNX3 regulates WNT signaling,4,10,3.528301642341525e-05,0.0008820754105853812,Reactome AnalysisService,2026-12-13
+R-HSA-9027307,Biosynthesis of maresin-like SPMs,5,21,4.2814251925427094e-05,0.0010275420462102502,Reactome AnalysisService,2026-12-13
+R-HSA-8864260,Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors,7,52,4.817354215347347e-05,0.0011079914695298898,Reactome AnalysisService,2026-12-13
+R-HSA-211859,Biological oxidations,24,543,4.876323346503231e-05,0.001121554369695743,Reactome AnalysisService,2026-12-13
+R-HSA-9818032,NFE2L2 regulating MDR associated enzymes,4,12,7.11533138827436e-05,0.0015653729054203591,Reactome AnalysisService,2026-12-13
+R-HSA-448706,Interleukin-1 processing,4,12,7.11533138827436e-05,0.0015653729054203591,Reactome AnalysisService,2026-12-13
+R-HSA-881907,Gastrin-CREB signalling pathway via PKC and MAPK,5,24,7.99397960478121e-05,0.001678735717004054,Reactome AnalysisService,2026-12-13
+R-HSA-9856649,Transcriptional and post-translational regulation of MITF-M expression and activity,8,79,0.00010107692511740485,0.00205381761550949,Reactome AnalysisService,2026-12-13
+R-HSA-211945,Phase I - Functionalization of compounds,16,297,0.00010376503001952031,0.00205381761550949,Reactome AnalysisService,2026-12-13
+R-HSA-417973,Adenosine P1 receptors,3,5,0.00010809566397418369,0.00205381761550949,Reactome AnalysisService,2026-12-13
+R-HSA-392023,Adrenaline signalling through Alpha-2 adrenergic receptor,3,5,0.00010809566397418369,0.00205381761550949,Reactome AnalysisService,2026-12-13
+R-HSA-390650,Histamine receptors,3,5,0.00010809566397418369,0.00205381761550949,Reactome AnalysisService,2026-12-13
+R-HSA-9924644,Developmental Lineages of the Mammary Gland,8,81,0.00011977180322753078,0.002275664261323085,Reactome AnalysisService,2026-12-13
+R-HSA-2219530,Constitutive Signaling by Aberrant PI3K in Cancer,9,104,0.00012250094366239583,0.002327517929585521,Reactome AnalysisService,2026-12-13
+R-HSA-9825892,Regulation of MITF-M-dependent genes involved in cell cycle and proliferation,5,28,0.00016311174946492812,0.0029360114903687062,Reactome AnalysisService,2026-12-13
+R-HSA-9018682,Biosynthesis of maresins,5,29,0.0001916189493703646,0.0033632047699621026,Reactome AnalysisService,2026-12-13
+R-HSA-211897,Cytochrome P450 - arranged by substrate type,12,191,0.00019374445773201465,0.0033632047699621026,Reactome AnalysisService,2026-12-13
+R-HSA-9009391,Extra-nuclear estrogen signaling,9,111,0.0001978355747036531,0.0033632047699621026,Reactome AnalysisService,2026-12-13
+R-HSA-9734767,Developmental Cell Lineages,17,349,0.00020733073470780017,0.003524622490032603,Reactome AnalysisService,2026-12-13
+R-HSA-4641265,Repression of WNT target genes,4,16,0.0002127157363243093,0.003616167517513258,Reactome AnalysisService,2026-12-13
+R-HSA-9796292,Formation of axial mesoderm,4,17,0.0002673537622034372,0.004277660195254995,Reactome AnalysisService,2026-12-13
+R-HSA-9927418,Developmental Lineage of Mammary Gland Luminal Epithelial Cells,6,50,0.0003080519193237041,0.004928830709179266,Reactome AnalysisService,2026-12-13
+R-HSA-9968734,Differentiation of Circulating Monocytes,6,50,0.0003080519193237041,0.004928830709179266,Reactome AnalysisService,2026-12-13
+R-HSA-1433559,Regulation of KIT signaling,4,18,0.00033140190483249565,0.0053024304773199304,Reactome AnalysisService,2026-12-13
+R-HSA-9757110,Prednisone ADME,5,34,0.00039504652219890524,0.0059256978329835786,Reactome AnalysisService,2026-12-13
+R-HSA-8940973,RUNX2 regulates osteoblast differentiation,5,34,0.00039504652219890524,0.0059256978329835786,Reactome AnalysisService,2026-12-13
+R-HSA-5620971,Pyroptosis,5,34,0.00039504652219890524,0.0059256978329835786,Reactome AnalysisService,2026-12-13
+R-HSA-9909649,Regulation of PD-L1(CD274) transcription,7,74,0.0004096950193874793,0.00614542529081219,Reactome AnalysisService,2026-12-13
+R-HSA-5660668,CLEC7A/inflammasome pathway,3,8,0.0004256868081844445,0.006302178201348818,Reactome AnalysisService,2026-12-13
+R-HSA-9981845,NOTCH signaling regulates gene expression in endothelial stalk cells,5,35,0.00045015558581062987,0.006302178201348818,Reactome AnalysisService,2026-12-13
+R-HSA-373080,Class B/2 (Secretin family receptors),8,99,0.0004542903272768406,0.006360064581875768,Reactome AnalysisService,2026-12-13
+R-HSA-9006934,Signaling by Receptor Tyrosine Kinases,24,633,0.00046597271667270235,0.006523618033417833,Reactome AnalysisService,2026-12-13
+R-HSA-112311,Neurotransmitter clearance,5,36,0.0005108651605451042,0.007152112247631459,Reactome AnalysisService,2026-12-13
+R-HSA-3108232,SUMO E3 ligases SUMOylate target proteins,11,184,0.0005347891541642724,0.007253296818087396,Reactome AnalysisService,2026-12-13
+R-HSA-189445,Metabolism of porphyrins,7,78,0.0005579459090836458,0.007253296818087396,Reactome AnalysisService,2026-12-13
+R-HSA-9818749,Regulation of NFE2L2 gene expression,3,9,0.0005982253504028812,0.007776929555237455,Reactome AnalysisService,2026-12-13
+R-HSA-2219528,PI3K/AKT Signaling in Cancer,9,132,0.000683195875280096,0.008881546378641247,Reactome AnalysisService,2026-12-13
+R-HSA-159418,Recycling of bile acids and salts,5,39,0.0007302079696513974,0.009445673642335173,Reactome AnalysisService,2026-12-13
+R-HSA-8939211,ESR-mediated signaling,13,256,0.0007835623330793018,0.009445673642335173,Reactome AnalysisService,2026-12-13
+R-HSA-2990846,SUMOylation,11,193,0.0007871394701945977,0.009445673642335173,Reactome AnalysisService,2026-12-13
+R-HSA-392518,Signal amplification,5,40,0.0008169685299541651,0.009803622359449982,Reactome AnalysisService,2026-12-13
+R-HSA-2142670,Synthesis of epoxy (EET) and dihydroxyeicosatrienoic acids (DHET),4,23,0.0008243282273586727,0.009891938728304073,Reactome AnalysisService,2026-12-13
+R-HSA-9730414,MITF-M-regulated melanocyte development,12,233,0.0010973630245776356,0.013168356294931627,Reactome AnalysisService,2026-12-13
+R-HSA-391903,Eicosanoid ligand-binding receptors,4,25,0.0011192907176581501,0.013431488611897802,Reactome AnalysisService,2026-12-13
+R-HSA-8941326,RUNX2 regulates bone development,5,43,0.0011235930685637996,0.013483116822765595,Reactome AnalysisService,2026-12-13
+R-HSA-9018677,Biosynthesis of DHA-derived SPMs,7,89,0.0011927401908718993,0.013635202682925618,Reactome AnalysisService,2026-12-13
+R-HSA-450341,Activation of the AP-1 family of transcription factors,3,12,0.0013635202682925618,0.013635202682925618,Reactome AnalysisService,2026-12-13
+R-HSA-5663202,Diseases of signal transduction by growth factor receptors and second messengers,20,536,0.0016535371346921846,0.016535371346921846,Reactome AnalysisService,2026-12-13
+R-HSA-9734779,Developmental Cell Lineages of the Integumentary System,8,122,0.0017087921571148357,0.017087921571148357,Reactome AnalysisService,2026-12-13
+R-HSA-1257604,PIP3 activates AKT signaling,14,315,0.0017428411275665079,0.01742841127566508,Reactome AnalysisService,2026-12-13
+R-HSA-8853884,Transcriptional Regulation by VENTX,5,48,0.0018132686553411492,0.018132686553411492,Reactome AnalysisService,2026-12-13
+R-HSA-9635465,Suppression of apoptosis,3,14,0.0021095040149355926,0.021095040149355926,Reactome AnalysisService,2026-12-13
+R-HSA-210990,PECAM1 interactions,3,14,0.0021095040149355926,0.021095040149355926,Reactome AnalysisService,2026-12-13
+R-HSA-1433557,Signaling by SCF-KIT,5,51,0.002352517640663576,0.02178265569580906,Reactome AnalysisService,2026-12-13
+R-HSA-6804754,Regulation of TP53 Expression,2,4,0.002398688938958893,0.02178265569580906,Reactome AnalysisService,2026-12-13
+R-HSA-9006925,Intracellular signaling by second messengers,15,363,0.002420295077312118,0.02178265569580906,Reactome AnalysisService,2026-12-13
+R-HSA-9022699,MECP2 regulates neuronal receptors and channels,4,32,0.00272818588852064,0.02455367299668576,Reactome AnalysisService,2026-12-13
+R-HSA-76009,Platelet Aggregation (Plug Formation),5,53,0.0027713566880838147,0.024942210192754333,Reactome AnalysisService,2026-12-13
+R-HSA-8878166,Transcriptional regulation by RUNX2,8,133,0.0028902478780536978,0.02601223090248328,Reactome AnalysisService,2026-12-13
+R-HSA-8941856,RUNX3 regulates NOTCH signaling,3,16,0.0030679937769443333,0.027611943992499,Reactome AnalysisService,2026-12-13
+R-HSA-9758941,Gastrulation,9,167,0.003336088611505139,0.030024797503546252,Reactome AnalysisService,2026-12-13
+R-HSA-4086398,Ca2+ pathway,6,81,0.0035388906713967883,0.030135105936483164,Reactome AnalysisService,2026-12-13
+R-HSA-380095,Tachykinin receptors bind tachykinins,2,5,0.0037044281327710538,0.030135105936483164,Reactome AnalysisService,2026-12-13
+R-HSA-456926,Thrombin signalling through proteinase activated receptors (PARs),4,35,0.0037466177212024387,0.030135105936483164,Reactome AnalysisService,2026-12-13
+R-HSA-1592389,Activation of Matrix Metalloproteinases,4,35,0.0037466177212024387,0.030135105936483164,Reactome AnalysisService,2026-12-13
+R-HSA-9917416,Sprouting angiogenesis,5,57,0.0037668882420603955,0.030135105936483164,Reactome AnalysisService,2026-12-13
+R-HSA-380108,Chemokine receptors bind chemokines,5,57,0.0037668882420603955,0.030135105936483164,Reactome AnalysisService,2026-12-13
+R-HSA-9927432,Developmental Lineage of Mammary Gland Myoepithelial Cells,4,36,0.0041363336544365525,0.03309066923549242,Reactome AnalysisService,2026-12-13
+R-HSA-1280215,Cytokine Signaling in Immune system,34,1197,0.004792792990291672,0.03834234392233338,Reactome AnalysisService,2026-12-13
+R-HSA-8856825,Cargo recognition for clathrin-mediated endocytosis,7,115,0.00488021270142891,0.03904170161143128,Reactome AnalysisService,2026-12-13
+R-HSA-1295596,Spry regulation of FGF signaling,3,19,0.004941289684752603,0.03953031747802083,Reactome AnalysisService,2026-12-13
+R-HSA-5668599,RHO GTPases Activate NADPH Oxidases,4,38,0.0049960604323647795,0.039823486967765054,Reactome AnalysisService,2026-12-13
+R-HSA-9818035,NFE2L2 regulating ER-stress associated genes,2,6,0.00527252010196122,0.039823486967765054,Reactome AnalysisService,2026-12-13
+R-HSA-1251932,PLCG1 events in ERBB2 signaling,2,6,0.00527252010196122,0.039823486967765054,Reactome AnalysisService,2026-12-13
+R-HSA-9652169,Signaling by MAP2K mutants,2,6,0.00527252010196122,0.039823486967765054,Reactome AnalysisService,2026-12-13
+R-HSA-388479,Vasopressin-like receptors,2,6,0.00527252010196122,0.039823486967765054,Reactome AnalysisService,2026-12-13
+R-HSA-9706374,FLT3 signaling through SRC family kinases,2,6,0.00527252010196122,0.039823486967765054,Reactome AnalysisService,2026-12-13
+R-HSA-194068,Bile acid and bile salt metabolism,7,117,0.005346122043767387,0.039823486967765054,Reactome AnalysisService,2026-12-13
+R-HSA-2142816,Synthesis of (16-20)-hydroxyeicosatetraenoic acids (HETE),3,20,0.005689069566823579,0.039823486967765054,Reactome AnalysisService,2026-12-13
+R-HSA-6803207,TP53 Regulates Transcription of Caspase Activators and Caspases,3,20,0.005689069566823579,0.039823486967765054,Reactome AnalysisService,2026-12-13
+R-HSA-210744,Regulation of gene expression in late stage (branching morphogenesis) pancreatic bud precursor cells,3,20,0.005689069566823579,0.039823486967765054,Reactome AnalysisService,2026-12-13
+R-HSA-9927426,Developmental Lineage of Mammary Gland Alveolar Cells,4,41,0.006498125259626897,0.04548687681738828,Reactome AnalysisService,2026-12-13
+R-HSA-1266738,Developmental Biology,52,2080,0.006887631531811489,0.04821342072268042,Reactome AnalysisService,2026-12-13
+R-HSA-187687,Signalling to ERKs,4,42,0.00705846688987366,0.04940926822911562,Reactome AnalysisService,2026-12-13
+R-HSA-9818026,NFE2L2 regulating inflammation associated genes,2,7,0.007093389109644632,0.049653723767512425,Reactome AnalysisService,2026-12-13
+R-HSA-201722,Formation of the beta-catenin:TCF transactivating complex,5,68,0.007788401439713821,0.05451881007799675,Reactome AnalysisService,2026-12-13
+R-HSA-1227986,Signaling by ERBB2,5,68,0.007788401439713821,0.05451881007799675,Reactome AnalysisService,2026-12-13
+R-HSA-6802948,Signaling by high-kinase activity BRAF mutants,4,44,0.008272872154009847,0.05791010507806893,Reactome AnalysisService,2026-12-13
+R-HSA-4419969,Depolymerization of the Nuclear Lamina,3,23,0.008323011107518985,0.058261077752632895,Reactome AnalysisService,2026-12-13
+R-HSA-418038,Nucleotide-like (purinergic) receptors,3,23,0.008323011107518985,0.058261077752632895,Reactome AnalysisService,2026-12-13
+R-HSA-9006931,Signaling by Nuclear Receptors,14,380,0.008786051876448653,0.06150236313514057,Reactome AnalysisService,2026-12-13
+R-HSA-5674499,Negative feedback regulation of MAPK pathway,2,8,0.00915771321490988,0.06249677451424129,Reactome AnalysisService,2026-12-13
+R-HSA-8986944,Transcriptional Regulation by MECP2,6,100,0.00951365447826158,0.06249677451424129,Reactome AnalysisService,2026-12-13
+R-HSA-3769402,Deactivation of the beta-catenin transactivating complex,4,46,0.009616663140180504,0.06249677451424129,Reactome AnalysisService,2026-12-13
+R-HSA-1251985,Nuclear signaling by ERBB4,4,47,0.01033865232565423,0.06249677451424129,Reactome AnalysisService,2026-12-13
+R-HSA-6802952,Signaling by BRAF and RAF1 fusions,5,73,0.010348055865696204,0.06249677451424129,Reactome AnalysisService,2026-12-13
+R-HSA-389513,Co-inhibition by CTLA4,3,25,0.010416129085706882,0.06249677451424129,Reactome AnalysisService,2026-12-13
+R-HSA-445144,Signal transduction by L1,3,25,0.010416129085706882,0.06249677451424129,Reactome AnalysisService,2026-12-13
+R-HSA-2142753,Arachidonate metabolism,8,167,0.010750480388313166,0.064502882329879,Reactome AnalysisService,2026-12-13
+R-HSA-2161517,Abacavir transmembrane transport,2,9,0.01145641835569522,0.06873851013417132,Reactome AnalysisService,2026-12-13
+R-HSA-391906,Leukotriene receptors,2,9,0.01145641835569522,0.06873851013417132,Reactome AnalysisService,2026-12-13
+R-HSA-164944,Nef and signal transduction,2,9,0.01145641835569522,0.06873851013417132,Reactome AnalysisService,2026-12-13
+R-HSA-9842640,Signaling by LTK in cancer,2,9,0.01145641835569522,0.06873851013417132,Reactome AnalysisService,2026-12-13
+R-HSA-198753,ERK/MAPK targets,3,26,0.01156668122546789,0.06940008735280734,Reactome AnalysisService,2026-12-13
+R-HSA-9013695,NOTCH4 Intracellular Domain Regulates Transcription,3,26,0.01156668122546789,0.06940008735280734,Reactome AnalysisService,2026-12-13
+R-HSA-5674135,MAP2K and MAPK activation,4,49,0.011885763964583185,0.0699033628007939,Reactome AnalysisService,2026-12-13
+R-HSA-9656223,Signaling by RAF1 mutants,4,49,0.011885763964583185,0.0699033628007939,Reactome AnalysisService,2026-12-13
+R-HSA-442660,SLC-mediated transport of neurotransmitters,4,49,0.011885763964583185,0.0699033628007939,Reactome AnalysisService,2026-12-13
+R-HSA-5218859,Regulated Necrosis,5,76,0.012132554687978692,0.0699033628007939,Reactome AnalysisService,2026-12-13
+R-HSA-879518,Organic anion transport by SLCO transporters,3,27,0.012787556785181953,0.0699033628007939,Reactome AnalysisService,2026-12-13
+R-HSA-1989781,PPARA activates gene expression,8,173,0.013042430026398155,0.0699033628007939,Reactome AnalysisService,2026-12-13
+R-HSA-400206,Regulation of lipid metabolism by PPARalpha,8,175,0.013880508314405349,0.0699033628007939,Reactome AnalysisService,2026-12-13
+R-HSA-9732724,IFNG signaling activates MAPKs,2,10,0.01398067256015878,0.0699033628007939,Reactome AnalysisService,2026-12-13
+R-HSA-9022707,MECP2 regulates transcription factors,2,10,0.01398067256015878,0.0699033628007939,Reactome AnalysisService,2026-12-13
+R-HSA-9670439,"Signaling by phosphorylated juxtamembrane, extracellular and kinase domain KIT mutants",3,28,0.014079366606346455,0.07039683303173228,Reactome AnalysisService,2026-12-13
+R-HSA-350054,Notch-HLH transcription pathway,3,28,0.014079366606346455,0.07039683303173228,Reactome AnalysisService,2026-12-13
+R-HSA-9669938,Signaling by KIT in disease,3,28,0.014079366606346455,0.07039683303173228,Reactome AnalysisService,2026-12-13
+R-HSA-428930,Thromboxane signalling through TP receptor,3,29,0.015442618922624662,0.07721309461312331,Reactome AnalysisService,2026-12-13
+R-HSA-9634638,Estrogen-dependent nuclear events downstream of ESR-membrane signaling,3,29,0.015442618922624662,0.07721309461312331,Reactome AnalysisService,2026-12-13
+R-HSA-6802955,Paradoxical activation of RAF signaling by kinase inactive BRAF,4,54,0.016379884427695002,0.08189942213847501,Reactome AnalysisService,2026-12-13
+R-HSA-9649948,Signaling downstream of RAS mutants,4,54,0.016379884427695002,0.08189942213847501,Reactome AnalysisService,2026-12-13
+R-HSA-6802946,Signaling by moderate kinase activity BRAF mutants,4,54,0.016379884427695002,0.08189942213847501,Reactome AnalysisService,2026-12-13
+R-HSA-6802949,Signaling by RAS mutants,4,54,0.016379884427695002,0.08189942213847501,Reactome AnalysisService,2026-12-13
+R-HSA-9660826,Purinergic signaling in leishmaniasis infection,4,54,0.016379884427695002,0.08189942213847501,Reactome AnalysisService,2026-12-13
+R-HSA-9664424,Cell recruitment (pro-inflammatory response),4,54,0.016379884427695002,0.08189942213847501,Reactome AnalysisService,2026-12-13
+R-HSA-9032500,Activated NTRK2 signals through FYN,2,11,0.01672188028394983,0.08360940141974915,Reactome AnalysisService,2026-12-13
+R-HSA-444257,RSK activation,2,11,0.01672188028394983,0.08360940141974915,Reactome AnalysisService,2026-12-13
+R-HSA-9723905,Loss of function of TP53 in cancer due to loss of tetramerization ability,1,1,0.017601100718785956,0.08800550359392978,Reactome AnalysisService,2026-12-13
+R-HSA-9723907,Loss of Function of TP53 in Cancer,1,1,0.017601100718785956,0.08800550359392978,Reactome AnalysisService,2026-12-13
+R-HSA-8957322,Metabolism of steroids,12,337,0.01858829909407511,0.09294149547037556,Reactome AnalysisService,2026-12-13
+R-HSA-2162123,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),4,57,0.019524399366736,0.09762199683368,Reactome AnalysisService,2026-12-13
+R-HSA-2179392,EGFR Transactivation by Gastrin,2,13,0.022821923133274358,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-9664535,LTC4-CYSLTR mediated IL4 production,2,13,0.022821923133274358,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-74749,Signal attenuation,2,13,0.022821923133274358,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-9627069,Regulation of the apoptosome activity,2,13,0.022821923133274358,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-111458,Formation of apoptosome,2,13,0.022821923133274358,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-9634815,Transcriptional Regulation by NPAS4,4,60,0.02301765833667946,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-5654732,Negative regulation of FGFR3 signaling,3,34,0.0233416692239391,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-9824443,Parasitic Infection Pathways,11,310,0.024162295901476782,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-9658195,Leishmania infection,11,310,0.024162295901476782,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-450282,MAPK targets/ Nuclear events mediated by MAP kinases,3,35,0.025139043327091715,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-420092,Glucagon-type ligand receptors,3,35,0.025139043327091715,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-5654733,Negative regulation of FGFR4 signaling,3,35,0.025139043327091715,0.10055617330836686,Reactome AnalysisService,2026-12-13
+R-HSA-418597,G alpha (z) signalling events,4,62,0.02554433831307501,0.10217735325230004,Reactome AnalysisService,2026-12-13
+R-HSA-391908,Prostanoid ligand receptors,2,14,0.02616470005304994,0.10465880021219975,Reactome AnalysisService,2026-12-13
+R-HSA-8856828,Clathrin-mediated endocytosis,7,161,0.026214258786782296,0.10485703514712919,Reactome AnalysisService,2026-12-13
+R-HSA-9018678,Biosynthesis of specialized proresolving mediators (SPMs),7,161,0.026214258786782296,0.10485703514712919,Reactome AnalysisService,2026-12-13
+R-HSA-6802957,Oncogenic MAPK signaling,5,93,0.026228526273259,0.104914105093036,Reactome AnalysisService,2026-12-13
+R-HSA-9012852,Signaling by NOTCH3,4,63,0.026867791488051518,0.10747116595220607,Reactome AnalysisService,2026-12-13
+R-HSA-1250196,SHC1 events in ERBB2 signaling,3,36,0.027008898872880938,0.10803559549152375,Reactome AnalysisService,2026-12-13
+R-HSA-9013508,NOTCH3 Intracellular Domain Regulates Transcription,3,36,0.027008898872880938,0.10803559549152375,Reactome AnalysisService,2026-12-13
+R-HSA-388841,Regulation of T cell activation by CD28 family,10,276,0.027215718716894433,0.10886287486757773,Reactome AnalysisService,2026-12-13
+R-HSA-211935,Fatty acids,3,37,0.028951071144234453,0.11181665701793064,Reactome AnalysisService,2026-12-13
+R-HSA-9818028,NFE2L2 regulates pentose phosphate pathway genes,2,15,0.029692303595098557,0.11181665701793064,Reactome AnalysisService,2026-12-13
+R-HSA-141333,Biogenic amines are oxidatively deaminated to aldehydes by MAOA and MAOB,2,15,0.029692303595098557,0.11181665701793064,Reactome AnalysisService,2026-12-13
+R-HSA-202670,ERKs are inactivated,2,15,0.029692303595098557,0.11181665701793064,Reactome AnalysisService,2026-12-13
+R-HSA-111461,Cytochrome c-mediated apoptotic response,2,15,0.029692303595098557,0.11181665701793064,Reactome AnalysisService,2026-12-13
+R-HSA-373760,L1CAM interactions,6,130,0.02984755864728106,0.11181665701793064,Reactome AnalysisService,2026-12-13
+R-HSA-166520,Signaling by NTRKs,7,166,0.03019600431583458,0.11181665701793064,Reactome AnalysisService,2026-12-13

@@ -1,0 +1,22 @@
+﻿drug,isoform,role,source_db,evidence_grade
+MIDAZOLAM,CYP3A,substrate,FDA Drug Development and Drug Interactions tables,A
+TRIAZOLAM,CYP3A,substrate,FDA Drug Development and Drug Interactions tables,A
+ALPRAZOLAM,CYP3A,substrate,openFDA /drug/label.json (section free text),B
+ALPRAZOLAM,CYP3A4,substrate,openFDA /drug/label.json (section free text),B
+BUPRENORPHINE,CYP3A4,substrate,openFDA /drug/label.json (section free text),B
+FENTANYL,CYP3A4,substrate,openFDA /drug/label.json (section free text),B
+HYDROCODONE,CYP2D6,substrate,openFDA /drug/label.json (section free text),B
+HYDROCODONE,CYP3A4,substrate,openFDA /drug/label.json (section free text),B
+METHADONE,CYP2B6,substrate,openFDA /drug/label.json (section free text),B
+METHADONE,CYP2C19,substrate,openFDA /drug/label.json (section free text),B
+METHADONE,CYP2C9,substrate,openFDA /drug/label.json (section free text),B
+METHADONE,CYP2D6,substrate,openFDA /drug/label.json (section free text),B
+METHADONE,CYP3A4,substrate,openFDA /drug/label.json (section free text),B
+OXYCODONE,CYP2D6,substrate,openFDA /drug/label.json (section free text),B
+OXYCODONE,CYP3A,substrate,openFDA /drug/label.json (section free text),B
+OXYCODONE,CYP3A4,substrate,openFDA /drug/label.json (section free text),B
+PETHIDINE,CYP2B6,substrate,openFDA /drug/label.json (section free text),B
+PETHIDINE,CYP3A4,substrate,openFDA /drug/label.json (section free text),B
+TRIAZOLAM,CYP3A,substrate,openFDA /drug/label.json (section free text),B
+TRIAZOLAM,CYP3A4,substrate,openFDA /drug/label.json (section free text),B
+ZOLPIDEM,CYP3A4,substrate,openFDA /drug/label.json (section free text),B

@@ -1,0 +1,77 @@
+﻿source_db,relation,evidence_grade,observed_or_inferred,n_claims
+openFDA /animalandveterinary/event.json (FDA CVM ADE),VETERINARY_ADVERSE_EVENT,C,observed,15963
+CTD chemical-disease,ASSOCIATED_WITH_DISEASE,B,observed,8535
+CTD chemicals-diseases (bulk),ANNOTATED_TO_NEURO_AXIS,C,observed,7728
+PubChem BioAssay,BIOASSAY_INACTIVE_AGAINST,C,observed,5844
+Open Targets Platform (GraphQL v4),ANNOTATED_TO_NEURO_AXIS,A,observed,3488
+Open Targets Platform (GraphQL v4),ANNOTATED_TO_NEURO_AXIS,B,observed,2911
+CTD bulk,CTD_INTERACTS_WITH,B,observed,2303
+STRING v12 API,FUNCTIONALLY_ASSOCIATED_WITH,C,observed,1839
+PubChem BioAssay,TARGETS_OR_METABOLISED_BY,C,observed,1761
+KEGG,MEMBER_OF_PATHWAY,B,observed,1723
+ClinPGx API v1,PGX_ANNOTATED_WITH,B,observed,1699
+KEGG REST,ANNOTATED_TO_NEURO_AXIS,A,observed,1663
+ChEMBL,TARGETS_OR_METABOLISED_BY,C,observed,1187
+CTD curated chemical-gene interaction,TARGETS_OR_METABOLISED_BY,B,observed,1187
+Open Targets Platform (GraphQL v4),ANNOTATED_TO_NEURO_AXIS,C,observed,1101
+"BindingDB REST (getLigandsByUniprots, cutoff 10000 nM)",BINDS_OR_INHIBITS,B,observed,963
+PubChem BioAssay,BIOASSAY_INCONCLUSIVE_AGAINST,C,observed,934
+openFDA /drug/event.json (FAERS),DISPROPORTIONATE_REPORTING_OF,C,observed,803
+PubChem BioAssay,BIOASSAY_ACTIVE_AGAINST,C,observed,783
+openFDA /drug/event.json (FAERS),DISPROPORTIONATE_REPORTING_OF,B,observed,745
+AOP-Wiki,MEMBER_OF_AOP,B,observed,709
+KEGG REST,MEMBER_OF_PATHWAY,B,observed,666
+ChEMBL REST (activity),INHIBITS_ENZYME_IN_VITRO,B,observed,469
+"Europe PMC REST (search, resultType=core, sort=CITED desc)",LITERATURE_FOR_AXIS,C,observed,450
+PubMed (NCBI E-utilities esearch+esummary),LITERATURE_FOR_AXIS,C,observed,349
+derived: 49_cross_domain_neuro.py,CONVERGES_ON_NEURO_GENES,C,inferred,338
+derived: FDA label role x CTD chemical-gene,METABOLIC_BRIDGE_INDUCER_X_SUBSTRATE,C,inferred,251
+derived: KEGG membership x both arms,REACHED_BY_BOTH_ARMS,C,inferred,225
+derived: 51_aop_network.py,SHARES_AOP_KEY_EVENTS,C,inferred,168
+ChEMBL REST,CHEMBL_ACTIVITY,C,observed,148
+Reactome,MEMBER_OF_PATHWAY,B,observed,124
+"FDA, Drug Interactions & Labeling - For Healthcare Professionals (Table 2 and the CYP inhibitor/inducer columns)",FDA_CYP_PERPETRATOR_BAND,A,observed,110
+derived: FDA label role x CTD chemical-gene,METABOLIC_BRIDGE_INHIBITOR_X_SUBSTRATE,C,inferred,102
+AOP-Wiki XML distribution,ANNOTATED_TO_NEURO_AXIS,C,observed,102
+AOP-Wiki,PLACED_ON_AOP,C,inferred,100
+derived: FDA label role x CTD chemical-gene,METABOLIC_BRIDGE_MODULATOR_X_SUBSTRATE,C,inferred,84
+FDA Table of Pharmacogenetic Associations,PGX_ASSOCIATED_WITH,A,observed,82
+"Europe PMC REST (search, resultType=core)",MEASURED_INTERACTION_WITH,C,observed,72
+PubChem BioAssay,BIOASSAY_UNSPECIFIED_AGAINST,C,observed,67
+FDA Table of Pharmacogenetic Associations,PGX_ASSOCIATED_WITH,B,observed,65
+FDA Drug Development and Drug Interactions tables,FDA_INDEX_INHIBITOR,A,observed,62
+PubMed (NCBI E-utilities esearch+efetch),MEASURED_INTERACTION_WITH,C,observed,61
+KEGG REST,ANNOTATED_TO_NEURO_AXIS,B,observed,60
+Europe PMC REST (title+abstract),MEASURED_PK_INTERACTION_WITH,C,observed,53
+FDA Drug Development and Drug Interactions tables,FDA_INDEX_SUBSTRATE,A,observed,48
+AOP-Wiki,KEYWORD_CANDIDATE_FOR,C,inferred,39
+ChEMBL REST,CHEMBL_MECHANISM,B,observed,36
+Insecticide_Ingredient_Combinations_Classroom.xlsx,CO_FORMULATED_WITH,A,observed,29
+Europe PMC REST (title+abstract),MEASURED_PK_INTERACTION_WITH,B,observed,27
+INCB Yellow/Green List via course workbook,HAS_PUBCHEM_CID,A,observed,27
+"ICE (Integrated Chemical Environment, NICEATM) invitroDB endpoints, CCTE Shafer Lab MEA developmental neurotoxicity assays",PREDICTED_ADDITIVE_THRESHOLD_WITH,C,observed,25
+ChEMBL,TARGETS_OR_METABOLISED_BY,B,observed,22
+AOP-Wiki XML distribution,ANNOTATED_TO_NEURO_AXIS,B,observed,21
+FDA Drug Development and Drug Interactions tables,FDA_INDEX_INDUCER,A,observed,20
+"Europe PMC REST (search, resultType=core, sort=CITED desc)",AUTHORITY_DOCUMENT_FOR_AXIS,A,observed,20
+openFDA /drug/label.json (section free text),LABEL_SUBSTRATE_OF,B,observed,19
+openFDA label free text,TARGETS_OR_METABOLISED_BY,B,observed,19
+PubChem PUG-REST via classroom workbook,HAS_PUBCHEM_CID,A,observed,15
+FDA Drug Development and Drug Interactions tables,FDA_INDEX_MARKER_REACTION,A,observed,13
+BindingDB REST (getTargetByCompound),BINDS_OR_INHIBITS,B,observed,12
+BindingDB REST via data/50_bindingdb_affinity.csv,INHIBITS_ENZYME_IN_VITRO,B,observed,8
+openFDA /drug/label.json (clinical_pharmacology),MEASURED_PK_INTERACTION_WITH,C,observed,8
+PubMed E-utilities (title+abstract),MEASURED_PK_INTERACTION_WITH,B,observed,7
+PubMed (NCBI E-utilities esearch+esummary),AUTHORITY_DOCUMENT_FOR_AXIS,A,observed,5
+openFDA /drug/label.json (clinical_pharmacology),MEASURED_PK_INTERACTION_WITH,B,observed,5
+FDA Table of Pharmacogenetic Associations,TARGETS_OR_METABOLISED_BY,A,observed,4
+"Europe PMC REST (search, resultType=core)",MEASURED_INTERACTION_WITH,B,observed,4
+"Europe PMC REST (search, resultType=core)",ALTERS_PHARMACOKINETICS_OF,B,observed,4
+PubMed (NCBI E-utilities esearch+efetch),MEASURED_INTERACTION_WITH,B,observed,3
+"Europe PMC REST (search, resultType=core)",ALTERS_PHARMACOKINETICS_OF,C,observed,3
+PubMed E-utilities (title+abstract),MEASURED_PK_INTERACTION_WITH,C,observed,3
+AOP-Wiki,PLACED_ON_AOP,B,observed,2
+openFDA /drug/label.json (drug_interactions),MEASURED_PK_INTERACTION_WITH,C,observed,2
+CTD,EXCLUDED_FROM_EVIDENCE,n/a,observed,1
+NICEATM ICE,EXCLUDED_FROM_EVIDENCE,n/a,observed,1
+openFDA /drug/event.json (FAERS),EXCLUDED_FROM_EVIDENCE,n/a,observed,1

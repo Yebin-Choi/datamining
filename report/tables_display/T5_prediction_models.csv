@@ -1,0 +1,4 @@
+﻿Feature set,Features,ROC AUC,Average precision,Lift over base rate
+Report metadata only,8,0.7459,0.05654,3.88x
+Patient covariates only,4,0.7266,0.03871,2.66x
+Both,12,0.7892,0.06973,4.79x

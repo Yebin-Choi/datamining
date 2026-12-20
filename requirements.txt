@@ -1,0 +1,21 @@
+# Python 3.12
+# Pinned to the versions this analysis was produced with.
+pandas==2.3.3
+numpy==2.5.5
+pyarrow==26.0.1
+scipy==1.18.1
+statsmodels==0.14.6
+scikit-learn==1.9.1
+networkx==3.7
+matplotlib==3.11.2
+openpyxl==3.1.5
+python-docx==1.2.0
+requests==2.34.2
+# 65_regulatory_mixture_frameworks.py only: reads the text layer of the regulatory
+# PDFs (EPA, WHO/IPCS) so the quotes are extracted, not retyped.
+pdfminer.six==20260107
+
+# Optional, used only by the extra-credit gradient-boosting model (experiment/32_predict.py).
+# Omit if you do not need that figure; every other script runs without it.
+# xgboost==2.1.3
+# shap==0.46.0

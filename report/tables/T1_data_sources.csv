@@ -1,0 +1,23 @@
+﻿database,access routes,question it answered,records,usable records,relation types,sides it covers,what it contributes
+Comparative Toxicogenomics Database,5,Which chemical-gene and chemical-disease interactions are curated,19754,19753,5,"drug, insecticide, neuro_reference","The insecticide side's gene sets, which have no label equivalent"
+openFDA (FDA CVM animal ADE),1,Whether veterinary reports mention insecticide and drug exposure together,15963,15926,1,"cross, insecticide",The only large record set in this project where both sides can appear in one report
+PubChem BioAssay,1,"Which assays tested each substance, and whether the result was active",9389,2544,5,"drug, insecticide","Assay-level coverage, which is what makes the absence argument in the negative-results section measurable"
+Open Targets Platform,1,Which genes are associated with neurological and psychiatric disease,7500,7500,1,neuro_reference,The disease anchor that makes a shared gene relevant rather than merely shared
+KEGG,2,Which pathways contain the shared genes,4112,4112,2,"drug, neuro_reference","Pathway membership for both sides, used for the convergence test"
+ChEMBL,3,What bioactivity has been measured against each target,1862,1777,4,"drug, insecticide",Potency values and target identity from curated assay records
+STRING,1,Which proteins interact with the shared genes,1839,1839,1,drug,"Network proximity, used to test whether shared genes sit together or apart"
+ClinPGx,1,Which variants change the response to these drugs,1699,1699,1,drug,The pharmacogenetic basis of individual differences
+openFDA (FAERS),1,How often a depressant pair and an adverse outcome appear in the same spontaneous report,1549,745,2,drug,Disproportionality signals and the patient covariates behind the individual-difference analysis
+derived in this project,4,"Questions no single database answers, built by joining the above",1168,827,6,"cross, drug, insecticide","The cross grid, the cytochrome bridge and the AOP network; every row names the files it came from"
+BindingDB,3,What binding affinities are measured for each target,983,983,2,"drug, insecticide","The measured CYP3A4 affinity for both a depressant and the insecticide synergist, independent of ChEMBL"
+AOP-Wiki,2,Which adverse outcome pathways share key events,973,530,4,"drug, insecticide, neuro_reference, unassigned","The level at which the two sides actually converge, which is the adverse outcome rather than the target"
+Europe PMC,3,Which papers report a measured interaction between the two sides,633,155,5,"drug, literature",The measured-synergy screen and the mammalian pharmacokinetic records
+PubMed,3,Which papers describe these substances together,428,210,4,"drug, literature","A second literature index, used to check what Europe PMC missed"
+FDA guidance tables,3,"Which CYP inhibitors, inducers and substrates the FDA lists, and which drug-gene pairs it recognises as pharmacogenetic associations",404,120,7,drug,"A regulator's own classification, used instead of the analyst's reading of the primary literature, and the bound on how far the individual-difference claim may be taken"
+Reactome,1,Which reactions contain the shared genes,124,124,1,neuro_reference,"A second, independently curated pathway source"
+openFDA (drug labels),4,"What the approved label says about interactions, CYP role and clinical pharmacology",53,43,3,drug,"Regulator-reviewed statements of CYP substrate role, which is what the cytochrome bridge rests on"
+Course chemical list,1,Which insecticide ingredients the assignment names,29,29,1,insecticide,Defines the insecticide side of the grid
+INCB Yellow/Green List,1,"Which substances are internationally scheduled, and under which schedule",27,27,1,drug,Defines the depressant side of the grid as a closed list rather than the analyst's choice
+NICEATM ICE,2,What in-vitro neurotoxicity endpoints exist for the insecticides,26,25,2,cross,"Measured neuroactivity concentrations, the input to concentration addition"
+PubChem PUG-REST,1,Which structure belongs to each named substance,15,15,1,insecticide,"InChIKey and SMILES for every grid substance, so later joins are on structure rather than on name"
+RCSB PDB,1,What the experimental structure of CYP3A4 with a bound depressant looks like,0,0,0,both,"The crystal pose that the docking was validated against, and failed to reproduce. Not in the evidence table: a docked pose is a prediction, and the redocking validation failed. Kept in data/69_docking_cyp3a4.csv instead"

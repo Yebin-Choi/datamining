@@ -1,0 +1,330 @@
+﻿target_chembl_id,target_type,target_pref_name,organism,accession,gene_symbol,source_db,retrieved_date
+CHEMBL1075138,SINGLE PROTEIN,Tyrosyl-DNA phosphodiesterase 1,Homo sapiens,Q9NUW8,TDP1,ChEMBL API (target components),2026-12-13
+CHEMBL1163125,SINGLE PROTEIN,Bromodomain-containing protein 4,Homo sapiens,O60885,BRD4,ChEMBL API (target components),2026-12-13
+CHEMBL1287617,SINGLE PROTEIN,UDP-glucuronosyltransferase 1A1,Homo sapiens,P22309,UGT1A1,ChEMBL API (target components),2026-12-13
+CHEMBL1293231,SINGLE PROTEIN,Nuclear receptor ROR-gamma,Mus musculus,P51450,Rorc,ChEMBL API (target components),2026-12-13
+CHEMBL1293235,SINGLE PROTEIN,Prelamin-A/C,Homo sapiens,P02545,LMNA,ChEMBL API (target components),2026-12-13
+CHEMBL1293255,SINGLE PROTEIN,15-hydroxyprostaglandin dehydrogenase [NAD(+)],Homo sapiens,P15428,HPGD,ChEMBL API (target components),2026-12-13
+CHEMBL1293278,SINGLE PROTEIN,Geminin,Homo sapiens,O75496,GMNN,ChEMBL API (target components),2026-12-13
+CHEMBL1293289,SINGLE PROTEIN,Bromodomain-containing protein 2,Homo sapiens,P25440,BRD2,ChEMBL API (target components),2026-12-13
+CHEMBL1641355,SINGLE PROTEIN,Aldehyde oxidase 1,Rattus norvegicus,Q9Z0U5,Aox1,ChEMBL API (target components),2026-12-13
+CHEMBL1697668,SINGLE PROTEIN,Solute carrier organic anion transporter family member 1B1,Homo sapiens,Q9Y6L6,SLCO1B1,ChEMBL API (target components),2026-12-13
+CHEMBL1741193,SINGLE PROTEIN,Chromobox protein homolog 1,Homo sapiens,P83916,CBX1,ChEMBL API (target components),2026-12-13
+CHEMBL1741220,SINGLE PROTEIN,Bromodomain adjacent to zinc finger domain protein 2B,Homo sapiens,Q9UIF8,BAZ2B,ChEMBL API (target components),2026-12-13
+CHEMBL1743121,SINGLE PROTEIN,Solute carrier organic anion transporter family member 1B3,Homo sapiens,Q9NPD5,SLCO1B3,ChEMBL API (target components),2026-12-13
+CHEMBL1743124,SINGLE PROTEIN,Solute carrier organic anion transporter family member 2B1,Homo sapiens,O94956,SLCO2B1,ChEMBL API (target components),2026-12-13
+CHEMBL1743128,SINGLE PROTEIN,ATP-binding cassette sub-family C member 4,Homo sapiens,O15439,ABCC4,ChEMBL API (target components),2026-12-13
+CHEMBL1743316,SINGLE PROTEIN,UDP-glucuronosyltransferase 1A6,Homo sapiens,P19224,UGT1A6,ChEMBL API (target components),2026-12-13
+CHEMBL1743319,SINGLE PROTEIN,UDP-glucuronosyltransferase 1A9,Homo sapiens,O60656,UGT1A9,ChEMBL API (target components),2026-12-13
+CHEMBL1781859,SINGLE PROTEIN,Solute carrier organic anion transporter family member 1A1,Rattus norvegicus,P46720,Slco1a1,ChEMBL API (target components),2026-12-13
+CHEMBL1781860,SINGLE PROTEIN,Solute carrier organic anion transporter family member 1A4,Rattus norvegicus,O35913,Slco1a4,ChEMBL API (target components),2026-12-13
+CHEMBL1781861,SINGLE PROTEIN,Solute carrier organic anion transporter family member 1B2,Rattus norvegicus,Q9QZX8,Slco1b2,ChEMBL API (target components),2026-12-13
+CHEMBL1785,SINGLE PROTEIN,Endothelin receptor type B,Homo sapiens,P24530,EDNRB,ChEMBL API (target components),2026-12-13
+CHEMBL1790,SINGLE PROTEIN,Vasopressin V2 receptor,Homo sapiens,P30518,AVPR2,ChEMBL API (target components),2026-12-13
+CHEMBL1795088,SINGLE PROTEIN,Beta-arrestin-1,Homo sapiens,P49407,ARRB1,ChEMBL API (target components),2026-12-13
+CHEMBL1795184,SINGLE PROTEIN,Protein polybromo-1,Homo sapiens,Q86U86,PBRM1,ChEMBL API (target components),2026-12-13
+CHEMBL1795185,SINGLE PROTEIN,Bromodomain testis-specific protein,Homo sapiens,Q58F21,BRDT,ChEMBL API (target components),2026-12-13
+CHEMBL1795186,SINGLE PROTEIN,Bromodomain-containing protein 3,Homo sapiens,Q15059,BRD3,ChEMBL API (target components),2026-12-13
+CHEMBL1798,SINGLE PROTEIN,Cysteinyl leukotriene receptor 1,Homo sapiens,Q9Y271,CYSLTR1,ChEMBL API (target components),2026-12-13
+CHEMBL1800,SINGLE PROTEIN,Corticotropin-releasing factor receptor 1,Homo sapiens,P34998,CRHR1,ChEMBL API (target components),2026-12-13
+CHEMBL1821,SINGLE PROTEIN,Muscarinic acetylcholine receptor M4,Homo sapiens,P08173,CHRM4,ChEMBL API (target components),2026-12-13
+CHEMBL1824,SINGLE PROTEIN,Receptor tyrosine-protein kinase erbB-2,Homo sapiens,P04626,ERBB2,ChEMBL API (target components),2026-12-13
+CHEMBL1827,SINGLE PROTEIN,"cGMP-specific 3',5'-cyclic phosphodiesterase",Homo sapiens,O76074,PDE5A,ChEMBL API (target components),2026-12-13
+CHEMBL1832,SINGLE PROTEIN,Calcitonin receptor,Homo sapiens,P30988,CALCR,ChEMBL API (target components),2026-12-13
+CHEMBL1833,SINGLE PROTEIN,5-hydroxytryptamine receptor 2B,Homo sapiens,P41595,HTR2B,ChEMBL API (target components),2026-12-13
+CHEMBL1835,SINGLE PROTEIN,Thromboxane-A synthase,Homo sapiens,P24557,TBXAS1,ChEMBL API (target components),2026-12-13
+CHEMBL1841,SINGLE PROTEIN,Tyrosine-protein kinase Fyn,Homo sapiens,P06241,FYN,ChEMBL API (target components),2026-12-13
+CHEMBL1867,SINGLE PROTEIN,Alpha-2A adrenergic receptor,Homo sapiens,P08913,ADRA2A,ChEMBL API (target components),2026-12-13
+CHEMBL1868,SINGLE PROTEIN,Vascular endothelial growth factor receptor 1,Homo sapiens,P17948,FLT1,ChEMBL API (target components),2026-12-13
+CHEMBL1882,SINGLE PROTEIN,Neuronal acetylcholine receptor subunit alpha-4,Homo sapiens,P43681,CHRNA4,ChEMBL API (target components),2026-12-13
+CHEMBL1889,SINGLE PROTEIN,Vasopressin V1a receptor,Homo sapiens,P37288,AVPR1A,ChEMBL API (target components),2026-12-13
+CHEMBL1899,SINGLE PROTEIN,5-hydroxytryptamine receptor 3A,Homo sapiens,P46098,HTR3A,ChEMBL API (target components),2026-12-13
+CHEMBL1901,SINGLE PROTEIN,Cholecystokinin receptor type A,Homo sapiens,P32238,CCKAR,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,O09028,Gabrp,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P15431,Gabrb1,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P18506,Gabrd,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P18508,Gabrg2,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P19969,Gabra5,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P20236,Gabra3,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P23574,Gabrg1,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P23576,Gabra2,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P28471,Gabra4,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P28473,Gabrg3,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P30191,Gabra6,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P62813,Gabra1,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P63079,Gabrb3,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,P63138,Gabrb2,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,Q91ZM7,Gabrq,ChEMBL API (target components),2026-12-13
+CHEMBL1907607,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Rattus norvegicus,Q9ES14,Gabre,ChEMBL API (target components),2026-12-13
+CHEMBL1909043,SINGLE PROTEIN,Leukotriene C4 synthase,Cavia porcellus,A6XA80,LTC4S,ChEMBL API (target components),2026-12-13
+CHEMBL1909044,SINGLE PROTEIN,Progesterone receptor,Bos taurus,Q690N0,PGR,ChEMBL API (target components),2026-12-13
+CHEMBL1916,SINGLE PROTEIN,Alpha-2C adrenergic receptor,Homo sapiens,P18825,ADRA2C,ChEMBL API (target components),2026-12-13
+CHEMBL1941,SINGLE PROTEIN,Histamine H2 receptor,Homo sapiens,P25021,HRH2,ChEMBL API (target components),2026-12-13
+CHEMBL1942,SINGLE PROTEIN,Alpha-2B adrenergic receptor,Homo sapiens,P18089,ADRA2B,ChEMBL API (target components),2026-12-13
+CHEMBL1951,SINGLE PROTEIN,Amine oxidase [flavin-containing] A,Homo sapiens,P21397,MAOA,ChEMBL API (target components),2026-12-13
+CHEMBL1962,SINGLE PROTEIN,Gamma-aminobutyric acid receptor subunit alpha-1,Homo sapiens,P14867,GABRA1,ChEMBL API (target components),2026-12-13
+CHEMBL1985,SINGLE PROTEIN,Glucagon receptor,Homo sapiens,P47871,GCGR,ChEMBL API (target components),2026-12-13
+CHEMBL1997,SINGLE PROTEIN,Equilibrative nucleoside transporter 1,Homo sapiens,Q99808,SLC29A1,ChEMBL API (target components),2026-12-13
+CHEMBL2007624,SINGLE PROTEIN,Peripheral myelin protein 22,Rattus norvegicus,P25094,Pmp22,ChEMBL API (target components),2026-12-13
+CHEMBL203,SINGLE PROTEIN,Epidermal growth factor receptor,Homo sapiens,P00533,EGFR,ChEMBL API (target components),2026-12-13
+CHEMBL2034,SINGLE PROTEIN,Glucocorticoid receptor,Homo sapiens,P04150,NR3C1,ChEMBL API (target components),2026-12-13
+CHEMBL2035,SINGLE PROTEIN,Muscarinic acetylcholine receptor M5,Homo sapiens,P08912,CHRM5,ChEMBL API (target components),2026-12-13
+CHEMBL205,SINGLE PROTEIN,Carbonic anhydrase 2,Homo sapiens,P00918,CA2,ChEMBL API (target components),2026-12-13
+CHEMBL2056,SINGLE PROTEIN,D(1A) dopamine receptor,Homo sapiens,P21728,DRD1,ChEMBL API (target components),2026-12-13
+CHEMBL206,SINGLE PROTEIN,Estrogen receptor,Homo sapiens,P03372,ESR1,ChEMBL API (target components),2026-12-13
+CHEMBL2069,SINGLE PROTEIN,Thromboxane A2 receptor,Homo sapiens,P21731,TBXA2R,ChEMBL API (target components),2026-12-13
+CHEMBL208,SINGLE PROTEIN,Progesterone receptor,Homo sapiens,P06401,PGR,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,P14867,GABRA1,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,P47870,GABRB2,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,P28472,GABRB3,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,P48169,GABRA4,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,Q99928,GABRG3,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,Q9UN88,GABRQ,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,P34903,GABRA3,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,O00591,GABRP,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,O14764,GABRD,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,Q8N1C3,GABRG1,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,P18505,GABRB1,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,P78334,GABRE,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,P47869,GABRA2,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,P31644,GABRA5,ChEMBL API (target components),2026-12-13
+CHEMBL2093872,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Homo sapiens,Q16445,GABRA6,ChEMBL API (target components),2026-12-13
+CHEMBL2094107,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Bos taurus,P10063,GABRA2,ChEMBL API (target components),2026-12-13
+CHEMBL2094107,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Bos taurus,P08220,GABRB1,ChEMBL API (target components),2026-12-13
+CHEMBL2094107,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Bos taurus,P20237,GABRA4,ChEMBL API (target components),2026-12-13
+CHEMBL2094107,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Bos taurus,P08219,GABRA1,ChEMBL API (target components),2026-12-13
+CHEMBL2094107,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Bos taurus,P10064,GABRA3,ChEMBL API (target components),2026-12-13
+CHEMBL2094107,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Bos taurus,P22300,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2094120,PROTEIN COMPLEX,GABA-A receptor; alpha-3/beta-3/gamma-2,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2094120,PROTEIN COMPLEX,GABA-A receptor; alpha-3/beta-3/gamma-2,Homo sapiens,P28472,GABRB3,ChEMBL API (target components),2026-12-13
+CHEMBL2094120,PROTEIN COMPLEX,GABA-A receptor; alpha-3/beta-3/gamma-2,Homo sapiens,P34903,GABRA3,ChEMBL API (target components),2026-12-13
+CHEMBL2094121,PROTEIN COMPLEX,GABA-A receptor; alpha-1/beta-3/gamma-2,Homo sapiens,P14867,GABRA1,ChEMBL API (target components),2026-12-13
+CHEMBL2094121,PROTEIN COMPLEX,GABA-A receptor; alpha-1/beta-3/gamma-2,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2094121,PROTEIN COMPLEX,GABA-A receptor; alpha-1/beta-3/gamma-2,Homo sapiens,P28472,GABRB3,ChEMBL API (target components),2026-12-13
+CHEMBL2094122,PROTEIN COMPLEX,GABA-A receptor; alpha-5/beta-3/gamma-2,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2094122,PROTEIN COMPLEX,GABA-A receptor; alpha-5/beta-3/gamma-2,Homo sapiens,P28472,GABRB3,ChEMBL API (target components),2026-12-13
+CHEMBL2094122,PROTEIN COMPLEX,GABA-A receptor; alpha-5/beta-3/gamma-2,Homo sapiens,P31644,GABRA5,ChEMBL API (target components),2026-12-13
+CHEMBL2094129,PROTEIN FAMILY,Opioid receptor,Rattus norvegicus,P33533,Oprd1,ChEMBL API (target components),2026-12-13
+CHEMBL2094129,PROTEIN FAMILY,Opioid receptor,Rattus norvegicus,P34975,Oprk1,ChEMBL API (target components),2026-12-13
+CHEMBL2094129,PROTEIN FAMILY,Opioid receptor,Rattus norvegicus,P33535,Oprm1,ChEMBL API (target components),2026-12-13
+CHEMBL2094130,PROTEIN COMPLEX,GABA-A receptor; alpha-2/beta-3/gamma-2,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2094130,PROTEIN COMPLEX,GABA-A receptor; alpha-2/beta-3/gamma-2,Homo sapiens,P28472,GABRB3,ChEMBL API (target components),2026-12-13
+CHEMBL2094130,PROTEIN COMPLEX,GABA-A receptor; alpha-2/beta-3/gamma-2,Homo sapiens,P47869,GABRA2,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,Q8BHJ7,Gabra5,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,P26048,Gabra2,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,Q8QZW7,Gabrp,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,P50571,Gabrb1,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,Q9R0Y8,Gabrg1,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,P22723,Gabrg2,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,A2AMW3,Gabre,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,P62812,Gabra1,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,Q9JLF1,Gabrq,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,P26049,Gabra3,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,P22933,Gabrd,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,Q9D6F4,Gabra4,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,P63080,Gabrb3,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,P27681,Gabrg3,ChEMBL API (target components),2026-12-13
+CHEMBL2094133,PROTEIN COMPLEX GROUP,GABA-A receptor; anion channel,Mus musculus,P16305,Gabra6,ChEMBL API (target components),2026-12-13
+CHEMBL2094252,SELECTIVITY GROUP,Monoamine transporters; serotonin & dopamine,Rattus norvegicus,P31652,Slc6a4,ChEMBL API (target components),2026-12-13
+CHEMBL2094252,SELECTIVITY GROUP,Monoamine transporters; serotonin & dopamine,Rattus norvegicus,P23977,Slc6a3,ChEMBL API (target components),2026-12-13
+CHEMBL2095155,SELECTIVITY GROUP,Opioid receptors; mu & delta,Rattus norvegicus,P33533,Oprd1,ChEMBL API (target components),2026-12-13
+CHEMBL2095155,SELECTIVITY GROUP,Opioid receptors; mu & delta,Rattus norvegicus,P33535,Oprm1,ChEMBL API (target components),2026-12-13
+CHEMBL2095167,PROTEIN COMPLEX,GABA-A receptor; alpha-1/beta-2/gamma-2,Rattus norvegicus,P18508,Gabrg2,ChEMBL API (target components),2026-12-13
+CHEMBL2095167,PROTEIN COMPLEX,GABA-A receptor; alpha-1/beta-2/gamma-2,Rattus norvegicus,P62813,Gabra1,ChEMBL API (target components),2026-12-13
+CHEMBL2095167,PROTEIN COMPLEX,GABA-A receptor; alpha-1/beta-2/gamma-2,Rattus norvegicus,P63138,Gabrb2,ChEMBL API (target components),2026-12-13
+CHEMBL2095172,PROTEIN COMPLEX,GABA-A receptor; alpha-1/beta-2/gamma-2,Homo sapiens,P14867,GABRA1,ChEMBL API (target components),2026-12-13
+CHEMBL2095172,PROTEIN COMPLEX,GABA-A receptor; alpha-1/beta-2/gamma-2,Homo sapiens,P47870,GABRB2,ChEMBL API (target components),2026-12-13
+CHEMBL2095172,PROTEIN COMPLEX,GABA-A receptor; alpha-1/beta-2/gamma-2,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2095181,PROTEIN FAMILY,Opioid receptors; mu/kappa/delta,Homo sapiens,P41145,OPRK1,ChEMBL API (target components),2026-12-13
+CHEMBL2095181,PROTEIN FAMILY,Opioid receptors; mu/kappa/delta,Homo sapiens,P41143,OPRD1,ChEMBL API (target components),2026-12-13
+CHEMBL2095181,PROTEIN FAMILY,Opioid receptors; mu/kappa/delta,Homo sapiens,P35372,OPRM1,ChEMBL API (target components),2026-12-13
+CHEMBL2095185,PROTEIN FAMILY,Cholecystokinin receptor,Homo sapiens,P32239,CCKBR,ChEMBL API (target components),2026-12-13
+CHEMBL2095185,PROTEIN FAMILY,Cholecystokinin receptor,Homo sapiens,P32238,CCKAR,ChEMBL API (target components),2026-12-13
+CHEMBL2095190,PROTEIN COMPLEX,GABA-A receptor; alpha-6/beta-3/gamma-2,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2095190,PROTEIN COMPLEX,GABA-A receptor; alpha-6/beta-3/gamma-2,Homo sapiens,P28472,GABRB3,ChEMBL API (target components),2026-12-13
+CHEMBL2095190,PROTEIN COMPLEX,GABA-A receptor; alpha-6/beta-3/gamma-2,Homo sapiens,Q16445,GABRA6,ChEMBL API (target components),2026-12-13
+CHEMBL2095192,PROTEIN FAMILY,Opioid receptor,Mus musculus,P42866,Oprm1,ChEMBL API (target components),2026-12-13
+CHEMBL2095192,PROTEIN FAMILY,Opioid receptor,Mus musculus,P32300,Oprd1,ChEMBL API (target components),2026-12-13
+CHEMBL2095192,PROTEIN FAMILY,Opioid receptor,Mus musculus,P33534,Oprk1,ChEMBL API (target components),2026-12-13
+CHEMBL2095229,PROTEIN FAMILY,Voltage-gated L-type calcium channel,Homo sapiens,Q13936,CACNA1C,ChEMBL API (target components),2026-12-13
+CHEMBL2095229,PROTEIN FAMILY,Voltage-gated L-type calcium channel,Homo sapiens,Q13698,CACNA1S,ChEMBL API (target components),2026-12-13
+CHEMBL2095229,PROTEIN FAMILY,Voltage-gated L-type calcium channel,Homo sapiens,Q01668,CACNA1D,ChEMBL API (target components),2026-12-13
+CHEMBL2095229,PROTEIN FAMILY,Voltage-gated L-type calcium channel,Homo sapiens,O60840,CACNA1F,ChEMBL API (target components),2026-12-13
+CHEMBL2096682,PROTEIN FAMILY,"Sodium channel alpha subunits; brain (Types I, II, III)",Homo sapiens,P35498,SCN1A,ChEMBL API (target components),2026-12-13
+CHEMBL2096682,PROTEIN FAMILY,"Sodium channel alpha subunits; brain (Types I, II, III)",Homo sapiens,Q99250,SCN2A,ChEMBL API (target components),2026-12-13
+CHEMBL2096682,PROTEIN FAMILY,"Sodium channel alpha subunits; brain (Types I, II, III)",Homo sapiens,Q9NY46,SCN3A,ChEMBL API (target components),2026-12-13
+CHEMBL2096986,PROTEIN FAMILY,Cholecystokinin receptor,Rattus norvegicus,P30551,Cckar,ChEMBL API (target components),2026-12-13
+CHEMBL2096986,PROTEIN FAMILY,Cholecystokinin receptor,Rattus norvegicus,P30553,Cckbr,ChEMBL API (target components),2026-12-13
+CHEMBL210,SINGLE PROTEIN,Beta-2 adrenergic receptor,Homo sapiens,P07550,ADRB2,ChEMBL API (target components),2026-12-13
+CHEMBL211,SINGLE PROTEIN,Muscarinic acetylcholine receptor M2,Homo sapiens,P08172,CHRM2,ChEMBL API (target components),2026-12-13
+CHEMBL2111339,PROTEIN COMPLEX,GABA A receptor alpha-3/beta-2/gamma-2,Homo sapiens,P47870,GABRB2,ChEMBL API (target components),2026-12-13
+CHEMBL2111339,PROTEIN COMPLEX,GABA A receptor alpha-3/beta-2/gamma-2,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2111339,PROTEIN COMPLEX,GABA A receptor alpha-3/beta-2/gamma-2,Homo sapiens,P34903,GABRA3,ChEMBL API (target components),2026-12-13
+CHEMBL2111343,PROTEIN COMPLEX,GABA A receptor alpha-3/beta-2/gamma-2,Rattus norvegicus,P18508,Gabrg2,ChEMBL API (target components),2026-12-13
+CHEMBL2111343,PROTEIN COMPLEX,GABA A receptor alpha-3/beta-2/gamma-2,Rattus norvegicus,P20236,Gabra3,ChEMBL API (target components),2026-12-13
+CHEMBL2111343,PROTEIN COMPLEX,GABA A receptor alpha-3/beta-2/gamma-2,Rattus norvegicus,P63138,Gabrb2,ChEMBL API (target components),2026-12-13
+CHEMBL2111365,PROTEIN COMPLEX,GABA A receptor alpha-6/beta-2/gamma-2,Rattus norvegicus,P18508,Gabrg2,ChEMBL API (target components),2026-12-13
+CHEMBL2111365,PROTEIN COMPLEX,GABA A receptor alpha-6/beta-2/gamma-2,Rattus norvegicus,P30191,Gabra6,ChEMBL API (target components),2026-12-13
+CHEMBL2111365,PROTEIN COMPLEX,GABA A receptor alpha-6/beta-2/gamma-2,Rattus norvegicus,P63138,Gabrb2,ChEMBL API (target components),2026-12-13
+CHEMBL2111370,PROTEIN COMPLEX,GABA A receptor alpha-6/beta-2/gamma-2,Homo sapiens,P47870,GABRB2,ChEMBL API (target components),2026-12-13
+CHEMBL2111370,PROTEIN COMPLEX,GABA A receptor alpha-6/beta-2/gamma-2,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2111370,PROTEIN COMPLEX,GABA A receptor alpha-6/beta-2/gamma-2,Homo sapiens,Q16445,GABRA6,ChEMBL API (target components),2026-12-13
+CHEMBL2111385,PROTEIN FAMILY,Cannabinoid receptor,Rattus norvegicus,Q9QZN9,Cnr2,ChEMBL API (target components),2026-12-13
+CHEMBL2111385,PROTEIN FAMILY,Cannabinoid receptor,Rattus norvegicus,P20272,Cnr1,ChEMBL API (target components),2026-12-13
+CHEMBL2111392,PROTEIN COMPLEX,GABA A receptor alpha-1/beta-1/gamma-2,Homo sapiens,P14867,GABRA1,ChEMBL API (target components),2026-12-13
+CHEMBL2111392,PROTEIN COMPLEX,GABA A receptor alpha-1/beta-1/gamma-2,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2111392,PROTEIN COMPLEX,GABA A receptor alpha-1/beta-1/gamma-2,Homo sapiens,P18505,GABRB1,ChEMBL API (target components),2026-12-13
+CHEMBL2111413,PROTEIN COMPLEX,GABA A receptor alpha-2/beta-2/gamma-2,Homo sapiens,P47870,GABRB2,ChEMBL API (target components),2026-12-13
+CHEMBL2111413,PROTEIN COMPLEX,GABA A receptor alpha-2/beta-2/gamma-2,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL2111413,PROTEIN COMPLEX,GABA A receptor alpha-2/beta-2/gamma-2,Homo sapiens,P47869,GABRA2,ChEMBL API (target components),2026-12-13
+CHEMBL213,SINGLE PROTEIN,Beta-1 adrenergic receptor,Homo sapiens,P08588,ADRB1,ChEMBL API (target components),2026-12-13
+CHEMBL214,SINGLE PROTEIN,5-hydroxytryptamine receptor 1A,Homo sapiens,P08908,HTR1A,ChEMBL API (target components),2026-12-13
+CHEMBL2146315,SINGLE PROTEIN,Nuclear receptor subfamily 1 group I member 2,Rattus norvegicus,Q9R1A7,Nr1i2,ChEMBL API (target components),2026-12-13
+CHEMBL216,SINGLE PROTEIN,Muscarinic acetylcholine receptor M1,Homo sapiens,P11229,CHRM1,ChEMBL API (target components),2026-12-13
+CHEMBL217,SINGLE PROTEIN,D(2) dopamine receptor,Homo sapiens,P14416,DRD2,ChEMBL API (target components),2026-12-13
+CHEMBL218,SINGLE PROTEIN,Cannabinoid receptor 1,Homo sapiens,P21554,CNR1,ChEMBL API (target components),2026-12-13
+CHEMBL219,SINGLE PROTEIN,D(4) dopamine receptor,Homo sapiens,P21917,DRD4,ChEMBL API (target components),2026-12-13
+CHEMBL220,SINGLE PROTEIN,Acetylcholinesterase,Homo sapiens,P22303,ACHE,ChEMBL API (target components),2026-12-13
+CHEMBL2203,SINGLE PROTEIN,Motilin receptor,Homo sapiens,O43193,MLNR,ChEMBL API (target components),2026-12-13
+CHEMBL221,SINGLE PROTEIN,Prostaglandin G/H synthase 1,Homo sapiens,P23219,PTGS1,ChEMBL API (target components),2026-12-13
+CHEMBL222,SINGLE PROTEIN,Sodium-dependent noradrenaline transporter,Homo sapiens,P23975,SLC6A2,ChEMBL API (target components),2026-12-13
+CHEMBL223,SINGLE PROTEIN,Alpha-1D adrenergic receptor,Homo sapiens,P25100,ADRA1D,ChEMBL API (target components),2026-12-13
+CHEMBL224,SINGLE PROTEIN,5-hydroxytryptamine receptor 2A,Homo sapiens,P28223,HTR2A,ChEMBL API (target components),2026-12-13
+CHEMBL225,SINGLE PROTEIN,5-hydroxytryptamine receptor 2C,Homo sapiens,P28335,HTR2C,ChEMBL API (target components),2026-12-13
+CHEMBL226,SINGLE PROTEIN,Adenosine receptor A1,Homo sapiens,P30542,ADORA1,ChEMBL API (target components),2026-12-13
+CHEMBL2265,SINGLE PROTEIN,Liver carboxylesterase 1,Homo sapiens,P23141,CES1,ChEMBL API (target components),2026-12-13
+CHEMBL227,SINGLE PROTEIN,Type-1 angiotensin II receptor,Homo sapiens,P30556,AGTR1,ChEMBL API (target components),2026-12-13
+CHEMBL228,SINGLE PROTEIN,Sodium-dependent serotonin transporter,Homo sapiens,P31645,SLC6A4,ChEMBL API (target components),2026-12-13
+CHEMBL229,SINGLE PROTEIN,Alpha-1A adrenergic receptor,Homo sapiens,P35348,ADRA1A,ChEMBL API (target components),2026-12-13
+CHEMBL230,SINGLE PROTEIN,Prostaglandin G/H synthase 2,Homo sapiens,P35354,PTGS2,ChEMBL API (target components),2026-12-13
+CHEMBL231,SINGLE PROTEIN,Histamine H1 receptor,Homo sapiens,P35367,HRH1,ChEMBL API (target components),2026-12-13
+CHEMBL2327,SINGLE PROTEIN,Substance-K receptor,Homo sapiens,P21452,TACR2,ChEMBL API (target components),2026-12-13
+CHEMBL233,SINGLE PROTEIN,Mu-type opioid receptor,Homo sapiens,P35372,OPRM1,ChEMBL API (target components),2026-12-13
+CHEMBL234,SINGLE PROTEIN,D(3) dopamine receptor,Homo sapiens,P35462,DRD3,ChEMBL API (target components),2026-12-13
+CHEMBL236,SINGLE PROTEIN,Delta-type opioid receptor,Homo sapiens,P41143,OPRD1,ChEMBL API (target components),2026-12-13
+CHEMBL237,SINGLE PROTEIN,Kappa-type opioid receptor,Homo sapiens,P41145,OPRK1,ChEMBL API (target components),2026-12-13
+CHEMBL238,SINGLE PROTEIN,Sodium-dependent dopamine transporter,Homo sapiens,Q01959,SLC6A3,ChEMBL API (target components),2026-12-13
+CHEMBL240,SINGLE PROTEIN,Voltage-gated inwardly rectifying potassium channel KCNH2,Homo sapiens,Q12809,KCNH2,ChEMBL API (target components),2026-12-13
+CHEMBL241,SINGLE PROTEIN,"cGMP-inhibited 3',5'-cyclic phosphodiesterase 3A",Homo sapiens,Q14432,PDE3A,ChEMBL API (target components),2026-12-13
+CHEMBL2414,SINGLE PROTEIN,C-C chemokine receptor type 4,Homo sapiens,P51679,CCR4,ChEMBL API (target components),2026-12-13
+CHEMBL242,SINGLE PROTEIN,Estrogen receptor beta,Homo sapiens,Q92731,ESR2,ChEMBL API (target components),2026-12-13
+CHEMBL2434,SINGLE PROTEIN,C-X-C chemokine receptor type 2,Homo sapiens,P25025,CXCR2,ChEMBL API (target components),2026-12-13
+CHEMBL245,SINGLE PROTEIN,Muscarinic acetylcholine receptor M3,Homo sapiens,P20309,CHRM3,ChEMBL API (target components),2026-12-13
+CHEMBL246,SINGLE PROTEIN,Beta-3 adrenergic receptor,Homo sapiens,P13945,ADRB3,ChEMBL API (target components),2026-12-13
+CHEMBL248,SINGLE PROTEIN,Neutrophil elastase,Homo sapiens,P08246,ELANE,ChEMBL API (target components),2026-12-13
+CHEMBL249,SINGLE PROTEIN,Substance-P receptor,Homo sapiens,P25103,TACR1,ChEMBL API (target components),2026-12-13
+CHEMBL250,SINGLE PROTEIN,Platelet-activating factor receptor,Homo sapiens,P25105,PTAFR,ChEMBL API (target components),2026-12-13
+CHEMBL251,SINGLE PROTEIN,Adenosine receptor A2a,Homo sapiens,P29274,ADORA2A,ChEMBL API (target components),2026-12-13
+CHEMBL252,SINGLE PROTEIN,Endothelin-1 receptor,Homo sapiens,P25101,EDNRA,ChEMBL API (target components),2026-12-13
+CHEMBL256,SINGLE PROTEIN,Adenosine receptor A3,Homo sapiens,P0DMS8,ADORA3,ChEMBL API (target components),2026-12-13
+CHEMBL2573,SINGLE PROTEIN,ATP-dependent translocase ABCB1,Mus musculus,P21447,Abcb1a,ChEMBL API (target components),2026-12-13
+CHEMBL258,SINGLE PROTEIN,Tyrosine-protein kinase Lck,Homo sapiens,P06239,LCK,ChEMBL API (target components),2026-12-13
+CHEMBL259,SINGLE PROTEIN,Melanocortin receptor 4,Homo sapiens,P32245,MC4R,ChEMBL API (target components),2026-12-13
+CHEMBL260,SINGLE PROTEIN,Mitogen-activated protein kinase 14,Homo sapiens,Q16539,MAPK14,ChEMBL API (target components),2026-12-13
+CHEMBL2622,SINGLE PROTEIN,Aldo-keto reductase family 1 member B1,Rattus norvegicus,P07943,Akr1b1,ChEMBL API (target components),2026-12-13
+CHEMBL264,SINGLE PROTEIN,Histamine H3 receptor,Homo sapiens,Q9Y5N1,HRH3,ChEMBL API (target components),2026-12-13
+CHEMBL269,SINGLE PROTEIN,Delta-type opioid receptor,Rattus norvegicus,P33533,Oprd1,ChEMBL API (target components),2026-12-13
+CHEMBL270,SINGLE PROTEIN,Mu-type opioid receptor,Rattus norvegicus,P33535,Oprm1,ChEMBL API (target components),2026-12-13
+CHEMBL273,SINGLE PROTEIN,5-hydroxytryptamine receptor 1A,Rattus norvegicus,P19327,Htr1a,ChEMBL API (target components),2026-12-13
+CHEMBL274,SINGLE PROTEIN,C-C chemokine receptor type 5,Homo sapiens,P51681,CCR5,ChEMBL API (target components),2026-12-13
+CHEMBL2858,SINGLE PROTEIN,Mu-type opioid receptor,Mus musculus,P42866,Oprm1,ChEMBL API (target components),2026-12-13
+CHEMBL287,SINGLE PROTEIN,Sigma non-opioid intracellular receptor 1,Homo sapiens,Q99720,SIGMAR1,ChEMBL API (target components),2026-12-13
+CHEMBL2871,SINGLE PROTEIN,Cholecystokinin receptor type A,Rattus norvegicus,P30551,Cckar,ChEMBL API (target components),2026-12-13
+CHEMBL288,SINGLE PROTEIN,"3',5'-cyclic-AMP phosphodiesterase 4D",Homo sapiens,Q08499,PDE4D,ChEMBL API (target components),2026-12-13
+CHEMBL289,SINGLE PROTEIN,Cytochrome P450 2D6,Homo sapiens,P10635,CYP2D6,ChEMBL API (target components),2026-12-13
+CHEMBL298,SINGLE PROTEIN,Gastrin/cholecystokinin type B receptor,Homo sapiens,P32239,CCKBR,ChEMBL API (target components),2026-12-13
+CHEMBL299,SINGLE PROTEIN,Protein kinase C alpha type,Homo sapiens,P17252,PRKCA,ChEMBL API (target components),2026-12-13
+CHEMBL3026,SINGLE PROTEIN,Gamma-aminobutyric acid receptor subunit alpha-3,Homo sapiens,P34903,GABRA3,ChEMBL API (target components),2026-12-13
+CHEMBL3048,SINGLE PROTEIN,Nitric oxide synthase 1,Rattus norvegicus,P29476,Nos1,ChEMBL API (target components),2026-12-13
+CHEMBL3069,SINGLE PROTEIN,Nuclear receptor subfamily 1 group I member 3,Mus musculus,O35627,Nr1i3,ChEMBL API (target components),2026-12-13
+CHEMBL3072,SINGLE PROTEIN,Androgen receptor,Rattus norvegicus,P15207,Ar,ChEMBL API (target components),2026-12-13
+CHEMBL313,SINGLE PROTEIN,Sodium-dependent serotonin transporter,Rattus norvegicus,P31652,Slc6a4,ChEMBL API (target components),2026-12-13
+CHEMBL315,SINGLE PROTEIN,Alpha-1B adrenergic receptor,Rattus norvegicus,P15823,Adra1b,ChEMBL API (target components),2026-12-13
+CHEMBL3157,SINGLE PROTEIN,B2 bradykinin receptor,Homo sapiens,P30411,BDKRB2,ChEMBL API (target components),2026-12-13
+CHEMBL319,SINGLE PROTEIN,Alpha-1A adrenergic receptor,Rattus norvegicus,P43140,Adra1a,ChEMBL API (target components),2026-12-13
+CHEMBL3201,SINGLE PROTEIN,Aryl hydrocarbon receptor,Homo sapiens,P35869,AHR,ChEMBL API (target components),2026-12-13
+CHEMBL321,SINGLE PROTEIN,Matrix metalloproteinase-9,Homo sapiens,P14780,MMP9,ChEMBL API (target components),2026-12-13
+CHEMBL3243,SINGLE PROTEIN,Receptor-type tyrosine-protein phosphatase C,Homo sapiens,P08575,PTPRC,ChEMBL API (target components),2026-12-13
+CHEMBL3253,SINGLE PROTEIN,Albumin,Homo sapiens,P02768,ALB,ChEMBL API (target components),2026-12-13
+CHEMBL330,SINGLE PROTEIN,"Glutamate receptor ionotropic, NMDA 1",Rattus norvegicus,P35439,Grin1,ChEMBL API (target components),2026-12-13
+CHEMBL332,SINGLE PROTEIN,Interstitial collagenase,Homo sapiens,P03956,MMP1,ChEMBL API (target components),2026-12-13
+CHEMBL3356,SINGLE PROTEIN,Cytochrome P450 1A2,Homo sapiens,P05177,CYP1A2,ChEMBL API (target components),2026-12-13
+CHEMBL3371,SINGLE PROTEIN,5-hydroxytryptamine receptor 6,Homo sapiens,P50406,HTR6,ChEMBL API (target components),2026-12-13
+CHEMBL338,SINGLE PROTEIN,Sodium-dependent dopamine transporter,Rattus norvegicus,P23977,Slc6a3,ChEMBL API (target components),2026-12-13
+CHEMBL3385,SINGLE PROTEIN,Mitogen-activated protein kinase 3,Homo sapiens,P27361,MAPK3,ChEMBL API (target components),2026-12-13
+CHEMBL3392921,PROTEIN COMPLEX GROUP,Glycine receptor,Rattus norvegicus,P22771,Glra2,ChEMBL API (target components),2026-12-13
+CHEMBL3392921,PROTEIN COMPLEX GROUP,Glycine receptor,Rattus norvegicus,P24524,Glra3,ChEMBL API (target components),2026-12-13
+CHEMBL3392921,PROTEIN COMPLEX GROUP,Glycine receptor,Rattus norvegicus,P07727,Glra1,ChEMBL API (target components),2026-12-13
+CHEMBL3392921,PROTEIN COMPLEX GROUP,Glycine receptor,Rattus norvegicus,P20781,Glrb,ChEMBL API (target components),2026-12-13
+CHEMBL3397,SINGLE PROTEIN,Cytochrome P450 2C9,Homo sapiens,P11712,CYP2C9,ChEMBL API (target components),2026-12-13
+CHEMBL340,SINGLE PROTEIN,Cytochrome P450 3A4,Homo sapiens,P08684,CYP3A4,ChEMBL API (target components),2026-12-13
+CHEMBL3401,SINGLE PROTEIN,Nuclear receptor subfamily 1 group I member 2,Homo sapiens,O75469,NR1I2,ChEMBL API (target components),2026-12-13
+CHEMBL343,SINGLE PROTEIN,Gamma-aminobutyric acid receptor subunit alpha-1,Rattus norvegicus,P62813,Gabra1,ChEMBL API (target components),2026-12-13
+CHEMBL3459,SINGLE PROTEIN,5-hydroxytryptamine receptor 1B,Rattus norvegicus,P28564,Htr1b,ChEMBL API (target components),2026-12-13
+CHEMBL3464,SINGLE PROTEIN,"Nitric oxide synthase, inducible",Mus musculus,P29477,Nos2,ChEMBL API (target components),2026-12-13
+CHEMBL3467,SINGLE PROTEIN,ATP-dependent translocase ABCB1,Mus musculus,P06795,Abcb1b,ChEMBL API (target components),2026-12-13
+CHEMBL3491,SINGLE PROTEIN,Cytochrome P450 2J2,Homo sapiens,P51589,CYP2J2,ChEMBL API (target components),2026-12-13
+CHEMBL3501,SINGLE PROTEIN,Cholecystokinin receptor type A,Cavia porcellus,Q63931,CCKAR,ChEMBL API (target components),2026-12-13
+CHEMBL3614,SINGLE PROTEIN,Kappa-type opioid receptor,Rattus norvegicus,P34975,Oprk1,ChEMBL API (target components),2026-12-13
+CHEMBL3619,SINGLE PROTEIN,UDP-glucuronosyltransferase 1A4,Homo sapiens,P22310,UGT1A4,ChEMBL API (target components),2026-12-13
+CHEMBL3622,SINGLE PROTEIN,Cytochrome P450 2C19,Homo sapiens,P33261,CYP2C19,ChEMBL API (target components),2026-12-13
+CHEMBL3762,SINGLE PROTEIN,Voltage-dependent L-type calcium channel subunit alpha-1C,Rattus norvegicus,P22002,Cacna1c,ChEMBL API (target components),2026-12-13
+CHEMBL3785,SINGLE PROTEIN,Hydroxycarboxylic acid receptor 2,Homo sapiens,Q8TDS4,HCAR2,ChEMBL API (target components),2026-12-13
+CHEMBL3952,SINGLE PROTEIN,Kappa-type opioid receptor,Cavia porcellus,P41144,OPRK1,ChEMBL API (target components),2026-12-13
+CHEMBL4015,SINGLE PROTEIN,C-C chemokine receptor type 2,Homo sapiens,P41597,CCR2,ChEMBL API (target components),2026-12-13
+CHEMBL4018,SINGLE PROTEIN,Neuropeptide Y receptor type 2,Homo sapiens,P49146,NPY2R,ChEMBL API (target components),2026-12-13
+CHEMBL402,SINGLE PROTEIN,3-hydroxy-3-methylglutaryl-coenzyme A reductase,Homo sapiens,P04035,HMGCR,ChEMBL API (target components),2026-12-13
+CHEMBL4029,SINGLE PROTEIN,C-X-C chemokine receptor type 1,Homo sapiens,P25024,CXCR1,ChEMBL API (target components),2026-12-13
+CHEMBL4040,SINGLE PROTEIN,Mitogen-activated protein kinase 1,Homo sapiens,P28482,MAPK1,ChEMBL API (target components),2026-12-13
+CHEMBL4042,SINGLE PROTEIN,Prostaglandin G/H synthase 1,Rattus norvegicus,Q63921,Ptgs1,ChEMBL API (target components),2026-12-13
+CHEMBL4069,SINGLE PROTEIN,Corticotropin-releasing factor receptor 2,Homo sapiens,Q13324,CRHR2,ChEMBL API (target components),2026-12-13
+CHEMBL4071,SINGLE PROTEIN,Cathepsin G,Homo sapiens,P08311,CTSG,ChEMBL API (target components),2026-12-13
+CHEMBL4074,SINGLE PROTEIN,Angiotensin-converting enzyme,Oryctolagus cuniculus,P12822,ACE,ChEMBL API (target components),2026-12-13
+CHEMBL4078,SINGLE PROTEIN,Acetylcholinesterase,Electrophorus electricus,O42275,ache,ChEMBL API (target components),2026-12-13
+CHEMBL4123,SINGLE PROTEIN,Neurotensin receptor type 1,Homo sapiens,P30989,NTSR1,ChEMBL API (target components),2026-12-13
+CHEMBL4302,SINGLE PROTEIN,ATP-dependent translocase ABCB1,Homo sapiens,P08183,ABCB1,ChEMBL API (target components),2026-12-13
+CHEMBL4308,SINGLE PROTEIN,B1 bradykinin receptor,Homo sapiens,P46663,BDKRB1,ChEMBL API (target components),2026-12-13
+CHEMBL4329,SINGLE PROTEIN,Kappa-type opioid receptor,Mus musculus,P33534,Oprk1,ChEMBL API (target components),2026-12-13
+CHEMBL4354,SINGLE PROTEIN,Mu-type opioid receptor,Cavia porcellus,P97266,OPRM1,ChEMBL API (target components),2026-12-13
+CHEMBL4358,SINGLE PROTEIN,Polyunsaturated fatty acid lipoxygenase ALOX15,Oryctolagus cuniculus,P12530,ALOX15,ChEMBL API (target components),2026-12-13
+CHEMBL4370,SINGLE PROTEIN,UDP-glucuronosyltransferase 2B7,Homo sapiens,P16662,UGT2B7,ChEMBL API (target components),2026-12-13
+CHEMBL4383,SINGLE PROTEIN,Gastric inhibitory polypeptide receptor,Homo sapiens,P48546,GIPR,ChEMBL API (target components),2026-12-13
+CHEMBL4445,SINGLE PROTEIN,Protein phosphatase 3 catalytic subunit alpha,Homo sapiens,Q08209,PPP3CA,ChEMBL API (target components),2026-12-13
+CHEMBL4523641,PROTEIN COMPLEX,Gamma-aminobutyric acid receptor subunit alpha-5/beta-2/gamma-2,Homo sapiens,P47870,GABRB2,ChEMBL API (target components),2026-12-13
+CHEMBL4523641,PROTEIN COMPLEX,Gamma-aminobutyric acid receptor subunit alpha-5/beta-2/gamma-2,Homo sapiens,P18507,GABRG2,ChEMBL API (target components),2026-12-13
+CHEMBL4523641,PROTEIN COMPLEX,Gamma-aminobutyric acid receptor subunit alpha-5/beta-2/gamma-2,Homo sapiens,P31644,GABRA5,ChEMBL API (target components),2026-12-13
+CHEMBL4552,SINGLE PROTEIN,Translocator protein,Rattus norvegicus,P16257,Tspo,ChEMBL API (target components),2026-12-13
+CHEMBL4607,SINGLE PROTEIN,Type-2 angiotensin II receptor,Homo sapiens,P50052,AGTR2,ChEMBL API (target components),2026-12-13
+CHEMBL4608,SINGLE PROTEIN,Melanocortin receptor 5,Homo sapiens,P33032,MC5R,ChEMBL API (target components),2026-12-13
+CHEMBL4616,SINGLE PROTEIN,Growth hormone secretagogue receptor type 1,Homo sapiens,Q92847,GHSR,ChEMBL API (target components),2026-12-13
+CHEMBL4644,SINGLE PROTEIN,Melanocortin receptor 3,Homo sapiens,P41968,MC3R,ChEMBL API (target components),2026-12-13
+CHEMBL4729,SINGLE PROTEIN,Cytochrome P450 2B6,Homo sapiens,P20813,CYP2B6,ChEMBL API (target components),2026-12-13
+CHEMBL4777,SINGLE PROTEIN,Neuropeptide Y receptor type 1,Homo sapiens,P25929,NPY1R,ChEMBL API (target components),2026-12-13
+CHEMBL4801,SINGLE PROTEIN,Caspase-1,Homo sapiens,P29466,CASP1,ChEMBL API (target components),2026-12-13
+CHEMBL4956,SINGLE PROTEIN,Gamma-aminobutyric acid receptor subunit alpha-2,Homo sapiens,P47869,GABRA2,ChEMBL API (target components),2026-12-13
+CHEMBL5017,SINGLE PROTEIN,5-hydroxytryptamine receptor 4,Cavia porcellus,O70528,HTR4,ChEMBL API (target components),2026-12-13
+CHEMBL5107,SINGLE PROTEIN,Voltage-dependent N-type calcium channel subunit alpha-1B,Rattus norvegicus,Q02294,Cacna1b,ChEMBL API (target components),2026-12-13
+CHEMBL5112,SINGLE PROTEIN,Gamma-aminobutyric acid receptor subunit alpha-5,Homo sapiens,P31644,GABRA5,ChEMBL API (target components),2026-12-13
+CHEMBL5136,SINGLE PROTEIN,Platelet-activating factor receptor,Cavia porcellus,P21556,PTAFR,ChEMBL API (target components),2026-12-13
+CHEMBL5144,SINGLE PROTEIN,Vasoactive intestinal polypeptide receptor 1,Homo sapiens,P32241,VIPR1,ChEMBL API (target components),2026-12-13
+CHEMBL5281,SINGLE PROTEIN,Cytochrome P450 2E1,Homo sapiens,P05181,CYP2E1,ChEMBL API (target components),2026-12-13
+CHEMBL5282,SINGLE PROTEIN,Cytochrome P450 2A6,Homo sapiens,P11509,CYP2A6,ChEMBL API (target components),2026-12-13
+CHEMBL5391,SINGLE PROTEIN,DNA polymerase iota,Homo sapiens,Q9UNA4,POLI,ChEMBL API (target components),2026-12-13
+CHEMBL5486,SINGLE PROTEIN,Insulin receptor,Rattus norvegicus,P15127,Insr,ChEMBL API (target components),2026-12-13
+CHEMBL5500,SINGLE PROTEIN,Histone acetyltransferase KAT2B,Homo sapiens,Q92831,KAT2B,ChEMBL API (target components),2026-12-13
+CHEMBL5501,SINGLE PROTEIN,Histone acetyltransferase KAT2A,Homo sapiens,Q92830,KAT2A,ChEMBL API (target components),2026-12-13
+CHEMBL5503,SINGLE PROTEIN,Nuclear receptor subfamily 1 group I member 3,Homo sapiens,Q14994,NR1I3,ChEMBL API (target components),2026-12-13
+CHEMBL5685,SINGLE PROTEIN,Solute carrier family 22 member 1,Homo sapiens,O15245,SLC22A1,ChEMBL API (target components),2026-12-13
+CHEMBL5738,SINGLE PROTEIN,"Fatty acid-binding protein, liver",Rattus norvegicus,P02692,Fabp1,ChEMBL API (target components),2026-12-13
+CHEMBL5742,SINGLE PROTEIN,Translocator protein,Homo sapiens,P30536,TSPO,ChEMBL API (target components),2026-12-13
+CHEMBL5747,SINGLE PROTEIN,CREB-binding protein,Homo sapiens,Q92793,CREBBP,ChEMBL API (target components),2026-12-13
+CHEMBL5748,SINGLE PROTEIN,ATP-binding cassette sub-family C member 2,Homo sapiens,Q92887,ABCC2,ChEMBL API (target components),2026-12-13
+CHEMBL5763,SINGLE PROTEIN,Cholinesterase,Equus caballus,P81908,BCHE,ChEMBL API (target components),2026-12-13
+CHEMBL5849,SINGLE PROTEIN,Mas-related G-protein coupled receptor member X2,Homo sapiens,Q96LB1,MRGPRX2,ChEMBL API (target components),2026-12-13
+CHEMBL5918,SINGLE PROTEIN,ATP-binding cassette sub-family C member 3,Homo sapiens,O15438,ABCC3,ChEMBL API (target components),2026-12-13
+CHEMBL6020,SINGLE PROTEIN,Bile salt export pump,Homo sapiens,O95342,ABCB11,ChEMBL API (target components),2026-12-13
+CHEMBL6032,SINGLE PROTEIN,Histone-lysine N-methyltransferase EHMT2,Homo sapiens,Q96KQ7,EHMT2,ChEMBL API (target components),2026-12-13
+CHEMBL6160,SINGLE PROTEIN,UDP-glucuronosyltransferase 2B10,Homo sapiens,P36537,UGT2B10,ChEMBL API (target components),2026-12-13
+CHEMBL6161,SINGLE PROTEIN,UDP-glucuronosyltransferase 2B15,Homo sapiens,P54855,UGT2B15,ChEMBL API (target components),2026-12-13
+CHEMBL6196,SINGLE PROTEIN,UDP-glucuronosyltransferase 2B4,Homo sapiens,P06133,UGT2B4,ChEMBL API (target components),2026-12-13

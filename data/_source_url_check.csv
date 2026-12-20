@@ -1,0 +1,15 @@
+﻿source_db,host,rows,example,checked
+AOP-Wiki,aopwiki.org,39,https://aopwiki.org/aops/302,200
+CTD bulk,pubmed.ncbi.nlm.nih.gov,2303,https://pubmed.ncbi.nlm.nih.gov/19490937/,200
+ChEMBL,www.ebi.ac.uk,1101,https://www.ebi.ac.uk/chembl/target_report_card/CHEMBL2095181/,200
+ClinPGx API v1,www.clinpgx.org,1699,https://www.clinpgx.org/chemical/PA166208701,200
+FDA Drug Development and Drug Interactions tables,www.fda.gov,143,https://www.fda.gov/drugs/drug-interactions-labeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers,200
+FDA Table of Pharmacogenetic Associations,www.fda.gov,147,https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations,200
+FDA Table of Pharmacogenetic Associations,www.ncbi.nlm.nih.gov,4,https://www.ncbi.nlm.nih.gov/gene/1557,200
+INCB Yellow/Green List via course workbook,pubchem.ncbi.nlm.nih.gov,27,https://pubchem.ncbi.nlm.nih.gov/compound/5284371,200
+KEGG REST,www.kegg.jp,666,https://www.kegg.jp/pathway/hsa05014,200
+PubChem BioAssay,pubchem.ncbi.nlm.nih.gov,1149,https://pubchem.ncbi.nlm.nih.gov/bioassay/150822,200
+STRING v12 API,string-db.org,1839,https://string-db.org/cgi/network?identifiers=DRD4%0DGABRB3&species=9606,200
+openFDA /drug/event.json (FAERS),api.fda.gov,1548,https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:%22BUPRENORPHINE%22+AND+patient.drug.medicinalproduct:%22ALPRAZOLAM%22+AND+patient.reaction.reactionmeddrapt:%22RESPIRATORY%20DEPRESSION%22,질의를 그대로 다시 실행할 수 있음
+openFDA /drug/label.json (section free text),dailymed.nlm.nih.gov,19,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7538d0d0-346e-4c3e-8f7a-c1cac8ec8ed3,200 (본문에 약물명 확인)
+openFDA label free text,dailymed.nlm.nih.gov,19,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7538d0d0-346e-4c3e-8f7a-c1cac8ec8ed3,200 (본문에 약물명 확인)

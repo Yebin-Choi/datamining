@@ -1,0 +1,6 @@
+﻿name,name_inn,names_queried,incb_list,substance_class,schedule,pubchem_cid,n_reports,n_reports_inn_only,n_coreported_with_opioid,min_reports,kept,exclusion_reason,source_db,retrieved_date,grid_role
+gamma-hydroxybutiric acid,gamma-HYDROXYBUTIRIC ACID,gamma-hydroxybutiric acid; sodium oxybate; xyrem; ghb; gamma-hydroxybutyric acid,green,psychotropic,Schedule II,10413.0,75894,0,10997,300,True,,openFDA FAERS,2026-12-18,sedative_hypnotic
+phenobarbital,PHENOBARBITAL,phenobarbital; luminal; phenobarbitone,green,psychotropic,Schedule IV,4763.0,20911,19289,2470,300,True,,openFDA FAERS,2026-12-18,sedative_hypnotic
+carisoprodol,CARISOPRODOL,carisoprodol; soma,green,psychotropic,Schedule IV,2576.0,20512,10149,11691,300,True,,openFDA FAERS,2026-12-18,sedative_hypnotic
+meprobamate,MEPROBAMATE,meprobamate; miltown; equanil,green,psychotropic,Schedule IV,4064.0,2202,1590,952,300,True,,openFDA FAERS,2026-12-18,sedative_hypnotic
+pentobarbital,PENTOBARBITAL,pentobarbital; nembutal; pentobarbitone,green,psychotropic,Schedule III,4737.0,958,875,166,300,True,,openFDA FAERS,2026-12-18,sedative_hypnotic

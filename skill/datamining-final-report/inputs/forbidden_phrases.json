@@ -1,0 +1,50 @@
+{
+ "read_this_first": "The ban below is on ASSERTING these things, not on naming what the data fails to measure. Read never_write together with explicit_denial_exception and whole_word_only; a flat substring ban on this list would delete sentences that reference/06_review_checklist.md marks critical.",
+ "never_write": [
+  "causes",
+  "causation",
+  "caused by",
+  "proves",
+  "proven",
+  "demonstrates that",
+  "confirms that",
+  "establishes that",
+  "risk of",
+  "incidence",
+  "prevalence",
+  "safe",
+  "unsafe",
+  "should not be prescribed",
+  "patients should",
+  "we recommend",
+  "clinically significant",
+  "significantly increases the risk"
+ ],
+ "write_instead": [
+  "is reported disproportionately",
+  "is consistent with",
+  "would be expected if",
+  "is plausible given",
+  "co-occurs in reports",
+  "this analysis cannot distinguish",
+  "the data do not support a claim about"
+ ],
+ "why": "The study has no exposure denominator, no dose, no indication and no outcome verification. Any sentence implying incidence, risk or causation is false regardless of how large a number sits next to it. Required content item 3 asks why synergy is PLAUSIBLE, which is a statement about mechanism, not a claim that it occurs.",
+ "explicit_denial_exception": {
+  "rule": "Any term in never_write may appear inside an explicit denial - a sentence that says the data does NOT establish the thing the term names. The ban is on asserting, not on naming what is absent.",
+  "applies_to": "every term in never_write, in any section",
+  "required_cases": [
+   "Section 4.7 must contain, in the same paragraph as its ratios, a sentence saying that a proportion of reports is not an incidence. reference/06_review_checklist.md item C6 marks this critical.",
+   "Section 4.1 uses a guard reading 'A proportion here is a proportion of reports, not an incidence or a risk.'",
+   "Section 4.6 uses a guard reading 'It is the easiest place in this project to read causation backwards.'",
+   "Section 4.3 uses a guard reading 'Describing PBO as a clinically significant CYP3A4 inhibitor in humans would set aside a regulator's finding to the contrary.'"
+  ],
+  "why_this_exists": "Guards in inputs/facts.json are required to appear beside the facts they qualify, and several guards name the very thing the data cannot show. Without this exception a required guard and this deny-list could not both be obeyed, and reference/05_facts_and_guards.md forbids softening a guard to escape that.",
+  "not_a_loophole": "An assertion does not become a denial by adding 'may' or 'possibly'. A denial says the data does not establish it. If a sentence would still read as a claim with the hedge removed, it is an assertion."
+ },
+ "whole_word_only": {
+  "rule": "Match these terms as whole words, not as substrings.",
+  "why": "A substring check deletes correct wording. 'safe' occurs inside 'safety-pharmacology panel', which appears in a required section 4.2 fact; 'prevalence' is banned but 'prevalent' in an unrelated sense is not what the ban is about.",
+  "example_that_must_survive": "off-target safety-pharmacology panel"
+ }
+}

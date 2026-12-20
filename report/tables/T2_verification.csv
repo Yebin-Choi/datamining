@@ -1,0 +1,13 @@
+﻿check_family,check,verdict,detail
+FDA transcription guard,G1_pgx_rowcount,ok,"147 rows, sections {1: 82, 2: 25, 3: 40}"
+FDA transcription guard,G1_ddi_rowcount,ok,"143 rows, 4 flagged for visual check"
+FDA transcription guard,G2_pgx_row_anchor,ok,147 rows anchored
+FDA transcription guard,G2_ddi_row_anchor,ok,143 rows anchored
+FDA transcription guard,G3_ddi_text_fidelity,ok,verbatim 139 / reconstructed 4
+FDA transcription guard,G4_unverified_rows,ok,4 rows carry an explicit UNVERIFIED status
+input validation,V1a_all_count_columns_zero,FAIL (file excluded),"03_faers_pair_counts.csv: every count column sums to 0 (n_reaction_terms, n_respiratory_depression, n_respiratory_arrest, n_respiratory_failure, n"
+input validation,V1b_counts_zero_but_ror_present,FAIL (file excluded),03_faers_pair_counts.csv: all 16 count columns sum to 0 while 45 ror columns still carry values
+input validation,V3_ror_out_of_range,FAIL (file excluded),03_faers_pair_counts.csv: ror_respiratory_depression median = 107144.9 (> 10000)
+input validation,V8_gene_column_shape,FAIL (file excluded),"44_insecticide_ctd.csv: inference_gene: 465 of 637 values (73.0%) carry a column-shift signature (an embedded quote, a foreign id prefix, or a s"
+input validation,V5_empty,FAIL (file excluded),44_insecticide_ice_endpoints.csv: file has 0 rows
+input validation,all other checks,ok,882 checks over 248 files passed

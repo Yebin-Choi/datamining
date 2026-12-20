@@ -1,0 +1,17 @@
+﻿name,name_inn,names_queried,incb_list,substance_class,schedule,pubchem_cid,n_reports,n_reports_inn_only,n_coreported_with_opioid,min_reports,kept,exclusion_reason,source_db,retrieved_date
+gamma-hydroxybutiric acid,gamma-HYDROXYBUTIRIC ACID,gamma-hydroxybutiric acid; sodium oxybate; xyrem; ghb; gamma-hydroxybutyric acid,green,psychotropic,Schedule II,10413.0,75894,0,10997,300,True,,openFDA FAERS,2026-12-18
+phenobarbital,PHENOBARBITAL,phenobarbital; luminal; phenobarbitone,green,psychotropic,Schedule IV,4763.0,20911,19289,2470,300,True,,openFDA FAERS,2026-12-18
+carisoprodol,CARISOPRODOL,carisoprodol; soma,green,psychotropic,Schedule IV,2576.0,20512,10149,11691,300,True,,openFDA FAERS,2026-12-18
+meprobamate,MEPROBAMATE,meprobamate; miltown; equanil,green,psychotropic,Schedule IV,4064.0,2202,1590,952,300,True,,openFDA FAERS,2026-12-18
+pentobarbital,PENTOBARBITAL,pentobarbital; nembutal; pentobarbitone,green,psychotropic,Schedule III,4737.0,958,875,166,300,True,,openFDA FAERS,2026-12-18
+secobarbital,SECOBARBITAL,secobarbital; seconal,green,psychotropic,Schedule II,5193.0,140,78,88,300,False,fewer than 300 FAERS reports under any known name for this substance,openFDA FAERS,2026-12-18
+amobarbital,AMOBARBITAL,amobarbital; amytal,green,psychotropic,Schedule III,2164.0,139,117,52,300,False,fewer than 300 FAERS reports under any known name for this substance,openFDA FAERS,2026-12-18
+methylphenobarbital,METHYLPHENOBARBITAL,methylphenobarbital; mephobarbital; mebaral,green,psychotropic,Schedule IV,8271.0,120,28,25,300,False,fewer than 300 FAERS reports under any known name for this substance,openFDA FAERS,2026-12-18
+barbital,BARBITAL,barbital,green,psychotropic,Schedule IV,2294.0,73,73,10,300,False,fewer than 300 FAERS reports under any known name for this substance,openFDA FAERS,2026-12-18
+methaqualone,METHAQUALONE,methaqualone,green,psychotropic,Schedule II,6292.0,25,25,10,300,False,fewer than 300 FAERS reports under any known name for this substance,openFDA FAERS,2026-12-18
+glutethimide,GLUTETHIMIDE,glutethimide,green,psychotropic,Schedule III,3487.0,13,13,3,300,False,fewer than 300 FAERS reports under any known name for this substance,openFDA FAERS,2026-12-18
+cyclobarbital,CYCLOBARBITAL,cyclobarbital,green,psychotropic,Schedule III,5838.0,8,8,0,300,False,fewer than 300 FAERS reports under any known name for this substance,openFDA FAERS,2026-12-18
+secbutabarbital,SECBUTABARBITAL,secbutabarbital,green,psychotropic,Schedule IV,2479.0,8,8,2,300,False,fewer than 300 FAERS reports under any known name for this substance,openFDA FAERS,2026-12-18
+allobarbital,ALLOBARBITAL,allobarbital,green,psychotropic,Schedule IV,5842.0,8,8,0,300,False,fewer than 300 FAERS reports under any known name for this substance,openFDA FAERS,2026-12-18
+butobarbital,butobarbital,butobarbital,green,psychotropic,Schedule IV,6473.0,3,3,1,300,False,fewer than 300 FAERS reports under any known name for this substance,openFDA FAERS,2026-12-18
+2-fluorodeschloroketamine 6,2-fluorodeschloroketamine 6,2-fluorodeschloroketamine 6,green,psychotropic,Schedule II,13771618.0,0,0,0,300,False,fewer than 300 FAERS reports under any known name for this substance,openFDA FAERS,2026-12-18

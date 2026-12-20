@@ -1,0 +1,307 @@
+﻿assay,excluded_by
+ACEA_AR_agonist_80hr,no_neuro_term
+ACEA_AR_agonist_AUC_viability,no_neuro_term
+ACEA_AR_antagonist_80hr,no_neuro_term
+ACEA_AR_antagonist_AUC_viability,no_neuro_term
+ACEA_ER_80hr,no_neuro_term
+ACEA_ER_AUC_viability,no_neuro_term
+"AR Pathway Model, Agonist",no_neuro_term
+"AR Pathway Model, Antagonist",no_neuro_term
+AR Transactivation-Agonist,no_neuro_term
+AR Transactivation-Antagonist,no_neuro_term
+ATG_AR_TRANS,no_neuro_term
+ATG_BRE_CIS,no_neuro_term
+ATG_CRE_CIS,no_neuro_term
+ATG_C_EBP_CIS,no_neuro_term
+ATG_E2F_CIS,no_neuro_term
+ATG_EGR_CIS,no_neuro_term
+ATG_FXR_TRANS,no_neuro_term
+ATG_FoxA2_CIS,no_neuro_term
+ATG_GATA_CIS,no_neuro_term
+ATG_GRE_CIS,no_neuro_term
+ATG_GR_TRANS,no_neuro_term
+ATG_HIF1a_CIS,no_neuro_term
+ATG_HSE_CIS,no_neuro_term
+ATG_LXRa_TRANS,no_neuro_term
+ATG_LXRb_TRANS,no_neuro_term
+ATG_MRE_CIS,no_neuro_term
+ATG_Myb_CIS,no_neuro_term
+ATG_NFI_CIS,no_neuro_term
+ATG_Oct_MLP_CIS,no_neuro_term
+ATG_PBREM_CIS,no_neuro_term
+ATG_PPARa_TRANS,no_neuro_term
+ATG_PPARd_TRANS,no_neuro_term
+ATG_PPARg_TRANS,no_neuro_term
+ATG_PPRE_CIS,no_neuro_term
+ATG_PXR_TRANS,no_neuro_term
+ATG_Pax6_CIS,no_neuro_term
+ATG_RORE_CIS,no_neuro_term
+ATG_RXRa_TRANS,no_neuro_term
+ATG_RXRb_TRANS,no_neuro_term
+ATG_SREBP_CIS,no_neuro_term
+ATG_STAT3_CIS,no_neuro_term
+ATG_Sox_CIS,no_neuro_term
+ATG_Sp1_CIS,no_neuro_term
+ATG_TGFb_CIS,no_neuro_term
+ATG_THRa1_TRANS,no_neuro_term
+ATG_VDRE_CIS,no_neuro_term
+ATG_VDR_TRANS,no_neuro_term
+ATG_XTT_Cytotoxicity,no_neuro_term
+ATG_Xbp1_CIS,no_neuro_term
+"CATMoS, Acute Oral Toxicity",no_neuro_term
+CCTE_Deisenroth_AIME_384WELL_CTox_Active,no_neuro_term
+CCTE_Deisenroth_AIME_384WELL_CTox_Inactive,no_neuro_term
+CCTE_Deisenroth_AIME_384WELL_LUC_Active,no_neuro_term
+CCTE_Deisenroth_AIME_384WELL_LUC_Inactive,no_neuro_term
+CCTE_Deisenroth_AIME_384WELL_LUC_Shift,no_neuro_term
+CCTE_GLTED_hTBG,no_neuro_term
+CCTE_Harrill_HTTr_Apoptosis_MCF7,no_neuro_term
+CCTE_Harrill_HTTr_CellCount_MCF7,no_neuro_term
+CCTE_Harrill_HTTr_Viability_MCF7,no_neuro_term
+CCTE_Mundy_HCI_hNP1_Casp3_7,no_neuro_term
+CCTE_Mundy_HCI_hNP1_Pro_ResponderAvgInten,no_neuro_term
+"CERAPP, ER Agonist",no_neuro_term
+"CERAPP, ER Antagonist",no_neuro_term
+"CERAPP, ER Binding",no_neuro_term
+CPHEA_Stoker_NIS_Cytotoxicity,no_neuro_term
+CPHEA_Stoker_NIS_Inhibition_RAIU,no_neuro_term
+"CoMPARA, AR Agonist",no_neuro_term
+"CoMPARA, AR Antagonist",no_neuro_term
+"CoMPARA, AR Binding",no_neuro_term
+"DART, Developmental malformation",no_neuro_term
+"DART, In life observation",no_neuro_term
+"DART, Offspring survival early",no_neuro_term
+"DART, Organ weight",no_neuro_term
+"DART, Pathology gross",no_neuro_term
+"DART, Reproductive performance",no_neuro_term
+"ER Pathway Model, Agonist",no_neuro_term
+"ER Pathway Model, Antagonist",no_neuro_term
+ER Transactivation-Agonist (STTA Assay),no_neuro_term
+ERF_TW_NR_binding_hERa,no_neuro_term
+Human Maximization Test,no_neuro_term
+IARC Carcinogenicity,no_neuro_term
+In Vitro Genotoxicity,no_neuro_term
+In Vivo Genotoxicity,no_neuro_term
+Molecular Weight,no_neuro_term
+NTP Carcinogenicity,no_neuro_term
+NVS_ADME_hCYP19A1,no_neuro_term
+NVS_GPCR_rTRH,no_neuro_term
+NVS_NR_cAR,no_neuro_term
+NVS_NR_hPPARg,no_neuro_term
+NVS_NR_hPXR,no_neuro_term
+"OPERA, Boiling Point",no_neuro_term
+"OPERA, Caco-2 permeability (logPapp)",no_neuro_term
+"OPERA, Combined dipolarity/polarizability",no_neuro_term
+"OPERA, Fish bioconcentration factor",no_neuro_term
+"OPERA, Fraction of sp3 carbons to sp2 carbons",no_neuro_term
+"OPERA, HPLC retention time.",no_neuro_term
+"OPERA, Henry's Law Constant",no_neuro_term
+"OPERA, Human Hepatic Intrinsic Clearance",no_neuro_term
+"OPERA, Human Plasma Fraction Unbound",no_neuro_term
+"OPERA, Melting Point",no_neuro_term
+"OPERA, Molar refractivity",no_neuro_term
+"OPERA, Negative Log of Acid Dissociation Constant",no_neuro_term
+"OPERA, Number failures of the Lipinski's Rule Of 5",no_neuro_term
+"OPERA, Number of aromatic atoms",no_neuro_term
+"OPERA, Number of atoms",no_neuro_term
+"OPERA, Number of carbon atoms",no_neuro_term
+"OPERA, Number of heavy atoms (i.e. not hydrogen)",no_neuro_term
+"OPERA, Number of hydrogen bond acceptors (using CDK HBondAcceptorCountDescriptor algorithm)",no_neuro_term
+"OPERA, Number of hydrogen bond donors (using CDK HBondDonorCountDescriptor algorithm)",no_neuro_term
+"OPERA, Number of nitrogen atoms",no_neuro_term
+"OPERA, Number of oxygen atoms",no_neuro_term
+"OPERA, Number of rings",no_neuro_term
+"OPERA, Number of rings containing heteroatoms (N, O, P, S, or halogens)",no_neuro_term
+"OPERA, Number of rotatable bonds, excluding terminal bonds",no_neuro_term
+"OPERA, OH rate constant for the atmospheric, gas-phase reaction between photochemically produced hydroxyl radicals and organic chemicals",no_neuro_term
+"OPERA, Octanol-Air Partition Coefficient",no_neuro_term
+"OPERA, Octanol-Water Distribution Coefficient",no_neuro_term
+"OPERA, Octanol-Water Partition Coefficient",no_neuro_term
+"OPERA, The whole body primary biotransformation rate (half-life) constant for organic chemicals in fish.",no_neuro_term
+"OPERA, Topological polar surface area",no_neuro_term
+"OPERA, Vapor Pressure",no_neuro_term
+"OPERA, Water Solubility",no_neuro_term
+"OPERA, biodegradation half-life for compounds containing only carbon and hydrogen",no_neuro_term
+"OPERA, soil adsorption coefficient of organic compounds.",no_neuro_term
+OT_AR_ARELUC_AG_1440,no_neuro_term
+OT_AR_ARSRC1_0480,no_neuro_term
+OT_AR_ARSRC1_0960,no_neuro_term
+OT_ER_ERaERa_0480,no_neuro_term
+OT_ER_ERaERa_1440,no_neuro_term
+OT_ER_ERaERb_0480,no_neuro_term
+OT_ER_ERaERb_1440,no_neuro_term
+OT_ER_ERbERb_0480,no_neuro_term
+OT_ER_ERbERb_1440,no_neuro_term
+OT_ERa_GFPERaERE_0120,no_neuro_term
+OT_ERa_GFPERaERE_0480,no_neuro_term
+OT_FXR_FXRSRC1_0480,no_neuro_term
+OT_FXR_FXRSRC1_1440,no_neuro_term
+OT_NURR1_NURR1RXRa_0480,no_neuro_term
+OT_NURR1_NURR1RXRa_1440,no_neuro_term
+OT_PPARg_PPARgSRC1_0480,no_neuro_term
+OT_PPARg_PPARgSRC1_1440,no_neuro_term
+Rat Acute Oral Toxicity,no_neuro_term
+"SEEM3, Exposure Predictions",no_neuro_term
+TOX21_AP1_BLA_Agonist_ratio,no_neuro_term
+TOX21_AP1_BLA_Agonist_viability,no_neuro_term
+TOX21_ARE_BLA_Agonist_ratio,no_neuro_term
+TOX21_ARE_BLA_agonist_viability,no_neuro_term
+TOX21_AR_BLA_Agonist_ratio,no_neuro_term
+TOX21_AR_BLA_Antagonist_ratio,no_neuro_term
+TOX21_AR_BLA_Antagonist_viability,no_neuro_term
+TOX21_AR_LUC_MDAKB2_Agonist,no_neuro_term
+TOX21_AR_LUC_MDAKB2_Agonist_3uM_Nilutamide,no_neuro_term
+TOX21_AR_LUC_MDAKB2_Agonist_3uM_Nilutamide_viability,no_neuro_term
+TOX21_AR_LUC_MDAKB2_Antagonist_0.5nM_R1881,no_neuro_term
+TOX21_AR_LUC_MDAKB2_Antagonist_0.5nM_R1881_viability,no_neuro_term
+TOX21_AR_LUC_MDAKB2_Antagonist_10nM_R1881,no_neuro_term
+TOX21_AR_LUC_MDAKB2_Antagonist_10nM_R1881_viability,no_neuro_term
+TOX21_AhR_LUC_Agonist,no_neuro_term
+TOX21_AhR_LUC_Agonist_viability,no_neuro_term
+TOX21_Aromatase_LUC_Antagonist,no_neuro_term
+TOX21_Aromatase_LUC_Antagonist_viability,no_neuro_term
+TOX21_CAR_LUC_Agonist,no_neuro_term
+TOX21_CAR_LUC_Agonist_viability,no_neuro_term
+TOX21_CAR_LUC_Antagonist,no_neuro_term
+TOX21_CAR_LUC_Antagonist_viability,no_neuro_term
+TOX21_CASP3_CHO,no_neuro_term
+TOX21_CASP3_CHO_viability,no_neuro_term
+TOX21_CASP3_HEPG2,no_neuro_term
+TOX21_CASP3_HEPG2_viability,no_neuro_term
+TOX21_DT40_100_LUC,no_neuro_term
+TOX21_DT40_657_LUC,no_neuro_term
+TOX21_DT40_LUC,no_neuro_term
+TOX21_ELG1_LUC_Agonist,no_neuro_term
+TOX21_ELG1_LUC_Agonist_viability,no_neuro_term
+TOX21_ERR_LUC_Agonist,no_neuro_term
+TOX21_ERR_LUC_Antagonist,no_neuro_term
+TOX21_ERR_LUC_viability,no_neuro_term
+TOX21_ERa_BLA_Agonist_ratio,no_neuro_term
+TOX21_ERa_BLA_Antagonist_ratio,no_neuro_term
+TOX21_ERa_BLA_Antagonist_viability,no_neuro_term
+TOX21_ERa_LUC_VM7_Agonist,no_neuro_term
+TOX21_ERa_LUC_VM7_Agonist_10nM_ICI182780,no_neuro_term
+TOX21_ERa_LUC_VM7_Agonist_10nM_ICI182780_viability,no_neuro_term
+TOX21_ERa_LUC_VM7_Antagonist_0.1nM_E2,no_neuro_term
+TOX21_ERa_LUC_VM7_Antagonist_0.1nM_E2_viability,no_neuro_term
+TOX21_ERa_LUC_VM7_Antagonist_0.5nM_E2,no_neuro_term
+TOX21_ERa_LUC_VM7_Antagonist_0.5nM_E2_viability,no_neuro_term
+TOX21_ERb_BLA_Agonist_ratio,no_neuro_term
+TOX21_ERb_BLA_Agonist_viability,no_neuro_term
+TOX21_ERb_BLA_Antagonist_ratio,no_neuro_term
+TOX21_ERb_BLA_Antagonist_viability,no_neuro_term
+TOX21_ESRE_BLA_Agonist_ratio,no_neuro_term
+TOX21_ESRE_BLA_Agonist_viability,no_neuro_term
+TOX21_FXR_BLA_Agonist_ratio,no_neuro_term
+TOX21_FXR_BLA_Antagonist_ratio,no_neuro_term
+TOX21_FXR_BLA_Antagonist_viability,no_neuro_term
+TOX21_FXR_BLA_agonist_viability,no_neuro_term
+TOX21_GR_BLA_Agonist_ratio,no_neuro_term
+TOX21_GR_BLA_Antagonist_ratio,no_neuro_term
+TOX21_GR_BLA_Antagonist_viability,no_neuro_term
+TOX21_H2AX_HTRF_CHO_Agonist_ratio,no_neuro_term
+TOX21_H2AX_HTRF_CHO_viability,no_neuro_term
+TOX21_HDAC_LUC_Antagonist,no_neuro_term
+TOX21_HDAC_LUC_Antagonist_viability,no_neuro_term
+TOX21_HRE_BLA_Agonist_ratio,no_neuro_term
+TOX21_HRE_BLA_Agonist_viability,no_neuro_term
+TOX21_HSE_BLA_Agonist_ratio,no_neuro_term
+TOX21_HSE_BLA_agonist_viability,no_neuro_term
+TOX21_LUC_Biochem,no_neuro_term
+TOX21_MMP_ratio,no_neuro_term
+TOX21_MMP_viability,no_neuro_term
+TOX21_NFkB_BLA_agonist_ratio,no_neuro_term
+TOX21_NFkB_BLA_agonist_viability,no_neuro_term
+TOX21_PGC_ERR_LUC_Agonist,no_neuro_term
+TOX21_PGC_ERR_LUC_Antagonist,no_neuro_term
+TOX21_PGC_ERR_LUC_viability,no_neuro_term
+TOX21_PPARd_BLA_Agonist_ratio,no_neuro_term
+TOX21_PPARd_BLA_Agonist_viability,no_neuro_term
+TOX21_PPARd_BLA_Antagonist_ratio,no_neuro_term
+TOX21_PPARd_BLA_Antagonist_viability,no_neuro_term
+TOX21_PPARg_BLA_Agonist_ratio,no_neuro_term
+TOX21_PPARg_BLA_Antagonist_ratio,no_neuro_term
+TOX21_PPARg_BLA_Antagonist_viability,no_neuro_term
+TOX21_PR_BLA_Agonist_ratio,no_neuro_term
+TOX21_PR_BLA_Agonist_viability,no_neuro_term
+TOX21_PR_BLA_Antagonist_ratio,no_neuro_term
+TOX21_PR_BLA_Antagonist_viability,no_neuro_term
+TOX21_PXR_LUC_Agonist,no_neuro_term
+TOX21_PXR_LUC_Agonist_viability,no_neuro_term
+TOX21_RAR_LUC_Agonist,no_neuro_term
+TOX21_RAR_LUC_Agonist_viability,no_neuro_term
+TOX21_RAR_LUC_Antagonist,no_neuro_term
+TOX21_RAR_LUC_Antagonist_viability,no_neuro_term
+TOX21_RORg_LUC_CHO_Antagonist,no_neuro_term
+TOX21_RORg_LUC_CHO_Antagonist_viability,no_neuro_term
+TOX21_RT_HEK293_FLO_00hr_viability,no_neuro_term
+TOX21_RT_HEK293_FLO_08hr_viability,no_neuro_term
+TOX21_RT_HEK293_FLO_16hr_viability,no_neuro_term
+TOX21_RT_HEK293_FLO_24hr_viability,no_neuro_term
+TOX21_RT_HEK293_FLO_32hr_viability,no_neuro_term
+TOX21_RT_HEK293_FLO_40hr_viability,no_neuro_term
+TOX21_RT_HEK293_GLO_00hr_viability,no_neuro_term
+TOX21_RT_HEK293_GLO_08hr_viability,no_neuro_term
+TOX21_RT_HEK293_GLO_16hr_viability,no_neuro_term
+TOX21_RT_HEK293_GLO_24hr_viability,no_neuro_term
+TOX21_RT_HEK293_GLO_32hr_viability,no_neuro_term
+TOX21_RT_HEK293_GLO_40hr_viability,no_neuro_term
+TOX21_RT_HEPG2_FLO_00hr_viability,no_neuro_term
+TOX21_RT_HEPG2_FLO_08hr_viability,no_neuro_term
+TOX21_RT_HEPG2_FLO_16hr_viability,no_neuro_term
+TOX21_RT_HEPG2_FLO_24hr_viability,no_neuro_term
+TOX21_RT_HEPG2_FLO_32hr_viability,no_neuro_term
+TOX21_RT_HEPG2_FLO_40hr_viability,no_neuro_term
+TOX21_RT_HEPG2_GLO_00hr_viability,no_neuro_term
+TOX21_RT_HEPG2_GLO_08hr_viability,no_neuro_term
+TOX21_RT_HEPG2_GLO_16hr_viability,no_neuro_term
+TOX21_RT_HEPG2_GLO_24hr_viability,no_neuro_term
+TOX21_RT_HEPG2_GLO_32hr_viability,no_neuro_term
+TOX21_RT_HEPG2_GLO_40hr_viability,no_neuro_term
+TOX21_RXR_BLA_Agonist_ratio,no_neuro_term
+TOX21_RXR_BLA_Agonist_viability,no_neuro_term
+TOX21_SBE_BLA_Agonist_ratio,no_neuro_term
+TOX21_SBE_BLA_Agonist_viability,no_neuro_term
+TOX21_SBE_BLA_Antagonist_ratio,no_neuro_term
+TOX21_SBE_BLA_Antagonist_viability,no_neuro_term
+TOX21_SHH_3T3_GLI3_LUC_Agonist,no_neuro_term
+TOX21_SHH_3T3_GLI3_LUC_Agonist_viability,no_neuro_term
+TOX21_SHH_3T3_GLI3_LUC_Antagonist,no_neuro_term
+TOX21_SHH_3T3_GLI3_LUC_Antagonist_viability,no_neuro_term
+TOX21_TRHR_HEK293_Agonist,no_neuro_term
+TOX21_TRHR_HEK293_Antagonist,no_neuro_term
+TOX21_TR_LUC_GH3_Agonist,no_neuro_term
+TOX21_TR_LUC_GH3_Antagonist,no_neuro_term
+TOX21_TR_LUC_GH3_Antagonist_viability,no_neuro_term
+TOX21_TSHR_HTRF_Agonist_ratio,no_neuro_term
+TOX21_TSHR_HTRF_Antagonist_ratio,no_neuro_term
+TOX21_TSHR_wt_HTRF_Agonist_ratio,no_neuro_term
+TOX21_VDR_BLA_Agonist_ratio,no_neuro_term
+TOX21_VDR_BLA_Agonist_viability,no_neuro_term
+TOX21_VDR_BLA_Antagonist_ratio,no_neuro_term
+TOX21_VDR_BLA_Antagonist_viability,no_neuro_term
+TOX21_hERG_U2OS_Antagonist,no_neuro_term
+TOX21_p450_CYP1A2_Antagonist,no_neuro_term
+TOX21_p450_CYP2C19_Antagonist,no_neuro_term
+TOX21_p450_CYP2C9_Antagonist,no_neuro_term
+TOX21_p450_CYP2D6_Antagonist,no_neuro_term
+TOX21_p450_CYP3A4_Antagonist,no_neuro_term
+TOX21_p53_BLA_p1_ratio,no_neuro_term
+TOX21_p53_BLA_p1_viability,no_neuro_term
+TOX21_p53_BLA_p2_ratio,no_neuro_term
+TOX21_p53_BLA_p2_viability,no_neuro_term
+TOX21_p53_BLA_p3_ratio,no_neuro_term
+TOX21_p53_BLA_p3_viability,no_neuro_term
+TOX21_p53_BLA_p4_ratio,no_neuro_term
+TOX21_p53_BLA_p4_viability,no_neuro_term
+TOX21_p53_BLA_p5_ratio,no_neuro_term
+TOX21_p53_BLA_p5_viability,no_neuro_term
+Two year cancer bioassay,no_neuro_term
+UPITT_HCI_U2OS_AR_TIF2_Nucleoli_Agonist,no_neuro_term
+UPITT_HCI_U2OS_AR_TIF2_Nucleoli_Antagonist,no_neuro_term
+UPITT_HCI_U2OS_AR_TIF2_Nucleoli_Cytoplasm_Ratio_Agonist,no_neuro_term
+UPITT_HCI_U2OS_AR_TIF2_Nucleoli_Cytoplasm_Ratio_Antagonist,no_neuro_term
+"httk, Human Hepatic Intrinsic Clearance",no_neuro_term
+"httk, Human Plasma Protein Binding",no_neuro_term
+"httk, Rat Hepatic Intrinsic Clearance",no_neuro_term
+"httk, Rat Plasma Protein Binding",no_neuro_term

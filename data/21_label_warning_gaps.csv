@@ -1,0 +1,9 @@
+﻿substance,queried_name,reason,detail
+bromazepam,bromazepam,no_label_found,
+flunitrazepam,flunitrazepam,no_label_found,
+gamma-hydroxybutiric acid,gamma-hydroxybutiric acid,request_failed,"URL can't contain control characters. '/drug/label.json?search=(openfda.generic_name:""gamma-hydroxybutiric acid""+OR+openfda.substance_name:""gamma-hydroxybutiric acid"")&limit=1&sort=effective_time:desc"
+gamma-hydroxybutiric acid,sodium oxybate,request_failed,"URL can't contain control characters. '/drug/label.json?search=(openfda.generic_name:""sodium oxybate""+OR+openfda.substance_name:""sodium oxybate"")&limit=1&sort=effective_time:desc&api_key=LChLDWnz78Ddk"
+gamma-hydroxybutiric acid,gamma-hydroxybutyric acid,request_failed,"URL can't contain control characters. '/drug/label.json?search=(openfda.generic_name:""gamma-hydroxybutyric acid""+OR+openfda.substance_name:""gamma-hydroxybutyric acid"")&limit=1&sort=effective_time:desc"
+gamma-hydroxybutiric acid,gamma-hydroxybutiric acid|sodium oxybate|xyrem|ghb|gamma-hydroxybutyric acid,no_label_found,
+nitrazepam,nitrazepam,no_label_found,
+tilidine,tilidine,no_label_found,
